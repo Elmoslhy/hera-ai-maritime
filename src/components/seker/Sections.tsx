@@ -37,17 +37,23 @@ export function SensorToDecisionSection() {
                 aria-hidden
                 className="absolute left-0 top-0 hidden h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:block"
                 initial={{ left: "0%", opacity: 0 }}
-                whileInView={{ left: ["0%", "75%"], opacity: [0, 1, 1, 0] }}
+                whileInView={{ opacity: 1, left: ["0%", "75%"] }}
                 viewport={{ once: true, amount: 0.5 }}
-                transition={{ duration: 2.4, ease: "easeInOut", delay: 0.3 }}
+                transition={{
+                  opacity: { duration: 0.5, delay: 0.3 },
+                  left: { duration: 3.2, ease: "easeInOut", delay: 0.3, repeat: Infinity, repeatType: "mirror" },
+                }}
               />
               <motion.span
                 aria-hidden
                 className="absolute left-0 top-0 h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:hidden"
                 initial={{ top: "0%", opacity: 0 }}
-                whileInView={{ top: ["0%", "85%"], opacity: [0, 1, 1, 0] }}
+                whileInView={{ opacity: 1, top: ["0%", "85%"] }}
                 viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 2.4, ease: "easeInOut", delay: 0.3 }}
+                transition={{
+                  opacity: { duration: 0.5, delay: 0.3 },
+                  top: { duration: 3.2, ease: "easeInOut", delay: 0.3, repeat: Infinity, repeatType: "mirror" },
+                }}
               />
             </>
           )}
