@@ -44,16 +44,16 @@ export function BrandFilm() {
               />
               <span
                 aria-hidden
-                className="absolute inset-0 bg-navy-deep/45 transition-colors duration-300 group-hover:bg-navy-deep/20"
+                className="absolute inset-0 bg-navy-deep/60 transition-colors duration-300 group-hover:bg-navy-deep/35"
               />
               <span
                 aria-hidden
-                className="absolute inset-0 flex flex-col items-center justify-center gap-5"
+                className="absolute inset-0 flex flex-col items-center justify-center gap-4 sm:gap-5"
               >
-                <span className="flex h-16 w-16 items-center justify-center rounded-full border border-gold/60 bg-gold/10 text-gold transition-all duration-300 group-hover:scale-105 group-hover:bg-gold group-hover:text-navy-deep">
-                  <Play className="ml-0.5 h-6 w-6" fill="currentColor" />
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-gold text-navy-deep shadow-[0_16px_44px_-12px_rgba(0,0,0,0.95)] ring-1 ring-gold/70 transition-transform duration-300 group-hover:scale-110 sm:h-20 sm:w-20">
+                  <Play className="ml-0.5 h-4 w-4 sm:ml-1 sm:h-7 sm:w-7" fill="currentColor" />
                 </span>
-                <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-foreground/85">
+                <span className="hidden rounded-full bg-navy-deep/85 px-4 py-2 font-mono text-[10px] uppercase tracking-[0.28em] text-foreground sm:inline-block">
                   Watch the film · {DURATION}
                 </span>
               </span>
