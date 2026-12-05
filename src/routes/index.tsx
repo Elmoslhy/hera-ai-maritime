@@ -6,6 +6,7 @@ import { DescentSection } from "@/components/seker/Descent";
 import {
   ConstellationSection,
   ContactSection,
+  SensorToDecisionSection,
   GetItSection,
   HeroSection,
   IndustriesSection,
@@ -14,9 +15,9 @@ import {
   WhyNowSection,
 } from "@/components/seker/Sections";
 
-const TITLE = "SEKER | Ships can lie. Physics cannot.";
+const TITLE = "SEKER | Sovereign intelligence, from sensor to decision";
 const DESCRIPTION =
-  "HERA AI checks every vessel against signals it cannot fake or switch off, and fuses them into one verified answer on dark fleets, sanctions risk and vessel identity.";
+  "SEKER fuses six independent sensors across sea and land into verified intelligence, with a confidence score and the evidence behind every finding.";
 const OG_IMAGE = "https://seker-space.com/og-home.jpg";
 
 export const Route = createFileRoute("/")({
@@ -45,6 +46,7 @@ function Index() {
       <Nav />
       <main>
         <HeroSection />
+        <SensorToDecisionSection />
         <ProblemSection />
         <WhyNowSection />
         <DescentSection />

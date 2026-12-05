@@ -11,12 +11,30 @@ const allCases = [...useCases, cargoClaimCase, originCase, preArrivalCase, trans
 const gold = "border border-gold/60 bg-gold/90 px-6 py-3 font-mono text-xs tracking-[0.22em] text-navy-deep transition-colors hover:bg-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold";
 const outline = "border border-gold/60 px-6 py-3 font-mono text-xs tracking-[0.22em] text-gold transition-colors hover:bg-gold/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold";
 
+type ExtraTab = { slug: string; navName: string; headline: string; items: string[] };
+const EXTRA_TABS: ExtraTab[] = [
+  {
+    slug: "critical-infrastructure",
+    navName: "Critical infrastructure protection",
+    headline: "Know who is over your cable before the anchor drops.",
+    items: ["Loitering alerts over cables and pipelines", "Dark vessels near offshore energy", "Evidence packs for investigations", "Watch over ports and landing sites"],
+  },
+  {
+    slug: "border-security",
+    navName: "Border security",
+    headline: "See the crossing before it happens.",
+    items: ["Activity change detection", "RF emitter mapping", "Night activity by thermal", "Sea and land in one record"],
+  },
+];
+
 export function IndustryExplorer() {
   const [sel, setSel] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const reduce = useReducedMotion();
-  const list = ORDER.map((s) => getIndustry(s)!).filter(Boolean);
-  const i = list[sel]!;
+  const industries = ORDER.map((s) => getIndustry(s)!).filter(Boolean);
+  const list: { slug: string; navName: string }[] = [...industries, ...EXTRA_TABS];
+  const extra = sel >= industries.length ? EXTRA_TABS[sel - industries.length]! : null;
+  const i = industries[Math.min(sel, industries.length - 1)]!;
   const r = i.rebuild;
   const uc = allCases.find((c) => c.id === i.useCaseIds[0]);
 
@@ -56,6 +74,34 @@ export function IndustryExplorer() {
 
       <div className="grid">
         <AnimatePresence initial={false}>
+          {extra ? (
+          <motion.div
+            key={extra.slug}
+            id="ind-panel"
+            role="tabpanel"
+            aria-labelledby={`ind-tab-${extra.slug}`}
+            initial={reduce ? false : { opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: reduce ? 0 : 0.35 }}
+            className="col-start-1 row-start-1 mt-6 min-w-0"
+          >
+            <div className="rounded-lg border border-white/10 bg-navy-deep/80 p-6 sm:p-8">
+              <h3 className="text-balance max-w-3xl text-2xl font-light leading-tight text-foreground sm:text-4xl">{extra.headline}</h3>
+              <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+                {extra.items.map((t) => (
+                  <li key={t} className="flex gap-3">
+                    <span className="mt-2 block h-1.5 w-1.5 shrink-0 rounded-full bg-cyan" />
+                    <p className="text-foreground">{t}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-4">
+              <Link to="/" hash="contact" className={gold}>DISCUSS YOUR USE CASE →</Link>
+            </div>
+          </motion.div>
+          ) : (
           <motion.div
             key={i.slug}
             id="ind-panel"
@@ -98,6 +144,7 @@ export function IndustryExplorer() {
               <Link to="/" hash="contact" className={gold}>{i.closing?.button ?? "DISCUSS YOUR USE CASE"} →</Link>
             </div>
           </motion.div>
+          )}
         </AnimatePresence>
       </div>
     </div>

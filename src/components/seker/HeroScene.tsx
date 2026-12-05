@@ -307,94 +307,120 @@ export function HeroHud({ large = false }: { large?: boolean }) {
   );
 }
 
+type RecordState = {
+  title: string;
+  sub: string;
+  badge: string;
+  tone: "gold" | "amber" | "cyan";
+  rows: [string, string][];
+  rowTone: "cyan" | "amber";
+  confidence: number;
+};
+
+const RECORD_STATES: RecordState[] = [
+  {
+    title: "M/V ARGEST",
+    sub: "IMO 94XXXX7",
+    badge: "VERIFIED",
+    tone: "gold",
+    rowTone: "cyan",
+    rows: [
+      ["Who owns it", "VERIFIED"],
+      ["Flag", "MALTA · CONSISTENT"],
+      ["Cargo", "ABOUT 62,000 T"],
+      ["Last port", "PIRAEUS · 2 DAYS AGO"],
+      ["Meetings at sea, 30 days", "2"],
+      ["Risk", "LOW"],
+    ],
+    confidence: 98,
+  },
+  {
+    title: "UNKNOWN VESSEL",
+    sub: "AIS SILENT",
+    badge: "DARK",
+    tone: "amber",
+    rowTone: "amber",
+    rows: [
+      ["AIS", "SILENT 14 H"],
+      ["SAR", "HULL DETECTED"],
+      ["RF", "DETECTED"],
+      ["Thermal", "DETECTED"],
+      ["Risk", "HIGH"],
+    ],
+    confidence: 91,
+  },
+  {
+    title: "SITE RECORD",
+    sub: "BORDER CROSSING",
+    badge: "WATCHED",
+    tone: "cyan",
+    rowTone: "cyan",
+    rows: [
+      ["Vehicle activity", "+40% VS 30-DAY NORMAL"],
+      ["SAR", "NEW STRUCTURES"],
+      ["RF", "3 NEW EMITTERS"],
+      ["Thermal", "NIGHT ACTIVITY"],
+      ["Risk", "ELEVATED"],
+    ],
+    confidence: 88,
+  },
+];
+
+const BADGE = {
+  gold: "border-gold/40 bg-gold/10 text-gold",
+  amber: "border-amber/50 bg-amber/10 text-amber",
+  cyan: "border-cyan/40 bg-cyan/10 text-cyan",
+};
+
 export function HeroShipCard({ className = "pointer-events-none absolute right-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 lg:block" }: { className?: string }) {
-  const [dark, setDark] = useState(false);
+  const [idx, setIdx] = useState(0);
   useEffect(() => {
-    const id = window.setInterval(() => setDark((d) => !d), 6000);
+    const id = window.setInterval(() => setIdx((n) => (n + 1) % RECORD_STATES.length), 6000);
     return () => window.clearInterval(id);
   }, []);
   return (
     <div className={className}>
       <div className="grid">
-      <div aria-hidden={dark} className={`[grid-area:1/1] transition-opacity duration-1000 motion-reduce:transition-none ${dark ? "opacity-0" : "opacity-100"}`}>
-      <div className="overflow-hidden rounded-sm border border-gold/25 bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md">
-        <div className="flex items-center gap-3 border-b border-gold/15 px-3 py-2">
-          <span className="font-mono text-[13px] tracking-[0.18em] text-gold">HERA AI · SHIP RECORD</span>
-          <span className="h-px flex-1 bg-gold/20" />
-        </div>
-        <div className="flex items-end justify-between border-b border-white/5 px-3 py-3">
-          <div>
-            <p className="font-mono text-[16px] leading-none text-foreground">M/V ARGEST</p>
-            <p className="mt-1.5 font-mono text-[11px] tracking-[0.12em] text-muted-foreground">IMO 94XXXX7</p>
+        {RECORD_STATES.map((st, n) => (
+          <div
+            key={st.title}
+            aria-hidden={n !== idx}
+            className={`[grid-area:1/1] transition-opacity duration-1000 motion-reduce:transition-none ${n === idx ? "opacity-100" : "opacity-0"}`}
+          >
+            <div className={`h-full overflow-hidden rounded-sm border bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md ${st.tone === "amber" ? "border-amber/30" : "border-gold/25"}`}>
+              <div className="flex items-center gap-3 border-b border-gold/15 px-3 py-2">
+                <span className="font-mono text-[13px] tracking-[0.18em] text-gold">HERA AI · RECORD</span>
+                <span className="h-px flex-1 bg-gold/20" />
+              </div>
+              <div className="flex items-end justify-between border-b border-white/5 px-3 py-3">
+                <div>
+                  <p className="font-mono text-[16px] leading-none text-foreground">{st.title}</p>
+                  <p className="mt-1.5 font-mono text-[11px] tracking-[0.12em] text-muted-foreground">{st.sub}</p>
+                </div>
+                <span className={`rounded-[2px] border px-1.5 py-1 font-mono text-[13px] tracking-[0.14em] ${BADGE[st.tone]}`}>{st.badge}</span>
+              </div>
+              <ul className="divide-y divide-white/5">
+                {st.rows.map(([k, v]) => (
+                  <li key={k} className="flex items-center gap-2.5 px-3 py-2">
+                    <span className="flex-1 font-mono text-[11px] tracking-[0.06em] text-muted-foreground">{k}</span>
+                    <span className={`text-right font-mono text-[12px] tracking-[0.08em] ${st.rowTone === "amber" ? "text-amber" : "text-cyan"}`}>{v}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="border-t border-white/5 px-3 py-3">
+                <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.12em] text-muted-foreground">
+                  <span>{n === 0 ? "HERA AI CONFIDENCE" : "CONFIDENCE"}</span>
+                  <span className="text-cyan">{st.confidence}%</span>
+                </div>
+                <div className="mt-1.5 h-[3px] w-full overflow-hidden rounded-full bg-white/10">
+                  <div className="h-full rounded-full bg-cyan" style={{ width: `${st.confidence}%` }} />
+                </div>
+              </div>
+            </div>
           </div>
-          <span className="rounded-[2px] border border-gold/40 bg-gold/10 px-1.5 py-1 font-mono text-[13px] tracking-[0.14em] text-gold">VERIFIED</span>
-        </div>
-        <ul className="divide-y divide-white/5">
-          {[
-            ["Who owns it", "VERIFIED"],
-            ["Flag", "MALTA · CONSISTENT"],
-            ["Cargo", "ABOUT 62,000 T"],
-            ["Last port", "PIRAEUS · 2 DAYS AGO"],
-            ["Meetings at sea, 30 days", "2"],
-            ["Risk", "LOW"],
-          ].map(([k, v]) => (
-            <li key={k} className="flex items-center gap-2.5 px-3 py-2">
-              <span className="flex-1 font-mono text-[11px] tracking-[0.06em] text-muted-foreground">{k}</span>
-              <span className="font-mono text-[12px] tracking-[0.08em] text-cyan">{v}</span>
-            </li>
-          ))}
-        </ul>
-        <div className="border-t border-white/5 px-3 py-3">
-          <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.12em] text-muted-foreground">
-            <span>HERA AI CONFIDENCE</span>
-            <span className="text-cyan">98%</span>
-          </div>
-          <div className="mt-1.5 h-[3px] w-full overflow-hidden rounded-full bg-white/10">
-            <div className="h-full w-[98%] rounded-full bg-cyan" />
-          </div>
-        </div>
+        ))}
       </div>
-      </div>
-      <div aria-hidden={!dark} className={`[grid-area:1/1] transition-opacity duration-1000 motion-reduce:transition-none ${dark ? "opacity-100" : "opacity-0"}`}>
-      <div className="h-full overflow-hidden rounded-sm border border-amber/30 bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md">
-        <div className="flex items-center gap-3 border-b border-gold/15 px-3 py-2">
-          <span className="font-mono text-[13px] tracking-[0.18em] text-gold">HERA AI · SHIP RECORD</span>
-          <span className="h-px flex-1 bg-gold/20" />
-        </div>
-        <div className="flex items-end justify-between border-b border-white/5 px-3 py-3">
-          <div>
-            <p className="font-mono text-[16px] leading-none text-foreground">UNKNOWN VESSEL</p>
-            <p className="mt-1.5 font-mono text-[11px] tracking-[0.12em] text-muted-foreground">AIS SILENT</p>
-          </div>
-          <span className="rounded-[2px] border border-amber/50 bg-amber/10 px-1.5 py-1 font-mono text-[13px] tracking-[0.14em] text-amber">DARK</span>
-        </div>
-        <ul className="divide-y divide-white/5">
-          {[
-            ["AIS", "SILENT 14 H"],
-            ["SAR", "HULL DETECTED"],
-            ["RF", "DETECTED"],
-            ["Thermal", "DETECTED"],
-            ["Risk", "HIGH"],
-          ].map(([k, v]) => (
-            <li key={k} className="flex items-center gap-2.5 px-3 py-2">
-              <span className="flex-1 font-mono text-[11px] tracking-[0.06em] text-muted-foreground">{k}</span>
-              <span className="font-mono text-[12px] tracking-[0.08em] text-amber">{v}</span>
-            </li>
-          ))}
-        </ul>
-        <div className="border-t border-white/5 px-3 py-3">
-          <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.12em] text-muted-foreground">
-            <span>HERA AI CONFIDENCE</span>
-            <span className="text-cyan">91%</span>
-          </div>
-          <div className="mt-1.5 h-[3px] w-full overflow-hidden rounded-full bg-white/10">
-            <div className="h-full w-[91%] rounded-full bg-cyan" />
-          </div>
-        </div>
-      </div>
-      </div>
-      </div>
-      <p className="mt-2 font-mono text-[10px] tracking-[0.18em] text-muted-foreground/70">SAMPLE SHIP</p>
+      <p className="mt-2 font-mono text-[10px] tracking-[0.18em] text-muted-foreground/70">SAMPLE</p>
     </div>
   );
 }

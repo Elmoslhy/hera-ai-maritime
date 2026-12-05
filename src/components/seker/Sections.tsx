@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
 import { Link } from "@tanstack/react-router";
 import { z } from "zod";
 const heroSar = { url: "/media/company-hero-sar-port.jpg" };
@@ -11,24 +12,71 @@ import { IndustryExplorer } from "./IndustryExplorer";
 import { BrandFilm } from "./BrandFilm";
 import { sekerSourceImage } from "@/content/hera-images";
 
-const HERO_SENSOR_GROUPS = [
-  {
-    label: "WHAT THE SHIP SAYS",
-    sensors: [
-      ["AIS-T", "What it reports near the coast"],
-      ["AIS-S", "What it reports on the open ocean"],
-    ],
-  },
-  {
-    label: "WHAT THE SHIP CANNOT HIDE",
-    sensors: [
-      ["SAR", "Radar images of every hull, through cloud and at night"],
-      ["RF", "The radio and radar it cannot sail without"],
-      ["Thermal infrared", "Its engine heat, by day or night"],
-      ["GNSS", "Shows when its position is jammed or faked"],
-    ],
-  },
+const PIPELINE_SENSORS = ["AIS-T", "AIS-S", "SAR", "RF", "THERMAL INFRARED", "GNSS"];
+const PIPELINE_STEPS = [
+  ["01", "SENSE", "Six independent sensors watch sea and land."],
+  ["02", "FUSE", "HERA AI tests every source against the others."],
+  ["03", "PROVE", "Every finding carries a confidence score and the evidence behind it."],
+  ["04", "DECIDE", "Alerts, briefings and API outputs your team can act on and defend."],
 ] as const;
+
+export function SensorToDecisionSection() {
+  const reduce = useReducedMotion();
+  return (
+    <section className="relative bg-navy px-6 py-24">
+      <div className="mx-auto max-w-7xl">
+        <Reveal>
+          <h2 className="text-balance text-3xl font-light tracking-tight text-foreground sm:text-5xl">From sensor to decision</h2>
+        </Reveal>
+        <div className="relative mt-14">
+          {/* connector: horizontal on desktop, vertical on mobile */}
+          <div aria-hidden className="absolute left-[7px] top-2 bottom-2 w-px bg-cyan/40 lg:left-0 lg:right-0 lg:top-[7px] lg:bottom-auto lg:h-px lg:w-auto" />
+          {!reduce && (
+            <>
+              <motion.span
+                aria-hidden
+                className="absolute left-0 top-0 hidden h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:block"
+                initial={{ left: "0%", opacity: 0 }}
+                whileInView={{ left: ["0%", "75%"], opacity: [0, 1, 1, 0] }}
+                viewport={{ once: true, amount: 0.5 }}
+                transition={{ duration: 2.4, ease: "easeInOut", delay: 0.3 }}
+              />
+              <motion.span
+                aria-hidden
+                className="absolute left-0 top-0 h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:hidden"
+                initial={{ top: "0%", opacity: 0 }}
+                whileInView={{ top: ["0%", "85%"], opacity: [0, 1, 1, 0] }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 2.4, ease: "easeInOut", delay: 0.3 }}
+              />
+            </>
+          )}
+          <ol className="relative grid gap-10 lg:grid-cols-4 lg:gap-8">
+            {PIPELINE_STEPS.map(([num, name, text], i) => (
+              <li key={name} className="relative pl-10 lg:pl-0 lg:pt-10">
+                <span aria-hidden className="absolute left-0 top-0 h-[15px] w-[15px] rounded-full border border-cyan bg-navy" />
+                <Reveal delay={i * 0.1}>
+                  <p className="font-mono text-[13px] tracking-[0.2em] text-gold">{num} {name}</p>
+                  <p className="text-pretty mt-3 text-base leading-relaxed text-foreground">{text}</p>
+                  {i === 0 && (
+                    <div className="mt-5">
+                      <span className="rounded-[2px] border border-cyan/40 bg-cyan/10 px-1.5 py-0.5 font-mono text-[9px] tracking-[0.14em] text-cyan">ALL LIVE TODAY</span>
+                      <ul className="mt-3 flex flex-wrap gap-2">
+                        {PIPELINE_SENSORS.map((c) => (
+                          <li key={c} className="rounded-full border border-cyan/25 bg-cyan/5 px-3 py-1.5 font-mono text-[10px] tracking-[0.18em] text-cyan">{c}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </Reveal>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 export function HeroSection() {
   return (
@@ -42,8 +90,9 @@ export function HeroSection() {
           <SekerLogo className="mx-auto w-[min(72vw,460px)] text-foreground" />
         </Reveal>
         <Reveal delay={0.15}>
-          <h1 className="text-balance mt-8 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
-            Ships can lie. Physics cannot.
+          <p className="mt-8 font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">SOVEREIGN INTELLIGENCE · SEA AND LAND</p>
+          <h1 className="text-balance mt-4 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
+            From sensor to decision.
           </h1>
         </Reveal>
         <Reveal delay={0.3}>
@@ -51,32 +100,8 @@ export function HeroSection() {
             {/* soft navy scrim so the copy stays readable over the bright side of the Earth */}
             <div className="pointer-events-none absolute -inset-x-12 -inset-y-9 bg-[radial-gradient(ellipse_at_center,rgba(6,12,21,0.9)_0%,rgba(6,12,21,0.6)_45%,transparent_76%)] blur-2xl" />
             <p className="hero-lead relative text-pretty text-[15px] font-normal leading-[1.75] text-foreground/90 sm:text-lg">
-              HERA AI checks every vessel against signals it cannot fake or switch off, and fuses them into one verified answer on dark fleets, sanctions risk and vessel identity.
+              SEKER fuses six independent sensors across sea and land into evidence you can act on. Every finding is tested against every source and carries a confidence score, under European control from the first signal to the final decision.
             </p>
-          </div>
-        </Reveal>
-
-        <Reveal delay={0.4}>
-          <div className="mx-auto mt-9 w-full max-w-4xl lg:max-w-[780px]">
-            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
-              <p className="font-mono text-[11px] tracking-[0.2em] text-gold">Six sensors. One verified answer.</p>
-              <span className="rounded-[2px] border border-cyan/40 bg-cyan/10 px-1.5 py-0.5 font-mono text-[9px] tracking-[0.14em] whitespace-nowrap text-cyan">ALL LIVE TODAY</span>
-            </div>
-            <div className="mt-4 grid gap-4 text-left xl:grid-cols-[2fr_4fr]">
-              {HERO_SENSOR_GROUPS.map((g) => (
-                <div key={g.label}>
-                  <p className="font-mono text-[9px] tracking-[0.2em] text-muted-foreground">{g.label}</p>
-                  <ul className={`mt-2 grid grid-cols-2 gap-2 ${g.sensors.length > 2 ? "sm:grid-cols-4" : ""}`}>
-                    {g.sensors.map(([name, caption]) => (
-                      <li key={name} className="rounded-sm border border-white/10 bg-[#060d18]/70 p-3 backdrop-blur-md">
-                        <p className="font-mono text-[12px] font-bold tracking-[0.08em] text-foreground">{name}</p>
-                        <p className="text-pretty mt-2 text-[12px] leading-snug text-muted-foreground">{caption}</p>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
           </div>
         </Reveal>
 
@@ -87,7 +112,7 @@ export function HeroSection() {
               hash="film"
               className="inline-block bg-gold px-9 py-4 font-mono text-sm font-bold tracking-[0.22em] text-navy-deep transition-opacity hover:opacity-90"
             >
-              SEE WHAT AIS MISSES →
+              SEE IT IN ACTION →
             </Link>
             <Link to="/" hash="contact" className="text-sm text-foreground underline decoration-gold/60 underline-offset-4 hover:text-gold">
               Book a demo
@@ -250,7 +275,7 @@ export function IndustriesSection() {
         <Reveal className="text-center">
           <p className="text-eyebrow text-gold">Industries</p>
           <h2 className="text-balance mx-auto mt-6 max-w-3xl text-3xl font-light tracking-tight text-foreground sm:text-5xl">
-            Built for the industries that run on the sea.
+            Built for decisions at sea and on land.
           </h2>
         </Reveal>
         <IndustryExplorer />

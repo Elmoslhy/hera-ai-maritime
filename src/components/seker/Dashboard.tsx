@@ -438,7 +438,7 @@ export function WindowChrome({ children, hideSignalCount = false }: { children: 
         <div className="mr-auto">
           <p className="text-lg font-light tracking-wide text-cyan">HERA AI</p>
           <p className="font-mono text-[8px] tracking-[0.24em] text-muted-foreground">
-            MARITIME INTELLIGENCE PLATFORM
+            INTELLIGENCE PLATFORM
           </p>
         </div>
         <div className="flex items-center gap-3 rounded border border-white/10 bg-white/[0.03] px-3 py-1.5 font-mono text-[10px] tracking-[0.16em]">
