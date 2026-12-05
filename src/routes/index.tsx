@@ -14,9 +14,10 @@ import {
   WhyNowSection,
 } from "@/components/seker/Sections";
 
-const TITLE = "SEKER | Independent maritime intelligence";
+const TITLE = "SEKER | Ships can lie. Physics cannot.";
 const DESCRIPTION =
-  "The truth about every ship at sea: who it is, who owns it, where it has been and what it is doing. Checked against independent data, with a confidence score on every answer.";
+  "HERA AI checks every vessel against signals it cannot fake or switch off, and fuses them into one verified answer on dark fleets, sanctions risk and vessel identity.";
+const OG_IMAGE = "https://seker-space.com/og-home.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -26,7 +27,12 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://seker-space.com/" },
+      { property: "og:image", content: OG_IMAGE },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: OG_IMAGE },
     ],
   }),
   component: Index,

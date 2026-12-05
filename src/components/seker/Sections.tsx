@@ -11,24 +11,13 @@ import { IndustryExplorer } from "./IndustryExplorer";
 import { BrandFilm } from "./BrandFilm";
 import { sekerSourceImage } from "@/content/hera-images";
 
-// A lowercase "i" drawn with a gold point. The real glyph stays in place so the
-// word keeps its exact spacing, but its ink is hidden and the stem and point are
-// redrawn from the measured geometry of the headline font.
-function GoldPointI() {
-  return (
-    <span className="relative inline-block leading-[1.21] text-transparent">
-      i
-      <span
-        aria-hidden
-        className="absolute bottom-[0.245em] left-[0.0635em] h-[0.55em] w-[0.13em] bg-foreground"
-      />
-      <span
-        aria-hidden
-        className="absolute left-[0.056em] top-[0.2em] h-[0.145em] w-[0.145em] rounded-full bg-gold"
-      />
-    </span>
-  );
-}
+const HERO_SENSORS = [
+  { name: "AIS-T", caption: "What the ship reports near the coast", live: true },
+  { name: "AIS-S", caption: "What the ship reports on the open ocean", live: true },
+  { name: "RF", caption: "The radio and radar it cannot sail without", live: false },
+  { name: "Thermal infrared", caption: "Its engine heat, by day or night", live: false },
+  { name: "GNSS", caption: "Shows when its position is jammed or faked", live: false },
+] as const;
 
 export function HeroSection() {
   return (
@@ -42,13 +31,8 @@ export function HeroSection() {
           <SekerLogo className="mx-auto w-[min(72vw,460px)] text-foreground" />
         </Reveal>
         <Reveal delay={0.15}>
-          <h1
-            aria-label="Trusted Maritime Intelligence."
-            className="text-balance mt-8 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl"
-          >
-            Trusted
-            <br />
-            <span className="font-bold">Mar<GoldPointI />t<GoldPointI />me Intell<GoldPointI />gence.</span>
+          <h1 className="text-balance mt-8 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
+            Ships can lie. Physics cannot.
           </h1>
         </Reveal>
         <Reveal delay={0.3}>
@@ -56,24 +40,45 @@ export function HeroSection() {
             {/* soft navy scrim so the copy stays readable over the bright side of the Earth */}
             <div className="pointer-events-none absolute -inset-x-12 -inset-y-9 bg-[radial-gradient(ellipse_at_center,rgba(6,12,21,0.9)_0%,rgba(6,12,21,0.6)_45%,transparent_76%)] blur-2xl" />
             <p className="hero-lead relative text-pretty text-[15px] font-normal leading-[1.75] text-foreground/90 sm:text-lg">
-              SEKER's HERA AI platform aggregates and analyses vessel tracking,
-              identity and sanctions data allowing you to identify potentially
-              suspicious activity, support vessel due diligence and monitor risks.
-              <br className="hidden sm:block" />
-              Every answer is checked against independent data.
-
+              HERA AI checks every vessel against signals it cannot fake or switch off, and fuses them into one verified answer on dark fleets, sanctions risk and vessel identity.
             </p>
           </div>
         </Reveal>
 
-        <Reveal delay={0.45}>
-          <Link
-            to="/"
-            hash="contact"
-            className="mt-10 inline-block bg-gold px-9 py-4 font-mono text-sm font-bold tracking-[0.22em] text-navy-deep transition-opacity hover:opacity-90"
-          >
-            BOOK A DEMO →
-          </Link>
+        <Reveal delay={0.4}>
+          <div className="mx-auto mt-9 w-full max-w-4xl lg:max-w-[760px]">
+            <p className="font-mono text-[11px] tracking-[0.2em] text-gold">Five sensors. One verified answer.</p>
+            <ul className="mt-4 grid grid-cols-2 gap-2 text-left sm:grid-cols-3 lg:grid-cols-5">
+              {HERO_SENSORS.map((s) => (
+                <li key={s.name} className="rounded-sm border border-white/10 bg-[#060d18]/70 p-3 backdrop-blur-md">
+                  <p className="font-mono text-[12px] font-bold tracking-[0.08em] text-foreground">{s.name}</p>
+                  <span
+                    className={`mt-1.5 inline-block rounded-[2px] border px-1.5 py-0.5 font-mono text-[9px] tracking-[0.14em] ${
+                      s.live ? "border-cyan/40 bg-cyan/10 text-cyan" : "border-gold/40 bg-gold/10 text-gold"
+                    }`}
+                  >
+                    {s.live ? "LIVE" : "SEKER-1 · 2028"}
+                  </span>
+                  <p className="text-pretty mt-2 text-[12px] leading-snug text-muted-foreground">{s.caption}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
+
+        <Reveal delay={0.5}>
+          <div className="mt-9 flex flex-col items-center gap-4 sm:flex-row sm:gap-8">
+            <Link
+              to="/"
+              hash="film"
+              className="inline-block bg-gold px-9 py-4 font-mono text-sm font-bold tracking-[0.22em] text-navy-deep transition-opacity hover:opacity-90"
+            >
+              SEE WHAT AIS MISSES →
+            </Link>
+            <Link to="/" hash="contact" className="text-sm text-foreground underline decoration-gold/60 underline-offset-4 hover:text-gold">
+              Book a demo
+            </Link>
+          </div>
         </Reveal>
       </div>
       <div className="absolute bottom-4 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2">
@@ -248,6 +253,7 @@ const WHY: [string, string][] = [
 ];
 
 const CHIPS = ["SHIP REGISTRY", "AIS-T", "AIS-S", "SAR", "OPTICAL", "PORT SOURCES", "SANCTIONS LISTS", "FUSED IN HERA AI"];
+const SEKER1_CHIPS = ["RF", "THERMAL INFRARED", "GNSS"];
 
 export function ConstellationSection() {
   return (
@@ -293,6 +299,12 @@ export function ConstellationSection() {
                 }`}
               >
                 {c}
+              </span>
+            ))}
+            {SEKER1_CHIPS.map((c) => (
+              <span key={c} className="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold/5 px-3 py-1.5 font-mono text-[10px] tracking-[0.18em] text-foreground">
+                {c}
+                <span className="text-gold">SEKER-1 · 2028</span>
               </span>
             ))}
           </div>
@@ -341,6 +353,7 @@ export function ProblemSection() {
             <br />You know how sure we are before you act.
           </p>
         </Reveal>
+        <div id="film" className="scroll-mt-24" />
         <Reveal delay={0.1} className="mt-16">
           <p className="text-eyebrow text-gold">See it working</p>
           <h2 className="text-balance mx-auto mt-4 max-w-3xl text-2xl font-light tracking-tight text-foreground sm:text-4xl">

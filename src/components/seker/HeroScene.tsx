@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import satellite from "@/assets/satellite-real.png";
 import earthTexture from "@/assets/earth-texture.jpg";
 
@@ -308,8 +308,15 @@ export function HeroHud({ large = false }: { large?: boolean }) {
 }
 
 export function HeroShipCard() {
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    const id = window.setInterval(() => setDark((d) => !d), 6000);
+    return () => window.clearInterval(id);
+  }, []);
   return (
     <div className="pointer-events-none absolute right-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 lg:block">
+      <div className="grid">
+      <div aria-hidden={dark} className={`[grid-area:1/1] transition-opacity duration-1000 motion-reduce:transition-none ${dark ? "opacity-0" : "opacity-100"}`}>
       <div className="overflow-hidden rounded-sm border border-gold/25 bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md">
         <div className="flex items-center gap-3 border-b border-gold/15 px-3 py-2">
           <span className="font-mono text-[13px] tracking-[0.18em] text-gold">HERA AI · SHIP RECORD</span>
@@ -346,6 +353,46 @@ export function HeroShipCard() {
             <div className="h-full w-[98%] rounded-full bg-cyan" />
           </div>
         </div>
+      </div>
+      </div>
+      <div aria-hidden={!dark} className={`[grid-area:1/1] transition-opacity duration-1000 motion-reduce:transition-none ${dark ? "opacity-100" : "opacity-0"}`}>
+      <div className="h-full overflow-hidden rounded-sm border border-amber/30 bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md">
+        <div className="flex items-center gap-3 border-b border-gold/15 px-3 py-2">
+          <span className="font-mono text-[13px] tracking-[0.18em] text-gold">HERA AI · SHIP RECORD</span>
+          <span className="h-px flex-1 bg-gold/20" />
+        </div>
+        <div className="flex items-end justify-between border-b border-white/5 px-3 py-3">
+          <div>
+            <p className="font-mono text-[16px] leading-none text-foreground">UNKNOWN VESSEL</p>
+            <p className="mt-1.5 font-mono text-[11px] tracking-[0.12em] text-muted-foreground">AIS SILENT</p>
+          </div>
+          <span className="rounded-[2px] border border-amber/50 bg-amber/10 px-1.5 py-1 font-mono text-[13px] tracking-[0.14em] text-amber">DARK</span>
+        </div>
+        <ul className="divide-y divide-white/5">
+          {[
+            ["AIS", "SILENT 14 H"],
+            ["RF", "DETECTED"],
+            ["Thermal", "DETECTED"],
+            ["Meetings at sea, 30 days", "3"],
+            ["Risk", "HIGH"],
+          ].map(([k, v]) => (
+            <li key={k} className="flex items-center gap-2.5 px-3 py-2">
+              <span className="flex-1 font-mono text-[11px] tracking-[0.06em] text-muted-foreground">{k}</span>
+              <span className="font-mono text-[12px] tracking-[0.08em] text-amber">{v}</span>
+            </li>
+          ))}
+        </ul>
+        <div className="border-t border-white/5 px-3 py-3">
+          <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.12em] text-muted-foreground">
+            <span>HERA AI CONFIDENCE</span>
+            <span className="text-cyan">91%</span>
+          </div>
+          <div className="mt-1.5 h-[3px] w-full overflow-hidden rounded-full bg-white/10">
+            <div className="h-full w-[91%] rounded-full bg-cyan" />
+          </div>
+        </div>
+      </div>
+      </div>
       </div>
       <p className="mt-2 font-mono text-[10px] tracking-[0.18em] text-muted-foreground/70">SAMPLE SHIP</p>
     </div>
