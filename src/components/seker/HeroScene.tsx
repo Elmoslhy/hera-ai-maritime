@@ -307,7 +307,7 @@ export function HeroHud({ large = false }: { large?: boolean }) {
   );
 }
 
-export function HeroShipCard({ className = "pointer-events-none absolute right-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 2xl:block" }: { className?: string }) {
+export function HeroShipCard({ className = "pointer-events-none absolute right-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 lg:block" }: { className?: string }) {
   const [dark, setDark] = useState(false);
   useEffect(() => {
     const id = window.setInterval(() => setDark((d) => !d), 6000);

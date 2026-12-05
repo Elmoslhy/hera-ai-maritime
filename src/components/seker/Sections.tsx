@@ -37,7 +37,7 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-navy-deep" />
       <HeroScene />
       <HeroShipCard />
-      <div className="relative z-10 flex flex-col items-center px-6 text-center">
+      <div className="relative z-10 flex w-full flex-col items-center px-6 text-center lg:pl-8 lg:pr-[340px] 2xl:px-6">
         <Reveal>
           <SekerLogo className="mx-auto w-[min(72vw,460px)] text-foreground" />
         </Reveal>
@@ -62,7 +62,7 @@ export function HeroSection() {
               <p className="font-mono text-[11px] tracking-[0.2em] text-gold">Six sensors. One verified answer.</p>
               <span className="rounded-[2px] border border-cyan/40 bg-cyan/10 px-1.5 py-0.5 font-mono text-[9px] tracking-[0.14em] whitespace-nowrap text-cyan">ALL LIVE TODAY</span>
             </div>
-            <div className="mt-4 grid gap-4 text-left lg:grid-cols-[2fr_4fr]">
+            <div className="mt-4 grid gap-4 text-left xl:grid-cols-[2fr_4fr]">
               {HERO_SENSOR_GROUPS.map((g) => (
                 <div key={g.label}>
                   <p className="font-mono text-[9px] tracking-[0.2em] text-muted-foreground">{g.label}</p>
@@ -93,9 +93,6 @@ export function HeroSection() {
               Book a demo
             </Link>
           </div>
-        </Reveal>
-        <Reveal delay={0.6}>
-          <HeroShipCard className="pointer-events-none mx-auto mt-12 hidden w-[286px] text-left md:block 2xl:hidden" />
         </Reveal>
       </div>
       <div className="absolute bottom-4 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2">
