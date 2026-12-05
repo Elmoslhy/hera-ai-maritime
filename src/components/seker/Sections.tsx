@@ -8,6 +8,7 @@ import { SekerLogo } from "./Logo";
 import { HeroScene, HeroShipCard } from "./HeroScene";
 import { Reveal, SectionBackground } from "./primitives";
 import { IndustryExplorer } from "./IndustryExplorer";
+import { BrandFilm } from "./BrandFilm";
 import { sekerSourceImage } from "@/content/hera-images";
 
 // A lowercase "i" drawn with a gold point. The real glyph stays in place so the
@@ -340,22 +341,28 @@ export function ProblemSection() {
             <br />You know how sure we are before you act.
           </p>
         </Reveal>
-        <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm sm:grid-cols-3">
-          <StatBlock value={<span className="font-mono text-5xl text-cyan">978</span>} label="Shadow fleet tankers, 18.5% of the world's tanker fleet" />
-          <StatBlock value={<span className="font-mono text-5xl text-gold">80%+</span>} label="Of world trade by volume moves by sea" />
-          <StatBlock value={<span className="font-mono text-5xl text-alert">22</span>} label="GPS spoofing hotspots on the busiest sea lanes" />
-        </div>
-        <Reveal>
-          <p className="mt-12 font-mono text-xs uppercase tracking-[0.2em] text-gold">THE COST OF HIDDEN SHIPS AND HOW HERA AI HELPS</p>
+        <Reveal delay={0.1} className="mt-16">
+          <p className="text-eyebrow text-gold">See it working</p>
+          <h2 className="text-balance mx-auto mt-4 max-w-3xl text-2xl font-light tracking-tight text-foreground sm:text-4xl">
+            Three minutes. How HERA AI finds the ships that do not want to be seen.
+          </h2>
+          <p className="text-pretty mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+            Dark ships, meetings at sea, spoofed positions and cargo that is not
+            declared, shown in the platform your team would use.
+          </p>
         </Reveal>
-        <div className="mt-5 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm sm:grid-cols-3">
-          <StatBlock value={<span className="font-mono text-5xl text-gold">$426–652bn</span>} label={"Annual global illegal drug trade\nMajority moves by sea"} hera="Flags ships that go dark, meet at sea or change identity before they reach port." />
-          <StatBlock value={<span className="font-mono text-5xl text-cyan">$26–50bn</span>} label="Lost to illegal fishing every year, worldwide" hera="Shows which fishing ships switched off or worked where they should not be." />
-          <StatBlock value={<span className="font-mono text-5xl text-alert">$275M</span>} label="One US sanctions penalty for ships with spoofed AIS" hera="Screens every ship and its owners on five official lists, with a full audit trail." />
-        </div>
-        <p className="mt-5 font-mono text-[10px] leading-relaxed tracking-[0.18em] text-muted-foreground/70">
-          UNCTAD · S&amp;P GLOBAL 2025 · GEORGIA TECH 2026 · GFI 2017 · UNODC 2026 · SUMAILA ET AL. 2020 · OFAC 2026
-        </p>
+        <Reveal delay={0.15} className="mt-10">
+          <BrandFilm />
+        </Reveal>
+        <Reveal delay={0.2} className="mt-10">
+          <Link
+            to="/"
+            hash="contact"
+            className="inline-block bg-gold px-9 py-4 font-mono text-sm font-bold tracking-[0.22em] text-navy-deep transition-opacity hover:opacity-90"
+          >
+            BOOK A DEMO →
+          </Link>
+        </Reveal>
       </div>
     </section>
   );

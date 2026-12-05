@@ -8,3 +8,4 @@
 - [x] Update the specified capability statuses, live figure and development lines and verify the affected pages.
 - [x] Draw gold points on the headline i's and a gold dot on the Seker logo, then verify desktop and phone.
 - [x] Put the Earth photo behind the satellite on the SEKER-1 · SEKER-2 page and verify desktop and phone.
+- [x] Replace the homepage market-sizing stat cards with the company film and verify playback on desktop and phone.
