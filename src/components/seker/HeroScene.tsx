@@ -307,14 +307,14 @@ export function HeroHud({ large = false }: { large?: boolean }) {
   );
 }
 
-export function HeroShipCard() {
+export function HeroShipCard({ className = "pointer-events-none absolute right-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 2xl:block" }: { className?: string }) {
   const [dark, setDark] = useState(false);
   useEffect(() => {
     const id = window.setInterval(() => setDark((d) => !d), 6000);
     return () => window.clearInterval(id);
   }, []);
   return (
-    <div className="pointer-events-none absolute right-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 lg:block">
+    <div className={className}>
       <div className="grid">
       <div aria-hidden={dark} className={`[grid-area:1/1] transition-opacity duration-1000 motion-reduce:transition-none ${dark ? "opacity-0" : "opacity-100"}`}>
       <div className="overflow-hidden rounded-sm border border-gold/25 bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md">

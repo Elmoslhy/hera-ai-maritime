@@ -94,6 +94,9 @@ export function HeroSection() {
             </Link>
           </div>
         </Reveal>
+        <Reveal delay={0.6}>
+          <HeroShipCard className="pointer-events-none mx-auto mt-12 hidden w-[286px] text-left md:block 2xl:hidden" />
+        </Reveal>
       </div>
       <div className="absolute bottom-4 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2">
         <span className="font-mono text-[9px] tracking-[0.3em] text-muted-foreground/70">
