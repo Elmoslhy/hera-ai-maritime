@@ -96,7 +96,7 @@ export function HeroSection() {
           <SekerLogo className="mx-auto w-[min(72vw,460px)] text-foreground" />
         </Reveal>
         <Reveal delay={0.15}>
-          <p className="mt-8 font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">SOVEREIGN INTELLIGENCE · SEA AND LAND</p>
+          <p className="mt-8 font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">INTELLIGENCE · SEA AND LAND</p>
           <h1 className="text-balance mt-4 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
             From sensor to decision.
           </h1>
