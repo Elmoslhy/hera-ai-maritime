@@ -11,12 +11,23 @@ import { IndustryExplorer } from "./IndustryExplorer";
 import { BrandFilm } from "./BrandFilm";
 import { sekerSourceImage } from "@/content/hera-images";
 
-const HERO_SENSORS = [
-  { name: "AIS-T", caption: "What the ship reports near the coast", live: true },
-  { name: "AIS-S", caption: "What the ship reports on the open ocean", live: true },
-  { name: "RF", caption: "The radio and radar it cannot sail without", live: false },
-  { name: "Thermal infrared", caption: "Its engine heat, by day or night", live: false },
-  { name: "GNSS", caption: "Shows when its position is jammed or faked", live: false },
+const HERO_SENSOR_GROUPS = [
+  {
+    label: "WHAT THE SHIP SAYS",
+    sensors: [
+      ["AIS-T", "What it reports near the coast"],
+      ["AIS-S", "What it reports on the open ocean"],
+    ],
+  },
+  {
+    label: "WHAT THE SHIP CANNOT HIDE",
+    sensors: [
+      ["SAR", "Radar images of every hull, through cloud and at night"],
+      ["RF", "The radio and radar it cannot sail without"],
+      ["Thermal infrared", "Its engine heat, by day or night"],
+      ["GNSS", "Shows when its position is jammed or faked"],
+    ],
+  },
 ] as const;
 
 export function HeroSection() {
@@ -46,23 +57,26 @@ export function HeroSection() {
         </Reveal>
 
         <Reveal delay={0.4}>
-          <div className="mx-auto mt-9 w-full max-w-4xl lg:max-w-[760px]">
-            <p className="font-mono text-[11px] tracking-[0.2em] text-gold">Five sensors. One verified answer.</p>
-            <ul className="mt-4 grid grid-cols-2 gap-2 text-left sm:grid-cols-3 lg:grid-cols-5">
-              {HERO_SENSORS.map((s) => (
-                <li key={s.name} className="rounded-sm border border-white/10 bg-[#060d18]/70 p-3 backdrop-blur-md">
-                  <p className="font-mono text-[12px] font-bold tracking-[0.08em] text-foreground">{s.name}</p>
-                  <span
-                    className={`mt-1.5 inline-block rounded-[2px] border px-1.5 py-0.5 font-mono text-[9px] tracking-[0.14em] ${
-                      s.live ? "border-cyan/40 bg-cyan/10 text-cyan" : "border-gold/40 bg-gold/10 text-gold"
-                    }`}
-                  >
-                    {s.live ? "LIVE" : "SEKER-1 · 2028"}
-                  </span>
-                  <p className="text-pretty mt-2 text-[12px] leading-snug text-muted-foreground">{s.caption}</p>
-                </li>
+          <div className="mx-auto mt-9 w-full max-w-4xl lg:max-w-[780px]">
+            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+              <p className="font-mono text-[11px] tracking-[0.2em] text-gold">Six sensors. One verified answer.</p>
+              <span className="rounded-[2px] border border-cyan/40 bg-cyan/10 px-1.5 py-0.5 font-mono text-[9px] tracking-[0.14em] whitespace-nowrap text-cyan">ALL LIVE TODAY</span>
+            </div>
+            <div className="mt-4 grid gap-4 text-left lg:grid-cols-[2fr_4fr]">
+              {HERO_SENSOR_GROUPS.map((g) => (
+                <div key={g.label}>
+                  <p className="font-mono text-[9px] tracking-[0.2em] text-muted-foreground">{g.label}</p>
+                  <ul className={`mt-2 grid grid-cols-2 gap-2 ${g.sensors.length > 2 ? "sm:grid-cols-4" : ""}`}>
+                    {g.sensors.map(([name, caption]) => (
+                      <li key={name} className="rounded-sm border border-white/10 bg-[#060d18]/70 p-3 backdrop-blur-md">
+                        <p className="font-mono text-[12px] font-bold tracking-[0.08em] text-foreground">{name}</p>
+                        <p className="text-pretty mt-2 text-[12px] leading-snug text-muted-foreground">{caption}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
         </Reveal>
 
@@ -252,8 +266,7 @@ const WHY: [string, string][] = [
   ["SOVEREIGN BY DESIGN", "An EU-developed maritime intelligence platform with EU-owned intellectual property, EU-based operations, and sensitive data stored, analysed and accessed exclusively within the EU."],
 ];
 
-const CHIPS = ["SHIP REGISTRY", "AIS-T", "AIS-S", "SAR", "OPTICAL", "PORT SOURCES", "SANCTIONS LISTS", "FUSED IN HERA AI"];
-const SEKER1_CHIPS = ["RF", "THERMAL INFRARED", "GNSS"];
+const CHIPS = ["SHIP REGISTRY", "AIS-T", "AIS-S", "SAR", "RF", "THERMAL INFRARED", "GNSS", "OPTICAL", "PORT SOURCES", "SANCTIONS LISTS", "FUSED IN HERA AI"];
 
 export function ConstellationSection() {
   return (
@@ -299,12 +312,6 @@ export function ConstellationSection() {
                 }`}
               >
                 {c}
-              </span>
-            ))}
-            {SEKER1_CHIPS.map((c) => (
-              <span key={c} className="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold/5 px-3 py-1.5 font-mono text-[10px] tracking-[0.18em] text-foreground">
-                {c}
-                <span className="text-gold">SEKER-1 · 2028</span>
               </span>
             ))}
           </div>

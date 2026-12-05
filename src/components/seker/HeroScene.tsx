@@ -371,9 +371,9 @@ export function HeroShipCard() {
         <ul className="divide-y divide-white/5">
           {[
             ["AIS", "SILENT 14 H"],
+            ["SAR", "HULL DETECTED"],
             ["RF", "DETECTED"],
             ["Thermal", "DETECTED"],
-            ["Meetings at sea, 30 days", "3"],
             ["Risk", "HIGH"],
           ].map(([k, v]) => (
             <li key={k} className="flex items-center gap-2.5 px-3 py-2">
