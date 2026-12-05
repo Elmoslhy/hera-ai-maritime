@@ -100,7 +100,7 @@ export function HeroSection() {
             {/* soft navy scrim so the copy stays readable over the bright side of the Earth */}
             <div className="pointer-events-none absolute -inset-x-12 -inset-y-9 bg-[radial-gradient(ellipse_at_center,rgba(6,12,21,0.9)_0%,rgba(6,12,21,0.6)_45%,transparent_76%)] blur-2xl" />
             <p className="hero-lead relative text-pretty text-[15px] font-normal leading-[1.75] text-foreground/90 sm:text-lg">
-              SEKER fuses six independent sensors across sea and land into evidence you can act on. Every finding is tested against every source and carries a confidence score, under European control from the first signal to the final decision.
+              SEKER fuses six independent sensors across sea and land into evidence you can act on. Every finding is tested against every source and carries a confidence score, from Luxembourg, from the first signal to the final decision.
             </p>
           </div>
         </Reveal>
