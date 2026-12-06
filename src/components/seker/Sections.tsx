@@ -108,7 +108,7 @@ export function HeroSection() {
           <div className="relative mt-8">
             {/* soft navy scrim so the gold label stays readable over the bright side of the Earth */}
             <div className="pointer-events-none absolute -inset-x-8 -inset-y-3 bg-[radial-gradient(ellipse_at_center,rgba(6,12,21,0.95)_0%,rgba(6,12,21,0.74)_58%,transparent_80%)] blur-md" />
-            <p className="relative font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">SEKER SPACE INTELLIGENCE</p>
+            <p className="relative font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">SPACE INTELLIGENCE</p>
           </div>
           <h1 aria-label="Precise intelligence for critical decisions." className="text-balance mt-4 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
             Prec<DotI />se <DotI />ntell<DotI />gence<br />for cr<DotI />t<DotI />cal dec<DotI />s<DotI />ons.
