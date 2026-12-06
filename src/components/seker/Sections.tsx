@@ -97,8 +97,8 @@ export function HeroSection() {
         </Reveal>
         <Reveal delay={0.15}>
           <p className="mt-8 font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">INTELLIGENCE · SEA AND LAND</p>
-          <h1 className="text-balance mt-4 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
-            From sensor to decision.
+          <h1 aria-label="Accurate Intelligence" className="text-balance mt-4 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
+            Accurate <span className="relative inline-block">I<span aria-hidden="true" className="absolute left-1/2 top-[0.02em] h-[0.11em] w-[0.11em] -translate-x-1/2 rounded-full bg-gold" /></span>ntell<span className="relative inline-block text-transparent before:absolute before:inset-0 before:text-foreground before:content-['ı']">i<span aria-hidden="true" className="absolute left-1/2 top-[0.23em] h-[0.11em] w-[0.11em] -translate-x-1/2 rounded-full bg-gold" /></span>gence
           </h1>
         </Reveal>
         <Reveal delay={0.3}>
