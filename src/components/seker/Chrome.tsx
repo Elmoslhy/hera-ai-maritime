@@ -115,7 +115,7 @@ function LanguageMenu() {
         <ChevronDown className={`h-3 w-3 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className="absolute end-0 top-full w-40 pt-3">
+        <div className="absolute end-0 top-full w-48 pt-3">
           <ul className="rounded-lg border border-white/10 bg-navy/90 p-2 backdrop-blur">
             {links.map((l) => (
               <li key={l.locale}>
