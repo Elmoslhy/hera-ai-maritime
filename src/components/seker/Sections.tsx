@@ -25,13 +25,24 @@ const PIPELINE_STEPS = [
 export function NameSection() {
   return (
     <section className="bg-navy-deep px-6 py-20">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
         <Reveal>
           <p className="font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">OUR NAME</p>
           <h2 className="text-balance mt-4 text-3xl font-light tracking-tight text-foreground sm:text-5xl">Named after the ancient Egyptian falcon.</h2>
           <p className="text-pretty mt-5 max-w-2xl text-lg font-light leading-relaxed text-foreground/85">
             Seker, also spelled Sokar, is the ancient Egyptian falcon. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.
           </p>
+        </Reveal>
+        <Reveal>
+          <img
+            src="/media/seker-falcon.jpg"
+            alt="A falcon with grey and ivory feathers and an attentive gaze."
+            width={1448}
+            height={1086}
+            loading="lazy"
+            decoding="async"
+            className="aspect-[4/3] w-full rounded-lg object-cover"
+          />
         </Reveal>
       </div>
     </section>

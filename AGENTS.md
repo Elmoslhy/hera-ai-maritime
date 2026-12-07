@@ -17,6 +17,7 @@
 - The /intelligence tasking screen (TaskingMap.tsx) lazy-loads MapLibre on scroll with EOX Sentinel-2 cloudless 2016 tiles only (later years are non-commercial), and falls back to public/tasking-final.jpg without WebGL.
 - Keep supplied HERA AI image pointers and industry-to-image mapping in src/content/hera-images.ts so placements share the original full-resolution media and descriptive alt text.
 - Serve HERA AI and company images as plain files in public/media, because the externally hosted site does not provide the Lovable asset gateway.
+- Serve the homepage name-introduction falcon portrait from public/media alongside its shared translated section, so all languages and the external host display the same image.
 - Serve the company film as a plain file in public/film and keep it under the repository's 10 MB per-file limit, with playback started only on request, so the externally hosted site can deliver it and the page stays light for visitors who skip it.
 - Select company film and matching poster by locale through src/content/brand-film.ts, so Arabic can use its supplied film without replacing other languages' media.
 - Languages: English has no prefix and French, German and Arabic live under /fr, /de and /ar through router rewrites (src/i18n/config.ts), so route files stay single; /deck and static files are never prefixed.
