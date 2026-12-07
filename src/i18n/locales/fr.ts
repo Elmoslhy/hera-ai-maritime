@@ -1911,7 +1911,7 @@ const dict: Record<string, string> = {
   "○ UNVERIFIED · IMO REQUIRED": "○ NON VÉRIFIÉ · IMO REQUIS",
   "● CIRCLE": "● CERCLE",
   "✓ Located and identified": "✓ Localisé et identifié",
-  "A falcon with grey and ivory feathers and an attentive gaze.": "Un faucon au plumage gris et ivoire et au regard attentif.",
+  "An ancient Egyptian falcon statue in dark stone with gold details.": "Une statue de faucon de l’Égypte ancienne en pierre sombre aux détails dorés.",
   "OUR NAME": "NOTRE NOM",
   "Named after the ancient Egyptian falcon.": "Le nom du faucon de l'Égypte ancienne.",
   "Seker, also spelled Sokar, is the ancient Egyptian falcon. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "Seker, aussi écrit Sokar, est le faucon de l'Égypte ancienne. Comme le faucon, nous voyons tout de très haut et rien ne nous échappe. C'est ainsi que nous surveillons la mer."
