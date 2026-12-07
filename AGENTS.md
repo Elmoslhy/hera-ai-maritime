@@ -18,6 +18,7 @@
 - Keep supplied HERA AI image pointers and industry-to-image mapping in src/content/hera-images.ts so placements share the original full-resolution media and descriptive alt text.
 - Serve HERA AI and company images as plain files in public/media, because the externally hosted site does not provide the Lovable asset gateway.
 - Serve the company film as a plain file in public/film and keep it under the repository's 10 MB per-file limit, with playback started only on request, so the externally hosted site can deliver it and the page stays light for visitors who skip it.
+- Select company film and matching poster by locale through src/content/brand-film.ts, so Arabic can use its supplied film without replacing other languages' media.
 - Languages: English has no prefix and French, German and Arabic live under /fr, /de and /ar through router rewrites (src/i18n/config.ts), so route files stay single; /deck and static files are never prefixed.
 - Write page copy in English in the components and content files; the project JSX runtime (jsxImportSource @/i18n in tsconfig) translates text, alt and aria labels and in-app anchors from src/i18n/locales/{fr,de,ar}.ts keyed by the English string, so every new or changed English string needs an entry in all three files or it shows in English. Strings built by concatenation are not translated: use whole sentences or useT().
 - Wrap each route's head() in localizeHead (src/i18n/head.ts) so titles, canonical and hreflang follow the language.

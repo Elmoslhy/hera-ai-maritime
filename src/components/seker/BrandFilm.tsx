@@ -1,17 +1,15 @@
 import { useState } from "react";
 import { Play } from "lucide-react";
-
-const FILM = "/film/seker-film.mp4";
-const POSTER = "/film/seker-film-poster.jpg";
-const DURATION = "3:00";
-const ARIA_LABEL =
-  "Play the SEKER film: three minutes on how HERA AI finds ships that do not want to be seen.";
+import { useLocale } from "@/i18n/context";
+import { getBrandFilm } from "@/content/brand-film";
 
 /**
  * The company film. The video file is only requested once the visitor presses
  * play, so the page stays light for everyone who scrolls past it.
  */
 export function BrandFilm() {
+  const locale = useLocale();
+  const film = getBrandFilm(locale);
   const [started, setStarted] = useState(false);
 
   return (
@@ -20,24 +18,25 @@ export function BrandFilm() {
         <div className="relative aspect-video w-full">
           {started ? (
             <video
-              src={FILM}
-              poster={POSTER}
+              key={film.src}
+              src={film.src}
+              poster={film.poster}
               controls
               autoPlay
               playsInline
               preload="metadata"
-              aria-label={ARIA_LABEL}
+              aria-label={film.ariaLabel}
               className="h-full w-full bg-navy-deep object-cover"
             />
           ) : (
             <button
               type="button"
               onClick={() => setStarted(true)}
-              aria-label={ARIA_LABEL}
+              aria-label={film.ariaLabel}
               className="group relative block h-full w-full cursor-pointer"
             >
               <img
-                src={POSTER}
+                src={film.poster}
                 alt=""
                 loading="lazy"
                 className="h-full w-full object-cover"
@@ -54,7 +53,7 @@ export function BrandFilm() {
                   <Play className="ml-0.5 h-4 w-4 sm:ml-1 sm:h-7 sm:w-7" fill="currentColor" />
                 </span>
                 <span className="hidden rounded-full bg-navy-deep/85 px-4 py-2 font-mono text-[10px] uppercase tracking-[0.28em] text-foreground sm:inline-block">
-                  Watch the film · {DURATION}
+                  Watch the film · <span dir="ltr">{film.duration}</span>
                 </span>
               </span>
             </button>
