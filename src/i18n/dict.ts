@@ -7,6 +7,7 @@ const cache: Partial<Record<Locale, Index>> = {};
 const loaders: Record<Exclude<Locale, "en">, () => Promise<{ default: Record<string, string> }>> = {
   fr: () => import("./locales/fr"),
   de: () => import("./locales/de"),
+  lb: () => import("./locales/lb"),
   ar: () => import("./locales/ar"),
 };
 

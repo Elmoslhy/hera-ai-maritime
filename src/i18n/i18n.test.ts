@@ -5,10 +5,12 @@ import { loadDict, translate } from "./dict";
 import { translateTitle } from "./head";
 
 describe("language addresses", () => {
-  test("English has no prefix; French, German and Arabic live under /fr, /de and /ar", () => {
+  test("English has no prefix; French, German, Luxembourgish and Arabic live under /fr, /de, /lb and /ar", () => {
     assert.equal(localizePath("/company", "en"), "/company");
     assert.equal(localizePath("/company", "fr"), "/fr/company");
     assert.equal(localizePath("/", "de"), "/de");
+    assert.equal(localizePath("/company", "lb"), "/lb/company");
+    assert.deepEqual(splitLocale("/lb/careers"), { locale: "lb", path: "/careers" });
     assert.equal(localizePath("/#contact", "ar"), "/ar/#contact");
     assert.deepEqual(splitLocale("/fr/industries/defense"), { locale: "fr", path: "/industries/defense" });
     assert.deepEqual(splitLocale("/ar"), { locale: "ar", path: "/" });
@@ -28,7 +30,7 @@ describe("language addresses", () => {
 
 describe("wording", () => {
   test("each language translates the main call to action and keeps the platform name", async () => {
-    for (const locale of ["fr", "de", "ar"] as const) {
+    for (const locale of ["fr", "de", "lb", "ar"] as const) {
       await loadDict(locale);
       const cta = translate(locale, "Book a demo");
       assert.notEqual(cta, "Book a demo");

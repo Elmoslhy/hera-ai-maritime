@@ -20,7 +20,7 @@ export const getRouter = async () => {
     context: { queryClient },
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
-    // /fr, /de and /ar are the same routes as English: the prefix is removed before matching
+    // /fr, /de, /lb and /ar are the same routes as English: the prefix is removed before matching
     // and added back to every link, so routes and links stay written once.
     rewrite: {
       input: ({ url }) => {
