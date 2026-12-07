@@ -1943,8 +1943,8 @@ const dict: Record<string, string> = {
   "● CIRCLE": "● دائرة",
   "✓ Located and identified": "✓ تم تحديد موقعها وهويتها",
   "OUR NAME": "اسمنا",
-  "Named after the falcon god.": "اسم الإله الصقر.",
-  "Seker, also spelled Sokar, is the falcon god of ancient Egypt. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "سيكر، ويُكتب أيضًا سوكر، هو الإله الصقر في مصر القديمة. مثل الصقر، نرى كل شيء من الأعالي ولا يفوتنا شيء. هكذا نراقب البحر."
+  "Named after the ancient Egyptian falcon.": "اسم الصقر المصري القديم.",
+  "Seker, also spelled Sokar, is the ancient Egyptian falcon. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "سيكر، ويُكتب أيضًا سوكر، هو الصقر المصري القديم. مثل الصقر، نرى كل شيء من الأعالي ولا يفوتنا شيء. هكذا نراقب البحر."
 };
 
 export default dict;

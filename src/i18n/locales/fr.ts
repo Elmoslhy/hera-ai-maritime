@@ -1912,8 +1912,8 @@ const dict: Record<string, string> = {
   "● CIRCLE": "● CERCLE",
   "✓ Located and identified": "✓ Localisé et identifié",
   "OUR NAME": "NOTRE NOM",
-  "Named after the falcon god.": "Le nom du dieu faucon.",
-  "Seker, also spelled Sokar, is the falcon god of ancient Egypt. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "Seker, aussi écrit Sokar, est le dieu faucon de l'Égypte ancienne. Comme le faucon, nous voyons tout de très haut et rien ne nous échappe. C'est ainsi que nous surveillons la mer."
+  "Named after the ancient Egyptian falcon.": "Le nom du faucon de l'Égypte ancienne.",
+  "Seker, also spelled Sokar, is the ancient Egyptian falcon. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "Seker, aussi écrit Sokar, est le faucon de l'Égypte ancienne. Comme le faucon, nous voyons tout de très haut et rien ne nous échappe. C'est ainsi que nous surveillons la mer."
 };
 
 export default dict;

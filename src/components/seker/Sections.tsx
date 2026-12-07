@@ -28,9 +28,9 @@ export function NameSection() {
       <div className="mx-auto max-w-7xl">
         <Reveal>
           <p className="font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">OUR NAME</p>
-          <h2 className="text-balance mt-4 text-3xl font-light tracking-tight text-foreground sm:text-5xl">Named after the falcon god.</h2>
+          <h2 className="text-balance mt-4 text-3xl font-light tracking-tight text-foreground sm:text-5xl">Named after the ancient Egyptian falcon.</h2>
           <p className="text-pretty mt-5 max-w-2xl text-lg font-light leading-relaxed text-foreground/85">
-            Seker, also spelled Sokar, is the falcon god of ancient Egypt. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.
+            Seker, also spelled Sokar, is the ancient Egyptian falcon. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.
           </p>
         </Reveal>
       </div>
