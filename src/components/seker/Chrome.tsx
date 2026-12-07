@@ -2,9 +2,10 @@ import { motion, useScroll, useSpring } from "motion/react";
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ChevronDown, Globe, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { SekerLogo } from "./Logo";
 import { industries } from "@/content/industries";
+import { LanguageFlag } from "./LanguageFlag";
 import { LOCALES, LOCALE_NAMES, localizePath, type Locale } from "@/i18n/config";
 import { useLocale } from "@/i18n/context";
 
@@ -99,17 +100,17 @@ function LanguageMenu() {
   const [open, setOpen] = useState(false);
   const current = useLocale();
   const links = useLanguageLinks();
-  const bp = useNavBp();
   return (
-    <div className={`relative ${SHOW_BLOCK[bp]}`} onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }} onKeyDown={(e) => { if (e.key === "Escape") setOpen(false); }}>
+    <div className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }} onKeyDown={(e) => { if (e.key === "Escape") setOpen(false); }}>
       <button
         type="button"
         aria-label="Language"
+        data-testid="language-menu"
         aria-expanded={open}
         onClick={() => setOpen(true)}
-        className="flex items-center gap-1.5 text-foreground/80 transition-colors hover:text-gold"
+        className="flex h-9 items-center gap-1.5 text-foreground/80 transition-colors hover:text-gold"
       >
-        <Globe className="h-3.5 w-3.5" aria-hidden />
+        <LanguageFlag locale={current} />
         <span translate="no">{current.toUpperCase()}</span>
         <ChevronDown className={`h-3 w-3 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
@@ -124,9 +125,10 @@ function LanguageMenu() {
                   lang={l.locale}
                   dir="auto"
                   aria-current={l.locale === current ? "true" : undefined}
-                  className={`block rounded-md px-3 py-2.5 font-sans text-sm normal-case tracking-normal transition-colors hover:bg-white/5 ${l.locale === current ? "text-gold" : "text-foreground"}`}
+                  className={`flex items-center gap-3 rounded-md px-3 py-2.5 font-sans text-sm normal-case tracking-normal transition-colors hover:bg-white/5 ${l.locale === current ? "text-gold" : "text-foreground"}`}
                 >
-                  {l.name}
+                  <LanguageFlag locale={l.locale} className="h-4 w-6" />
+                  <span dir="auto">{l.name}</span>
                 </a>
               </li>
             ))}
@@ -151,8 +153,9 @@ function MobileLanguages() {
               hrefLang={l.locale}
               lang={l.locale}
               aria-current={l.locale === current ? "true" : undefined}
-              className={`block border px-3 py-3 text-center font-sans text-sm ${l.locale === current ? "border-gold text-gold" : "border-white/10 text-foreground/90"}`}
+              className={`flex items-center justify-center gap-2.5 border px-3 py-3 font-sans text-sm ${l.locale === current ? "border-gold text-gold" : "border-white/10 text-foreground/90"}`}
             >
+              <LanguageFlag locale={l.locale} className="h-4 w-6" />
               {l.name}
             </a>
           </li>
