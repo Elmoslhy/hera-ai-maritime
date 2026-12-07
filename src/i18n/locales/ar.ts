@@ -1218,8 +1218,8 @@ const dict: Record<string, string> = {
   "Pre-Arrival Sheet": "ورقة ما قبل الوصول",
   "Pre-arrival check": "فحص ما قبل الوصول",
   "Prec": "معل",
-  "Precise intelligence": "معلومات استخباراتية دقيقة",
-  "Precise intelligence for critical decisions.": "معلومات استخباراتية دقيقة لقرارات حاسمة.",
+  "Precise intelligence": "معلومات دقيقة",
+  "Precise intelligence for critical decisions.": "معلومات دقيقة للقرارات الحاسمة.",
   "Predicts arrival at the pilot boarding ground from the observed track and weather, flags declared ETAs the track no longer supports, and reports waiting times at anchor.": "يتنبأ بالوصول إلى منطقة صعود المرشد البحري بناءً على المسار المرصود والطقس، وينبه إلى مواعيد ETA المعلنة التي لم يعد المسار يدعمها، ويبلغ عن أوقات الانتظار في منطقة المخطاف.",
   "Prepare and negotiate the interface control document with the host spacecraft operator.": "أعد وثيقة ضبط الواجهات وتفاوض بشأنها مع مشغل المركبة الفضائية المضيفة.",
   "Prepare the systems evidence for the preliminary and critical design reviews.": "أعد أدلة إثبات استيفاء متطلبات الأنظمة لمراجعات التصميم الأولية والحرجة.",
@@ -1364,7 +1364,7 @@ const dict: Record<string, string> = {
   "SEKER Space Intelligence is a Luxembourg company building independent maritime intelligence for the people who act on the sea.": "SEKER Space Intelligence شركة في لوكسمبورغ تطور استخبارات بحرية مستقلة للعاملين في البحر.",
   "SEKER Space Intelligence is a Luxembourg company. We aggregate and analyse vessel tracking, identity and sanctions data to identify potentially suspicious activity and support vessel due diligence and risk monitoring, for customers worldwide.": "SEKER Space Intelligence شركة في لوكسمبورغ. نجمع ونحلل بيانات تتبع السفن وهويتها والعقوبات لتحديد الأنشطة التي قد تكون مشبوهة ودعم العناية الواجبة بشأن السفن ومراقبة المخاطر، لعملاء حول العالم.",
   "SEKER fuses six independent sensors across sea and land into verified intelligence, with a confidence score and the evidence behind every finding.": "تدمج SEKER بيانات ستة مستشعرات مستقلة عبر البحر والبر لتقدم معلومات استخباراتية متحققًا منها، مع درجة الثقة والأدلة التي تدعم كل نتيجة.",
-  "SEKER fuses six independent sensors to find all ships, including the dark fleet. Our intelligence tells navies, insurers, traders, ports and banks who each ship is, what it is doing and what risk it carries, with a confidence score on every finding.": "تدمج SEKER بيانات ستة مستشعرات مستقلة لرصد جميع السفن، بما فيها أسطول الظل. توضح معلوماتنا الاستخباراتية للقوات البحرية وشركات التأمين والتجار والموانئ والبنوك هوية كل سفينة وما تفعله والمخاطر التي تنطوي عليها، مع درجة الثقة لكل نتيجة.",
+  "SEKER fuses six independent sensors to find all ships, including the dark fleet. Our intelligence tells navies, insurers, traders, ports and banks who each ship is, what it is doing and what risk it carries, with a confidence score on every finding.": "تدمج SEKER بيانات من الفضاء والأرض لرصد جميع السفن البحرية، بما فيها السفن التي تحاول الاختفاء. توضح معلوماتنا للقوات البحرية وشركات التأمين والتجار والموانئ والبنوك هوية كل سفينة وما تفعله والمخاطر التي تنطوي عليها. تتيح SEKER للقوات البحرية حماية كاملة للموانئ في عدة دقائق بدل أيام، مع إضافة معلومات استخباراتية بالذكاء الاصطناعي المخصص للبحرية HERA AI.",
   "SEKER satellite": "قمر SEKER الصناعي",
   "SEKER satellite in low Earth orbit": "قمر SEKER الصناعي في مدار أرضي منخفض",
   "SEKER | Sovereign intelligence, from sensor to decision": "SEKER | استخبارات سيادية، من المستشعر إلى القرار",
@@ -1941,7 +1941,10 @@ const dict: Record<string, string> = {
   "▰ POLYGON": "▰ مضلع",
   "○ UNVERIFIED · IMO REQUIRED": "○ غير متحقق منه · IMO مطلوب",
   "● CIRCLE": "● دائرة",
-  "✓ Located and identified": "✓ تم تحديد موقعها وهويتها"
+  "✓ Located and identified": "✓ تم تحديد موقعها وهويتها",
+  "OUR NAME": "اسمنا",
+  "Named after the falcon god.": "اسم الإله الصقر.",
+  "Seker, also spelled Sokar, is the falcon god of ancient Egypt. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "سيكر، ويُكتب أيضًا سوكر، هو الإله الصقر في مصر القديمة. مثل الصقر، نرى كل شيء من الأعالي ولا يفوتنا شيء. هكذا نراقب البحر."
 };
 
 export default dict;

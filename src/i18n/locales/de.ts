@@ -1906,7 +1906,10 @@ const dict: Record<string, string> = {
   "← BACK TO SEKER-SPACE.COM": "← ZURÜCK ZU SEKER-SPACE.COM",
   "○ UNVERIFIED · IMO REQUIRED": "○ UNBESTÄTIGT · IMO ERFORDERLICH",
   "● CIRCLE": "● KREIS",
-  "✓ Located and identified": "✓ Geortet und identifiziert"
+  "✓ Located and identified": "✓ Geortet und identifiziert",
+  "OUR NAME": "UNSER NAME",
+  "Named after the falcon god.": "Benannt nach dem Falkengott.",
+  "Seker, also spelled Sokar, is the falcon god of ancient Egypt. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "Seker, auch Sokar geschrieben, ist der Falkengott des alten Ägypten. Wie der Falke sehen wir aus großer Höhe alles, und uns entgeht nichts. So beobachten wir das Meer."
 };
 
 export default dict;

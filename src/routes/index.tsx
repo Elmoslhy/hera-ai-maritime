@@ -7,6 +7,7 @@ import {
   ConstellationSection,
   ContactSection,
   SensorToDecisionSection,
+  NameSection,
   GetItSection,
   HeroSection,
   IndustriesSection,
@@ -47,6 +48,7 @@ function Index() {
       <Nav />
       <main>
         <HeroSection />
+        <NameSection />
         <SensorToDecisionSection />
         <ProblemSection />
         <WhyNowSection />
