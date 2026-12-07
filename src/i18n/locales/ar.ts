@@ -1942,7 +1942,7 @@ const dict: Record<string, string> = {
   "○ UNVERIFIED · IMO REQUIRED": "○ غير متحقق منه · IMO مطلوب",
   "● CIRCLE": "● دائرة",
   "✓ Located and identified": "✓ تم تحديد موقعها وهويتها",
-  "An ancient Egyptian falcon statue in dark stone with gold details.": "تمثال صقر مصري قديم من الحجر الداكن بتفاصيل ذهبية.",
+  "Seker in ancient Egyptian art, a standing figure with a falcon head.": "سيكر في الفن المصري القديم، شخصية واقفة برأس صقر.",
   "OUR NAME": "اسمنا",
   "Named after the ancient Egyptian falcon.": "اسم الصقر المصري القديم.",
   "Seker, also spelled Sokar, is the ancient Egyptian falcon. Like the falcon, we see everything from high above and miss nothing. That is how we watch the sea.": "سيكر، ويُكتب أيضًا سوكر، هو الصقر المصري القديم. مثل الصقر، نرى كل شيء من الأعالي ولا يفوتنا شيء. هكذا نراقب البحر."

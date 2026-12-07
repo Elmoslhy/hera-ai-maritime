@@ -36,12 +36,12 @@ export function NameSection() {
         <Reveal>
           <img
             src="/media/seker-falcon.jpg"
-            alt="An ancient Egyptian falcon statue in dark stone with gold details."
+            alt="Seker in ancient Egyptian art, a standing figure with a falcon head."
             width={1024}
-            height={1280}
+            height={1536}
             loading="lazy"
             decoding="async"
-            className="mx-auto aspect-[4/5] w-full max-w-md rounded-lg object-cover"
+            className="mx-auto aspect-[2/3] w-full max-w-sm rounded-lg object-cover"
           />
         </Reveal>
       </div>
