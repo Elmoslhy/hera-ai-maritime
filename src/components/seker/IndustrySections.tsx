@@ -110,7 +110,7 @@ function ArrivalsBoard({ sig }: { sig: Board }) {
           <div className="min-w-0 overflow-x-auto rounded-lg border border-white/10 bg-navy-deep/80 p-4 backdrop-blur">
             <table className="w-full min-w-[640px] font-mono text-xs">
               <thead>
-                <tr className="text-left tracking-[0.18em] text-gold">
+                <tr className="text-start tracking-[0.18em] text-gold">
                   {cols.map((c) => <th key={c} className="px-3 py-2 font-normal">{c}</th>)}
                 </tr>
               </thead>
@@ -237,7 +237,7 @@ function Lifecycle({ sig }: { sig: Exclude<R["signature"], { kind: "flow" } | { 
         <div className="relative mt-12">
           <div className="absolute left-[16.66%] right-[16.66%] top-[11px] h-px bg-white/15" />
           <motion.div
-            className="absolute left-[16.66%] top-[11px] h-px bg-gold"
+            className="absolute start-[16.66%] top-[11px] h-px bg-gold"
             animate={{ width: `${(sel / (sig.stages.length - 1)) * 66.66}%` }}
             transition={{ duration: reduce ? 0 : 0.5 }}
           />

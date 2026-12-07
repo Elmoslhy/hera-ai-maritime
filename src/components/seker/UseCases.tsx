@@ -233,7 +233,7 @@ export function UseCasesSection({
                   <span className="h-2.5 w-2.5 rounded-full bg-amber/80" />
                   <span className="h-2.5 w-2.5 rounded-full bg-cyan/80" />
                 </div>
-                <p className="mr-auto truncate font-mono text-[10px] tracking-[0.2em] text-muted-foreground">
+                <p className="me-auto truncate font-mono text-[10px] tracking-[0.2em] text-muted-foreground">
                   HERA AI · {uc.tag}
                 </p>
                 <WalkthroughViewToggle mode={view.mode} available={view.available} onChange={view.setMode} />
@@ -264,7 +264,7 @@ export function UseCasesSection({
                     key={name}
                     type="button"
                     onClick={() => setStage(i)}
-                    className={`text-left font-mono text-[10px] tracking-[0.14em] transition-colors ${
+                    className={`text-start font-mono text-[10px] tracking-[0.14em] transition-colors ${
                       i === stage ? "text-gold" : "text-muted-foreground hover:text-foreground"
                     }`}
                   >

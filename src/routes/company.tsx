@@ -4,6 +4,7 @@ import { Reveal, SectionBackground } from "@/components/seker/primitives";
 const heroSar = { url: "/media/company-hero-sar-port.jpg" };
 import moustafa from "@/assets/team/moustafa-elmoslhy.jpg";
 import akash from "@/assets/team/akash-sharma.jpg";
+import { localizeHead } from "@/i18n/head";
 
 const TITLE = "Company | SEKER";
 const DESC =
@@ -12,7 +13,7 @@ const HERO =
   "SEKER Space Intelligence is a Luxembourg company. We aggregate and analyse vessel tracking, identity and sanctions data to identify potentially suspicious activity and support vessel due diligence and risk monitoring, for customers worldwide.";
 
 export const Route = createFileRoute("/company")({
-  head: () => ({
+  head: (ctx) => localizeHead(ctx, {
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -21,7 +22,7 @@ export const Route = createFileRoute("/company")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-  }),
+  }, "/company"),
   component: CompanyPage,
 });
 

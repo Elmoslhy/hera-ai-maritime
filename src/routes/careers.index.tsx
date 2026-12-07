@@ -3,6 +3,7 @@ import { Globe, Layers, ShieldCheck, Users, type LucideIcon } from "lucide-react
 import { Footer, Nav } from "@/components/seker/Chrome";
 import { CareersSatellites, CareersSatellitesOverlay } from "@/components/seker/CareersSatellites";
 import { careersIntro, careersPage, jobFamilies, jobs, speculative } from "@/content/careers";
+import { localizeHead } from "@/i18n/head";
 
 const TITLE = "Careers | Seker Space Intelligence";
 const DESC = careersIntro.slice(0, 155);
@@ -10,7 +11,7 @@ const ICONS: Record<string, LucideIcon> = { ShieldCheck, Users, Layers, Globe };
 const famImg = careersPage.familyImages as Record<string, string>;
 
 export const Route = createFileRoute("/careers/")({
-  head: () => ({
+  head: (ctx) => localizeHead(ctx, {
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -20,7 +21,7 @@ export const Route = createFileRoute("/careers/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "preload", as: "image", href: careersPage.hero.image }],
-  }),
+  }, "/careers"),
   component: CareersPage,
 });
 
@@ -170,7 +171,7 @@ function CareersPage() {
             {process.steps.map((s, i) => (
               <li key={s.title} className="relative flex gap-5 md:block">
                 {i < process.steps.length - 1 && (
-                  <span aria-hidden className="absolute left-5 top-11 h-[calc(100%-1rem)] w-px bg-gold/25 md:left-12 md:top-5 md:h-px md:w-[calc(100%-1.5rem)]" />
+                  <span aria-hidden className="absolute start-5 top-11 h-[calc(100%-1rem)] w-px bg-gold/25 md:start-12 md:top-5 md:h-px md:w-[calc(100%-1.5rem)]" />
                 )}
                 <span className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold bg-navy font-mono text-sm text-gold">
                   {i + 1}

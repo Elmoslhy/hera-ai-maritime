@@ -3,6 +3,7 @@ import { Footer, Nav, ScrollProgress } from "@/components/seker/Chrome";
 import { DroneFilmFrame } from "@/components/seker/DroneFilm";
 import { Reveal, SectionBackground } from "@/components/seker/primitives";
 import satellite from "@/assets/satellite-real.png";
+import { localizeHead } from "@/i18n/head";
 
 const EARTH = { url: "/media/earth-globe.jpg" };
 
@@ -31,7 +32,7 @@ const COLLECT: [string, string][] = [
 ];
 
 export const Route = createFileRoute("/constellation")({
-  head: () => ({
+  head: (ctx) => localizeHead(ctx, {
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },
@@ -42,7 +43,7 @@ export const Route = createFileRoute("/constellation")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "https://seker-space.com/constellation" }],
-  }),
+  }, "/constellation"),
   component: ConstellationPage,
 });
 

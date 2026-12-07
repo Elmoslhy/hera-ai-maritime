@@ -305,7 +305,7 @@ export function DigitalTwin() {
               MMSI 215789012 · MT
             </p>
           </div>
-          <div className="text-right">
+          <div className="text-end">
             <p className="font-mono text-4xl leading-none text-gold">
               88.7<span className="text-base">%</span>
             </p>

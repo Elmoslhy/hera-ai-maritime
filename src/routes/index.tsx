@@ -14,6 +14,7 @@ import {
   ProofSection,
   WhyNowSection,
 } from "@/components/seker/Sections";
+import { localizeHead } from "@/i18n/head";
 
 const TITLE = "SEKER | Sovereign intelligence, from sensor to decision";
 const DESCRIPTION =
@@ -21,7 +22,7 @@ const DESCRIPTION =
 const OG_IMAGE = "https://seker-space.com/og-home.jpg";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
+  head: (ctx) => localizeHead(ctx, {
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },
@@ -35,7 +36,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: OG_IMAGE },
     ],
-  }),
+  }, "/"),
   component: Index,
 });
 

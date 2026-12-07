@@ -24,7 +24,7 @@ export function useWalkthroughView(id: string) {
 }
 
 export function WalkthroughViewToggle({ mode, onChange, available, deck = false }: { mode: "film" | "map"; onChange: (mode: "film" | "map") => void; available: boolean; deck?: boolean }) {
-  return <div className={`walkthrough-toggle ml-auto flex shrink-0 items-center font-mono ${deck ? "text-[16px]" : "text-[10px]"}`} role="group" aria-label="Walkthrough view">
+  return <div className={`walkthrough-toggle ms-auto flex shrink-0 items-center font-mono ${deck ? "text-[16px]" : "text-[10px]"}`} role="group" aria-label="Walkthrough view">
     {(["film", "map"] as const).map((value, i) => <span key={value} className="flex items-center">
       {i > 0 && <span className="text-muted-foreground" aria-hidden>|</span>}
       <Button variant="ghost" size="sm" disabled={value === "film" && !available} aria-pressed={mode === value} onClick={(event) => { event.stopPropagation(); onChange(value); }} className={`h-auto rounded-none px-2 py-1 font-mono text-inherit hover:bg-gold/10 hover:text-gold ${mode === value ? "text-gold" : "text-muted-foreground"}`}>{value.toUpperCase()}</Button>

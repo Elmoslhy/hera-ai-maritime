@@ -7,6 +7,7 @@ import { SITE_URL } from "@/content/newsroom";
 import { cargoClaimCase, closingCta, originCase, preArrivalCase, transshipmentCase, cableCorridorCase, darkTransferDefenseCase, useCases } from "@/content/intelligence";
 import { DeliverablesSection, MissionsSection, RolesSection, SignatureSection } from "@/components/seker/IndustrySections";
 import { industryImages } from "@/content/hera-images";
+import { localizeHead } from "@/i18n/head";
 
 const allCases = [...useCases, cargoClaimCase, originCase, preArrivalCase, transshipmentCase, cableCorridorCase, darkTransferDefenseCase];
 
@@ -23,12 +24,13 @@ export const Route = createFileRoute("/industries/$slug")({
     if (!industry) throw notFound();
     return { slug: industry.slug };
   },
-  head: ({ loaderData }) => {
+  head: (ctx) => {
+    const { loaderData } = ctx;
     const i = loaderData ? getIndustry(loaderData.slug) : undefined;
     if (!i) return { meta: [{ title: "Industry not found · SEKER" }, { name: "robots", content: "noindex" }] };
     const title = `${i.navName} | Seker Space Intelligence`;
     const url = `${SITE_URL}/industries/${i.slug}`;
-    return {
+    return localizeHead(ctx, {
       meta: [
         { title },
         { name: "description", content: i.body },
@@ -39,7 +41,7 @@ export const Route = createFileRoute("/industries/$slug")({
         { name: "twitter:card", content: "summary_large_image" },
       ],
       links: [{ rel: "canonical", href: url }],
-    };
+    }, `/industries/${i.slug}`);
   },
   notFoundComponent: () => (
     <div className="flex min-h-screen flex-col items-center justify-center gap-6 bg-navy px-6 text-center">
@@ -51,15 +53,16 @@ export const Route = createFileRoute("/industries/$slug")({
   component: IndustryPage,
 });
 
-const BUYER: Record<string, string> = {
-  defense: "navies and coast guards",
-  insurance: "insurers",
-  "commodity-trading": "traders",
-  ports: "ports and authorities",
-  fisheries: "fisheries and environment agencies",
-  banks: "banks and compliance teams",
-  "shipping-security": "shipping companies",
-  "search-and-rescue": "rescue centres",
+// Whole headings, so each one can be translated as a sentence.
+const HOW_IT_WORKS: Record<string, string> = {
+  defense: "How it works for navies and coast guards",
+  insurance: "How it works for insurers",
+  "commodity-trading": "How it works for traders",
+  ports: "How it works for ports and authorities",
+  fisheries: "How it works for fisheries and environment agencies",
+  banks: "How it works for banks and compliance teams",
+  "shipping-security": "How it works for shipping companies",
+  "search-and-rescue": "How it works for rescue centres",
 };
 
 type Rebuild = NonNullable<NonNullable<ReturnType<typeof getIndustry>>["rebuild"]>;
@@ -136,7 +139,7 @@ function IndustryPage() {
               cases={[allCases.find((c) => c.id === i.useCaseIds[0])!].filter(Boolean).map((c) => (i.walkthroughAudience ? { ...c, geo: c.geo ?? useCases.indexOf(c), audience: i.walkthroughAudience } : c))}
               sectionId="see-it-work"
               eyebrow="Use case"
-              headline={[i.walkthroughHeadline ?? `How it works for ${BUYER[i.slug] ?? "you"}`, ""]}
+              headline={[i.walkthroughHeadline ?? (HOW_IT_WORKS[i.slug] ?? "How it works for you"), ""]}
             />
           </>
         ) : (

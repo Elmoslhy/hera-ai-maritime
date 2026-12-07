@@ -605,7 +605,7 @@ export function InsightsSection() {
                       delay: 0.08 * idx,
                       ease: [0.16, 1, 0.3, 1],
                     }}
-                    className={`group relative overflow-hidden rounded-xl border border-white/10 bg-[#070d16] p-6 transition-colors hover:border-white/20 before:absolute before:inset-y-0 before:left-0 before:w-[2px] ${tone.edge}`}
+                    className={`group relative overflow-hidden rounded-xl border border-white/10 bg-[#070d16] p-6 transition-colors hover:border-white/20 before:absolute before:inset-y-0 before:start-0 before:w-[2px] ${tone.edge}`}
                   >
                     <div className="flex items-center justify-between gap-3">
                       <span
@@ -670,7 +670,7 @@ export function AlertCards() {
         return (
           <article
             key={ins.headline}
-            className={`relative overflow-hidden rounded-xl border border-white/10 bg-[#070d16] p-5 before:absolute before:inset-y-0 before:left-0 before:w-[2px] ${tone.edge}`}
+            className={`relative overflow-hidden rounded-xl border border-white/10 bg-[#070d16] p-5 before:absolute before:inset-y-0 before:start-0 before:w-[2px] ${tone.edge}`}
           >
             <div className="flex items-center justify-between gap-3">
               <span className={`rounded border px-2 py-1 font-mono text-[10px] tracking-[0.2em] ${tone.chip}`}>{ins.tag}</span>

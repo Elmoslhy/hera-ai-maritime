@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useState } from "react";
 import { Footer, Nav } from "@/components/seker/Chrome";
 import { formatNewsDate, newsroom, publishedNews, SITE_URL } from "@/content/newsroom";
+import { localizeHead } from "@/i18n/head";
 
 export const Route = createFileRoute("/newsroom/$slug")({
   loader: ({ params }) => {
@@ -9,7 +10,8 @@ export const Route = createFileRoute("/newsroom/$slug")({
     if (!item) throw notFound();
     return { item };
   },
-  head: ({ loaderData }) => {
+  head: (ctx) => {
+    const { loaderData } = ctx;
     if (!loaderData) return { meta: [{ title: "Not available | Seker Space Intelligence" }, { name: "robots", content: "noindex" }] };
     const n = loaderData.item;
     const title = `${n.title} | Seker Space Intelligence`;
@@ -25,7 +27,7 @@ export const Route = createFileRoute("/newsroom/$slug")({
       author: org,
       publisher: { ...org, logo: { "@type": "ImageObject", url: `${SITE_URL}/press/seker-logo-gold.png` } },
     };
-    return {
+    return localizeHead(ctx, {
       meta: [
         { title },
         { name: "description", content: n.summary },
@@ -37,7 +39,7 @@ export const Route = createFileRoute("/newsroom/$slug")({
         { name: "twitter:image", content: img },
       ],
       scripts: [{ type: "application/ld+json", children: JSON.stringify(ld) }],
-    };
+    }, `/newsroom/${n.slug}`);
   },
   notFoundComponent: ArticleNotFound,
   component: ArticlePage,
@@ -98,7 +100,7 @@ function ArticlePage() {
                 {p}
               </p>
               {i === 1 && n.quote && (
-                <blockquote className="my-10 border-l-2 border-gold pl-6">
+                <blockquote className="my-10 border-s-2 border-gold ps-6">
                   <p className="text-2xl font-light italic leading-relaxed text-foreground">“{n.quote.text}”</p>
                   <footer className="mt-4 text-sm text-foreground/70">
                     <span className="text-gold">{n.quote.author}</span>, {n.quote.role}

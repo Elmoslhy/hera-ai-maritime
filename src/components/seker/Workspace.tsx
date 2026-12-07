@@ -279,7 +279,7 @@ export function WorkspaceSection({ part }: { part?: "fusion" | "briefing" } = {}
                       key={e.q}
                       type="button"
                       onClick={() => ask(i)}
-                      className={`block w-full rounded border px-3 py-2 text-left text-xs transition-colors ${q === i && !fallback ? "border-gold/50 text-gold" : "border-white/10 text-foreground/80 hover:border-white/25"}`}
+                      className={`block w-full rounded border px-3 py-2 text-start text-xs transition-colors ${q === i && !fallback ? "border-gold/50 text-gold" : "border-white/10 text-foreground/80 hover:border-white/25"}`}
                     >
                       {e.q}
                     </button>

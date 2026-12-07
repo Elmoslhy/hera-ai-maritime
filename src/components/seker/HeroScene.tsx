@@ -199,7 +199,7 @@ export function HeroScene() {
 export function HeroHud({ large = false }: { large?: boolean }) {
   const s = (compact: string, big: string) => (large ? big : compact);
   return (
-    <div className={`pointer-events-none absolute right-6 top-1/2 z-10 hidden -translate-y-1/2 space-y-3 lg:block ${large ? "w-[320px]" : "w-[286px]"}`}>
+    <div className={`pointer-events-none absolute end-6 top-1/2 z-10 hidden -translate-y-1/2 space-y-3 lg:block ${large ? "w-[320px]" : "w-[286px]"}`}>
       <div className="overflow-hidden rounded-sm border border-gold/25 bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md">
         <div className="flex items-center justify-between border-b border-gold/15 px-3 py-2">
           <span className={`font-mono text-gold ${s("text-xs tracking-[0.22em]", "text-[14px] tracking-[0.18em]")}`}>HERA AI · FUSION</span>
@@ -372,7 +372,7 @@ const BADGE = {
   cyan: "border-cyan/40 bg-cyan/10 text-cyan",
 };
 
-export function HeroShipCard({ className = "pointer-events-none absolute right-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 lg:block" }: { className?: string }) {
+export function HeroShipCard({ className = "pointer-events-none absolute end-6 top-1/2 z-10 hidden w-[286px] -translate-y-1/2 lg:block" }: { className?: string }) {
   const [idx, setIdx] = useState(0);
   useEffect(() => {
     const id = window.setInterval(() => setIdx((n) => (n + 1) % RECORD_STATES.length), 6000);

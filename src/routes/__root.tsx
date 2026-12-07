@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -13,6 +14,10 @@ import appCss from "../styles.css?url";
 import { CraftCursor } from "@/components/seker/CraftCursor";
 import { PointerTrail } from "@/components/seker/PointerTrail";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { isRtl, splitLocale } from "@/i18n/config";
+import { LocaleContext } from "@/i18n/context";
+import { loadDict } from "@/i18n/dict";
+import { headLocale } from "@/i18n/head";
 
 function NotFoundComponent() {
   return (
@@ -75,7 +80,12 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  beforeLoad: async ({ location }) => {
+    const { locale } = splitLocale(location.publicHref);
+    await loadDict(locale);
+    return { locale };
+  },
+  head: (ctx) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -98,7 +108,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-
+      // Inter and Space Mono have no Arabic letters, so the Arabic pages load a matching Arabic face.
+      ...(headLocale(ctx) === "ar"
+        ? [
+            {
+              rel: "stylesheet",
+              href: "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap",
+            },
+          ]
+        : []),
     ],
   }),
   shellComponent: RootShell,
@@ -108,16 +126,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const locale = useRouterState({ select: (s) => splitLocale(s.location.publicHref).locale });
   return (
-    <html lang="en">
-      <head>
-        <HeadContent />
-      </head>
-      <body>
-        {children}
-        <Scripts />
-      </body>
-    </html>
+    <LocaleContext value={locale}>
+      <html lang={locale} dir={isRtl(locale) ? "rtl" : "ltr"}>
+        <head>
+          <HeadContent />
+        </head>
+        <body>
+          {children}
+          <Scripts />
+        </body>
+      </html>
+    </LocaleContext>
   );
 }
 

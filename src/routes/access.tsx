@@ -1,12 +1,13 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Footer, Nav } from "@/components/seker/Chrome";
+import { localizeHead } from "@/i18n/head";
 
 const TITLE = "Platform Access | Seker Space Intelligence";
 const DESC = "Sign in to the Seker HERA AI platform with your username and password.";
 
 export const Route = createFileRoute("/access")({
-  head: () => ({
+  head: (ctx) => localizeHead(ctx, {
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -15,7 +16,7 @@ export const Route = createFileRoute("/access")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
-  }),
+  }, "/access"),
   component: AccessPage,
 });
 

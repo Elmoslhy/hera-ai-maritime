@@ -18,6 +18,7 @@ import {
   preArrivalCase,
   transshipmentCase,
 } from "@/content/intelligence";
+import { localizeHead } from "@/i18n/head";
 
 const TITLE = "HERA AI | SEKER";
 const DESCRIPTION =
@@ -87,7 +88,7 @@ function Chapter({ i, title, line, status, children }: { i: number; title: strin
 }
 
 export const Route = createFileRoute("/intelligence")({
-  head: () => ({
+  head: (ctx) => localizeHead(ctx, {
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },
@@ -96,7 +97,7 @@ export const Route = createFileRoute("/intelligence")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-  }),
+  }, "/intelligence"),
   component: IntelligencePage,
 });
 

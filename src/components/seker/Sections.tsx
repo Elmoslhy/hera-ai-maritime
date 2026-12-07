@@ -9,6 +9,7 @@ import { SekerLogo } from "./Logo";
 import { HeroScene, HeroShipCard } from "./HeroScene";
 import { Reveal, SectionBackground } from "./primitives";
 import { IndustryExplorer } from "./IndustryExplorer";
+import { useLocale, useT } from "@/i18n/context";
 import { BrandFilm } from "./BrandFilm";
 import { sekerSourceImage } from "@/content/hera-images";
 
@@ -30,23 +31,23 @@ export function SensorToDecisionSection() {
         </Reveal>
         <div className="relative mt-14">
           {/* connector: horizontal on desktop, vertical on mobile */}
-          <div aria-hidden className="absolute left-[7px] top-2 bottom-2 w-px bg-cyan/40 lg:left-0 lg:right-0 lg:top-[7px] lg:bottom-auto lg:h-px lg:w-auto" />
+          <div aria-hidden className="absolute start-[7px] top-2 bottom-2 w-px bg-cyan/40 lg:start-0 lg:end-0 lg:top-[7px] lg:bottom-auto lg:h-px lg:w-auto" />
           {!reduce && (
             <>
               <motion.span
                 aria-hidden
-                className="absolute left-0 top-0 hidden h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:block"
-                initial={{ left: "0%", opacity: 0 }}
-                whileInView={{ opacity: 1, left: ["0%", "75%"] }}
+                className="absolute start-0 top-0 hidden h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:block"
+                initial={{ insetInlineStart: "0%", opacity: 0 }}
+                whileInView={{ opacity: 1, insetInlineStart: ["0%", "75%"] }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{
                   opacity: { duration: 0.5, delay: 0.3 },
-                  left: { duration: 3.2, ease: "easeInOut", delay: 0.3, repeat: Infinity, repeatType: "mirror" },
+                  insetInlineStart: { duration: 3.2, ease: "easeInOut", delay: 0.3, repeat: Infinity, repeatType: "mirror" },
                 }}
               />
               <motion.span
                 aria-hidden
-                className="absolute left-0 top-0 h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:hidden"
+                className="absolute start-0 top-0 h-[15px] w-[15px] rounded-full bg-gold shadow-[0_0_16px_4px_rgba(201,168,76,0.6)] lg:hidden"
                 initial={{ top: "0%", opacity: 0 }}
                 whileInView={{ opacity: 1, top: ["0%", "85%"] }}
                 viewport={{ once: true, amount: 0.3 }}
@@ -59,8 +60,8 @@ export function SensorToDecisionSection() {
           )}
           <ol className="relative grid gap-10 lg:grid-cols-4 lg:gap-8">
             {PIPELINE_STEPS.map(([num, name, text], i) => (
-              <li key={name} className="relative pl-10 lg:pl-0 lg:pt-10">
-                <span aria-hidden className="absolute left-0 top-0 h-[15px] w-[15px] rounded-full border border-cyan bg-navy" />
+              <li key={name} className="relative ps-10 lg:ps-0 lg:pt-10">
+                <span aria-hidden className="absolute start-0 top-0 h-[15px] w-[15px] rounded-full border border-cyan bg-navy" />
                 <Reveal delay={i * 0.1}>
                   <p className="font-mono text-[13px] tracking-[0.2em] text-gold">{num} {name}</p>
                   <p className="text-pretty mt-3 text-base leading-relaxed text-foreground">{text}</p>
@@ -94,13 +95,15 @@ function DotI() {
 }
 
 export function HeroSection() {
+  const locale = useLocale();
+  const t = useT();
   return (
     <section className="relative flex min-h-screen items-center justify-center overflow-hidden pt-20 pb-24">
       
       <div className="absolute inset-0 bg-navy-deep" />
       <HeroScene />
       <HeroShipCard />
-      <div className="relative z-10 flex w-full flex-col items-center px-6 text-center lg:pl-8 lg:pr-[340px] 2xl:px-6">
+      <div className="relative z-10 flex w-full flex-col items-center px-6 text-center lg:ps-8 lg:pe-[340px] 2xl:px-6">
         <Reveal>
           <SekerLogo className="mx-auto w-[min(72vw,460px)] text-foreground" />
         </Reveal>
@@ -111,7 +114,12 @@ export function HeroSection() {
             <p className="relative font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">SPACE INTELLIGENCE</p>
           </div>
           <h1 aria-label="Precise intelligence for critical decisions." className="text-balance mt-4 text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
-            Prec<DotI />se <DotI />ntell<DotI />gence<br />for cr<DotI />t<DotI />cal dec<DotI />s<DotI />ons.
+            {locale === "en" ? (
+              <>Prec<DotI />se <DotI />ntell<DotI />gence<br />for cr<DotI />t<DotI />cal dec<DotI />s<DotI />ons.</>
+            ) : (
+              // The gold dots belong to the English letterforms; other languages show the plain headline.
+              <>{t("Precise intelligence")}<br />{t("for critical decisions.")}</>
+            )}
           </h1>
         </Reveal>
         <Reveal delay={0.3}>
@@ -195,7 +203,7 @@ export function LaunchSection() {
             One intelligence profile per vessel, updated continuously.
           </p>
         </Reveal>
-        <div className="mt-14 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid gap-4 text-start sm:grid-cols-2 lg:grid-cols-3">
           {PROFILE.map(([t, b], i) => (
             <Reveal key={t} delay={0.3 + i * 0.06}>
               <div className="h-full rounded-sm border border-gold/25 bg-[#060d18]/70 backdrop-blur-md">
@@ -336,7 +344,7 @@ export function ConstellationSection() {
         <Reveal className="mt-10">
           <img src={sekerSourceImage.src} alt={sekerSourceImage.alt} width={3200} height={1800} loading="lazy" className="block h-auto w-full" />
         </Reveal>
-        <div className="mt-10 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 text-start sm:grid-cols-2 lg:grid-cols-4">
           {WHY.map(([t, b], i) => (
             <Reveal key={t} delay={0.18 + i * 0.06}>
               <div className="h-full rounded-sm border border-gold/25 bg-[#060d18]/70 p-5 backdrop-blur-md">
@@ -472,7 +480,7 @@ export function WhyNowSection() {
             Conflict, sanctions and signal jamming now reach every major sea lane, from the Gulf and the Red Sea to the Black Sea, the Baltic and the waters of Asia. Each flashpoint pushes more ships to go dark or fake their position, and more insurers, traders, ports and navies to look for answers that do not depend on what a ship reports.
           </p>
         </Reveal>
-        <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-white/10 bg-white/5 text-left backdrop-blur-sm sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-white/10 bg-white/5 text-start backdrop-blur-sm sm:grid-cols-2 lg:grid-cols-5">
           {FLASHPOINTS.map(([t, l]) => (
             <div key={t} className="bg-navy px-5 py-6">
               <p className="text-base text-gold">{t}</p>
@@ -494,7 +502,7 @@ export function WhyNowSection() {
         <Reveal delay={0.15}>
           <p className="mt-12 font-mono text-xs uppercase tracking-[0.2em] text-gold">What HERA AI does when tension rises</p>
         </Reveal>
-        <div className="mt-5 overflow-hidden rounded-xl border border-white/10 bg-white/5 text-left backdrop-blur-sm">
+        <div className="mt-5 overflow-hidden rounded-xl border border-white/10 bg-white/5 text-start backdrop-blur-sm">
           {HORMUZ_DOES.map(([t, l], i) => (
             <div key={t} className={`grid grid-cols-1 gap-2 bg-navy px-6 py-5 sm:grid-cols-[minmax(0,16rem)_1fr] sm:gap-8 ${i ? "border-t border-white/10" : ""}`}>
               <p className="text-base text-gold">{t}</p>
@@ -626,7 +634,7 @@ function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="mt-10 space-y-5 text-left">
+    <form onSubmit={onSubmit} noValidate className="mt-10 space-y-5 text-start">
       <input
         type="text"
         name="website"
@@ -636,7 +644,7 @@ function ContactForm() {
         value={website}
         onChange={(e) => setWebsite(e.target.value)}
         className="absolute h-px w-px overflow-hidden opacity-0"
-        style={{ position: "absolute", left: "-9999px" }}
+        style={{ position: "absolute", insetInlineStart: "-9999px" }}
       />
       <div className="grid gap-5 sm:grid-cols-2">
         <div>

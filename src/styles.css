@@ -269,3 +269,17 @@ html.craft-cursor-on :is(input, textarea) { cursor: text; }
 .tasking-map .maplibregl-ctrl-scale { background: rgba(6,12,21,.8); border-color: rgba(238,242,247,.7); color: #eef2f7; font: 10px var(--font-mono); }
 .tasking-map .maplibregl-ctrl-attrib { background: rgba(6,12,21,.8); color: #8fa2b8; font: 9px var(--font-sans); }
 .tasking-map .maplibregl-ctrl-attrib a { color: #c8d3df; }
+
+/* Arabic: Inter and Space Mono carry no Arabic letters, so Arabic text falls through to IBM Plex Sans Arabic.
+   Letter spacing is removed because it breaks the joins between Arabic letters. */
+html[lang="ar"] {
+  --font-sans: "Inter", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", "IBM Plex Sans Arabic", ui-monospace, monospace;
+}
+html[lang="ar"] body *:not(svg *):not([dir="ltr"] *) {
+  letter-spacing: 0 !important;
+}
+/* Diagrams are drawn with fixed coordinates, so their labels keep left-to-right anchoring in Arabic. */
+html[lang="ar"] svg {
+  direction: ltr;
+}

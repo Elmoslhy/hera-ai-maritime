@@ -363,14 +363,14 @@ export function TaskingScreen() {
 
               <p className="mt-5 tracking-[0.2em] text-muted-foreground">CANDIDATE PASSES</p>
               <div className="mt-2 overflow-x-auto">
-                <table className="w-full min-w-[300px] text-left tabular-nums">
-                  <thead className="text-muted-foreground"><tr><th className="py-1 font-normal">PASS</th><th className="font-normal">UTC</th><th className="font-normal">SNS</th><th className="font-normal">RES</th><th className="font-normal">ONA</th><th className="font-normal">CLD</th><th className="text-right font-normal">HERA AI</th></tr></thead>
+                <table className="w-full min-w-[300px] text-start tabular-nums">
+                  <thead className="text-muted-foreground"><tr><th className="py-1 font-normal">PASS</th><th className="font-normal">UTC</th><th className="font-normal">SNS</th><th className="font-normal">RES</th><th className="font-normal">ONA</th><th className="font-normal">CLD</th><th className="text-end font-normal">HERA AI</th></tr></thead>
                   <tbody>
                     {PASSES.map((p) => (
                       <tr key={p.id} className={`border-t border-white/5 align-top transition-opacity ${lit(p.id) ? "opacity-100" : "opacity-35"}`}>
                         <td className="py-1.5 text-foreground">{p.id}</td>
                         <td>{hhmm(Math.round(p.h * 60))}</td><td>{p.sensor}</td><td className="whitespace-nowrap">{p.res}</td><td>{p.ona}</td><td>{p.cloud}</td>
-                        <td className={`text-right ${lit(p.id) ? stCls[p.st] : "text-muted-foreground"}`}>{lit(p.id) ? p.st.toUpperCase() : "PENDING"}</td>
+                        <td className={`text-end ${lit(p.id) ? stCls[p.st] : "text-muted-foreground"}`}>{lit(p.id) ? p.st.toUpperCase() : "PENDING"}</td>
                       </tr>
                     ))}
                   </tbody>

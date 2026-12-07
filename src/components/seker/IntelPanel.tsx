@@ -170,7 +170,7 @@ export function IntelPanel() {
   const ind = INDUSTRIES[i];
 
   return (
-    <div className="pointer-events-none absolute left-6 top-1/2 z-10 hidden w-[268px] -translate-y-1/2 lg:block">
+    <div className="pointer-events-none absolute start-6 top-1/2 z-10 hidden w-[268px] -translate-y-1/2 lg:block">
       <div className="overflow-hidden rounded-sm border border-gold/25 bg-[#060d18]/70 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)] backdrop-blur-md">
         <div className="flex items-center justify-between border-b border-gold/15 px-3 py-2">
           <span className="font-mono text-xs tracking-[0.22em] text-gold">HERA AI · INSIGHTS</span>
@@ -224,7 +224,7 @@ export function IntelPanel() {
                   style={{ width: `${v}%` }}
                 />
               </span>
-              <span className="w-6 shrink-0 text-right font-mono text-[8px] text-foreground/80">{v}</span>
+              <span className="w-6 shrink-0 text-end font-mono text-[8px] text-foreground/80">{v}</span>
             </div>
           ))}
         </div>

@@ -1,6 +1,8 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Footer, Nav } from "@/components/seker/Chrome";
 import { applicantPrivacy, careersPage, jobFamilies, jobs, type Job } from "@/content/careers";
+import { headLocale, localizeHead } from "@/i18n/head";
+import { translate } from "@/i18n/dict";
 
 function plain(job: Job) {
   return job.sections
@@ -14,10 +16,10 @@ export const Route = createFileRoute("/careers/$slug")({
     if (!job) throw notFound();
     return { job };
   },
-  head: ({ loaderData }) => {
-    const job = loaderData?.job;
+  head: (ctx) => {
+    const job = ctx.loaderData?.job;
     if (!job) return { meta: [{ title: "Role not found | Seker Space Intelligence" }] };
-    const title = `${job.title} (${job.id}) | Seker Space Intelligence`;
+    const title = `${translate(headLocale(ctx), job.title)} (${job.id}) | Seker Space Intelligence`;
     const ld = {
       "@context": "https://schema.org",
       "@type": "JobPosting",
@@ -37,7 +39,7 @@ export const Route = createFileRoute("/careers/$slug")({
         address: { "@type": "PostalAddress", addressLocality: "Luxembourg", addressCountry: "LU" },
       },
     };
-    return {
+    return localizeHead(ctx, {
       meta: [
         { title },
         { name: "description", content: job.summary },
@@ -47,7 +49,7 @@ export const Route = createFileRoute("/careers/$slug")({
         { name: "twitter:card", content: "summary" },
       ],
       scripts: [{ type: "application/ld+json", children: JSON.stringify(ld) }],
-    };
+    }, `/careers/${job.slug}`);
   },
   notFoundComponent: () => (
     <div className="min-h-screen bg-navy">

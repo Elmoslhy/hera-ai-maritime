@@ -2,13 +2,25 @@ import { motion, useScroll, useSpring } from "motion/react";
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Globe, Menu, X } from "lucide-react";
 import { SekerLogo } from "./Logo";
 import { industries } from "@/content/industries";
+import { LOCALES, LOCALE_NAMES, localizePath, type Locale } from "@/i18n/config";
+import { useLocale } from "@/i18n/context";
 
 // Shared treatment for the current page in the header: gold label plus a gold rule under it.
 const NAV_RULE =
-  "relative after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:bg-gold after:content-[''] after:transition-[width] after:duration-300";
+  "relative after:absolute after:-bottom-2 after:start-0 after:h-[2px] after:bg-gold after:content-[''] after:transition-[width] after:duration-300";
+
+// The full menu shows once the header has room for every label on one line: from laptop width in English,
+// and a little later in the other languages, whose labels are longer. Below that, the phone menu is used.
+type Bp = "lg" | "xl";
+const SHOW_INLINE: Record<Bp, string> = { lg: "hidden whitespace-nowrap lg:inline-block", xl: "hidden whitespace-nowrap xl:inline-block" };
+const SHOW_BLOCK: Record<Bp, string> = { lg: "hidden whitespace-nowrap lg:block", xl: "hidden whitespace-nowrap xl:block" };
+const HIDE_FROM: Record<Bp, string> = { lg: "lg:hidden", xl: "xl:hidden" };
+function useNavBp(): Bp {
+  return useLocale() === "en" ? "lg" : "xl";
+}
 
 function navState(active: boolean) {
   return active
@@ -16,21 +28,21 @@ function navState(active: boolean) {
     : "text-foreground/80 after:w-0 hover:text-gold hover:after:w-full";
 }
 
-function navLinkClass(active: boolean) {
-  return `${NAV_RULE} hidden transition-colors sm:inline-block ${navState(active)}`;
+function navLinkClass(active: boolean, bp: Bp) {
+  return `${NAV_RULE} ${SHOW_INLINE[bp]} transition-colors ${navState(active)}`;
 }
 
 // TanStack Router merges these over the base props, so the active page gets the gold treatment.
-const NAV_ACTIVE = { "aria-current": "page" as const, className: navLinkClass(true) };
-const NAV_INACTIVE = { className: navLinkClass(false) };
+const navActive = (bp: Bp) => ({ "aria-current": "page" as const, className: navLinkClass(true, bp) });
+const navInactive = (bp: Bp) => ({ className: navLinkClass(false, bp) });
 
-const LOGIN_BASE =
-  "hidden border border-gold/60 px-4 py-2 text-[10px] tracking-[0.22em] text-navy-deep transition-colors sm:inline-block";
-const LOGIN_ACTIVE = {
+const loginBase = (bp: Bp) =>
+  `${SHOW_INLINE[bp]} border border-gold/60 px-4 py-2 text-[10px] tracking-[0.22em] text-navy-deep transition-colors`;
+const loginActive = (bp: Bp) => ({
   "aria-current": "page" as const,
-  className: `${LOGIN_BASE} bg-gold ring-2 ring-offset-2 ring-offset-navy ring-gold`,
-};
-const LOGIN_INACTIVE = { className: `${LOGIN_BASE} bg-gold/90 hover:bg-gold` };
+  className: `${loginBase(bp)} bg-gold ring-2 ring-offset-2 ring-offset-navy ring-gold`,
+});
+const loginInactive = (bp: Bp) => ({ className: `${loginBase(bp)} bg-gold/90 hover:bg-gold` });
 
 function useCurrentPath() {
   return useRouterState({ select: (s) => s.location.pathname });
@@ -40,8 +52,9 @@ function IndustriesMenu() {
   const [open, setOpen] = useState(false);
   const path = useCurrentPath();
   const onIndustry = path.startsWith("/industries");
+  const bp = useNavBp();
   return (
-    <div className="relative hidden sm:block" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+    <div className={`relative ${SHOW_BLOCK[bp]}`} onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
       <button
         type="button"
         aria-expanded={open}
@@ -76,6 +89,79 @@ function IndustriesMenu() {
   );
 }
 
+// Address of the page being viewed, in another language. Plain links, so the page reloads with that language's wording.
+function useLanguageLinks(): { locale: Locale; name: string; href: string }[] {
+  const target = useRouterState({ select: (s) => s.location.pathname + s.location.searchStr + s.location.hash.replace(/^(?=.)/, "#") });
+  return LOCALES.map((locale) => ({ locale, name: LOCALE_NAMES[locale], href: localizePath(target, locale) }));
+}
+
+function LanguageMenu() {
+  const [open, setOpen] = useState(false);
+  const current = useLocale();
+  const links = useLanguageLinks();
+  const bp = useNavBp();
+  return (
+    <div className={`relative ${SHOW_BLOCK[bp]}`} onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }} onKeyDown={(e) => { if (e.key === "Escape") setOpen(false); }}>
+      <button
+        type="button"
+        aria-label="Language"
+        aria-expanded={open}
+        onClick={() => setOpen(true)}
+        className="flex items-center gap-1.5 text-foreground/80 transition-colors hover:text-gold"
+      >
+        <Globe className="h-3.5 w-3.5" aria-hidden />
+        <span translate="no">{current.toUpperCase()}</span>
+        <ChevronDown className={`h-3 w-3 transition-transform ${open ? "rotate-180" : ""}`} />
+      </button>
+      {open && (
+        <div className="absolute end-0 top-full w-40 pt-3">
+          <ul className="rounded-lg border border-white/10 bg-navy/90 p-2 backdrop-blur">
+            {links.map((l) => (
+              <li key={l.locale}>
+                <a
+                  href={l.href}
+                  hrefLang={l.locale}
+                  lang={l.locale}
+                  dir="auto"
+                  aria-current={l.locale === current ? "true" : undefined}
+                  className={`block rounded-md px-3 py-2.5 font-sans text-sm normal-case tracking-normal transition-colors hover:bg-white/5 ${l.locale === current ? "text-gold" : "text-foreground"}`}
+                >
+                  {l.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function MobileLanguages() {
+  const current = useLocale();
+  const links = useLanguageLinks();
+  return (
+    <>
+      <p className="pt-8 font-mono text-[10px] tracking-[0.22em] text-gold">LANGUAGE</p>
+      <ul className="mt-3 grid grid-cols-2 gap-2">
+        {links.map((l) => (
+          <li key={l.locale}>
+            <a
+              href={l.href}
+              hrefLang={l.locale}
+              lang={l.locale}
+              aria-current={l.locale === current ? "true" : undefined}
+              className={`block border px-3 py-3 text-center font-sans text-sm ${l.locale === current ? "border-gold text-gold" : "border-white/10 text-foreground/90"}`}
+            >
+              {l.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
 export function ScrollProgress() {
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 30, mass: 0.3 });
@@ -100,6 +186,11 @@ function useUtcClock() {
 
 export function Nav() {
   const utc = useUtcClock();
+  const bp = useNavBp();
+  const NAV_ACTIVE = navActive(bp);
+  const NAV_INACTIVE = navInactive(bp);
+  const LOGIN_ACTIVE = loginActive(bp);
+  const LOGIN_INACTIVE = loginInactive(bp);
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -119,10 +210,10 @@ export function Nav() {
           <SekerLogo className="h-9 w-auto text-foreground" />
         </Link>
         <div className="flex items-center gap-4 font-mono text-[10px] tracking-[0.2em] sm:gap-6">
-          <span className="hidden text-muted-foreground sm:inline">
+          <span className={bp === "lg" ? "hidden whitespace-nowrap text-muted-foreground xl:inline" : "hidden"}>
             UTC <span className="text-foreground/80">{utc}</span>
           </span>
-          <span className="flex items-center gap-2 text-cyan">
+          <span className={`items-center gap-2 whitespace-nowrap text-cyan ${bp === "lg" ? "flex lg:hidden xl:flex" : "flex"}`}>
             <span className="blink-dot h-1.5 w-1.5 rounded-full bg-cyan" />
             LIVE
           </span>
@@ -142,6 +233,7 @@ export function Nav() {
           <Link to="/newsroom" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
             NEWSROOM
           </Link>
+          <LanguageMenu />
           <Link to="/access" activeProps={LOGIN_ACTIVE} inactiveProps={LOGIN_INACTIVE}>
             PLATFORM LOGIN
           </Link>
@@ -166,14 +258,15 @@ function MobileMenu() {
   }, [open]);
   const close = () => setOpen(false);
   const path = useCurrentPath();
+  const bp = useNavBp();
   const mobileItem = (active: boolean) =>
     `relative block border-b border-white/5 py-4 font-mono text-xs tracking-[0.2em] ${
       active
-        ? "text-gold after:absolute after:-left-3 after:top-1/2 after:h-4 after:w-[2px] after:-translate-y-1/2 after:bg-gold after:content-['']"
+        ? "text-gold after:absolute after:-start-3 after:top-1/2 after:h-4 after:w-[2px] after:-translate-y-1/2 after:bg-gold after:content-['']"
         : "text-foreground/90 hover:text-gold"
     }`;
   return (
-    <div className="sm:hidden">
+    <div className={HIDE_FROM[bp]}>
       <button
         type="button"
         aria-label={open ? "Close menu" : "Open menu"}
@@ -184,7 +277,7 @@ function MobileMenu() {
         {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
       </button>
       {open && createPortal(
-        <div className="fixed inset-x-0 bottom-0 top-[68px] z-50 overflow-y-auto bg-navy-deep/95 px-6 pb-10 backdrop-blur-md sm:hidden">
+        <div className={`fixed inset-x-0 bottom-0 top-[68px] z-50 overflow-y-auto bg-navy-deep/95 px-6 pb-10 backdrop-blur-md ${HIDE_FROM[bp]}`}>
           <Link to="/intelligence" onClick={close} activeProps={{ "aria-current": "page" }} className={`${mobileItem(path === "/intelligence")} mt-4`}>HERA AI</Link>
           <Link to="/constellation" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/constellation")}>SEKER-1 · SEKER-2</Link>
           <p className="pt-6 font-mono text-[10px] tracking-[0.22em] text-gold">INDUSTRIES</p>
@@ -205,6 +298,7 @@ function MobileMenu() {
           <Link to="/company" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/company")}>COMPANY</Link>
           <Link to="/careers" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path.startsWith("/careers"))}>CAREERS</Link>
           <Link to="/newsroom" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path.startsWith("/newsroom"))}>NEWSROOM</Link>
+          <MobileLanguages />
           <Link
             to="/access"
             onClick={close}

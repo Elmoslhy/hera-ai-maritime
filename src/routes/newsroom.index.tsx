@@ -2,12 +2,13 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Footer, Nav } from "@/components/seker/Chrome";
 import { formatNewsDate, newsroom, publishedNews, type NewsItem, type NewsType } from "@/content/newsroom";
+import { localizeHead } from "@/i18n/head";
 
 const TITLE = "Newsroom | Seker Space Intelligence";
 const DESC = newsroom.hero.subheading;
 
 export const Route = createFileRoute("/newsroom/")({
-  head: () => ({
+  head: (ctx) => localizeHead(ctx, {
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -17,7 +18,7 @@ export const Route = createFileRoute("/newsroom/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500&family=Schibsted+Grotesk:wght@700&display=swap" }, { rel: "alternate", type: "application/rss+xml", title: "Seker Newsroom", href: "/newsroom/rss.xml" }],
-  }),
+  }, "/newsroom"),
   component: NewsroomPage,
 });
 
