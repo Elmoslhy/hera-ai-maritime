@@ -1995,6 +1995,8 @@ const dict: Record<string, string> = {
   "Calm ocean surface at night in deep navy tones.": "Roueg Mieresuewerfläch an der Nuecht an déif marinebloen Téin.",
   "On site": "Op der Plaz",
   "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.": "Seker Space Intelligence ass eng lëtzebuergesch maritim Raumfaartfirma, déi onofhängeg europäesch Kapazitéiten an der maritimmer Informatiounsanalys opbaut. Mir kombinéieren eis eege Multi-Sensor-Notzlaascht fir de Weltraum mat HERA AI, eiser Plattform fir Datefusioun, fir verifizéiert Schëffsinformatiounen u kommerziell an ëffentlech Institutiounen ze liwweren. Reell Hardware, reell Software, op weltwäitem Niveau.",
+  "We are hiring across HERA AI, our commercial team and our space segment. Every role is based on site in our Luxembourg office.": "Mir sichen nei Mataarbechter fir HERA AI, eis kommerziell Ekipp an eise Raumfaartsegment. All Plaz ass op der Plaz an eisem Büro zu Lëtzebuerg.",
+  "All roles are based on site in our Luxembourg office.": "All Plaze sinn op der Plaz an eisem Büro zu Lëtzebuerg.",
 
 };
 

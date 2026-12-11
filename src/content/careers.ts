@@ -16,7 +16,7 @@ export type Job = {
 };
 
 export const careersIntro =
-  "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.";
+  "We are hiring across HERA AI, our commercial team and our space segment. Every role is based on site in our Luxembourg office.";
 
 export const applicantPrivacy =
   "By sending your application, you agree that Seker Space Intelligence processes your personal data for recruitment purposes only. We keep applications for 12 months, unless you ask us to delete yours sooner by writing to hr@seker-space.com.";
@@ -488,13 +488,6 @@ export const careersPage = {
         text: "Our platform team builds HERA AI, turning large-scale vessel data into verified intelligence with traceable confidence.",
         image: "/careers/platform.webp",
         alt: "Software engineers reviewing glowing vessel tracks on a large screen showing a dark ocean map.",
-      },
-      {
-        key: "mission",
-        title: "The mission",
-        text: "The team of Seker deliver the most sophisticated data intelligence.",
-        image: "/careers/mission.webp",
-        alt: "A small satellite in orbit above the ocean at dawn, with faint vessel wakes on the sea below.",
       },
     ],
   },

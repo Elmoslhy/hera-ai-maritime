@@ -1981,6 +1981,8 @@ const dict: Record<string, string> = {
   "Calm ocean surface at night in deep navy tones.": "سطح محيط هادئ ليلًا بدرجات الأزرق البحري الداكن.",
   "On site": "في مقر العمل",
   "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.": "Seker Space Intelligence شركة فضائية بحرية مقرها لوكسمبورغ، تعمل على بناء قدرة سيادية أوروبية في مجال الاستخبارات البحرية. نجمع بين حمولتنا الفضائية متعددة المستشعرات ومنصتنا لدمج البيانات HERA AI، لتقديم معلومات استخباراتية موثقة عن السفن إلى المؤسسات التجارية والعامة. أجهزة فعلية، وبرمجيات فعلية، على نطاق عالمي.",
+  "We are hiring across HERA AI, our commercial team and our space segment. Every role is based on site in our Luxembourg office.": "نوظف في HERA AI وفريقنا التجاري وقطاعنا الفضائي. كل وظيفة تتطلب العمل من مقر مكتبنا في لوكسمبورغ.",
+  "All roles are based on site in our Luxembourg office.": "جميع الوظائف تتطلب العمل من مقر مكتبنا في لوكسمبورغ.",
 
 };
 
