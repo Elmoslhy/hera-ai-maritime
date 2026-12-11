@@ -50,7 +50,7 @@ export const jobGroups = [
     key: "SPC",
     name: "Space Segment & Programmes",
     description: "Payload architecture, integration, verification and delivery to orbit, and the programmes that bring it together.",
-    image: "/careers/payload.webp",
+    image: "/media/careers-payload.jpg",
     roles: ["SKR-SPC-001", "SKR-SPC-002", "SKR-SPC-003", "SKR-SPC-004", "SKR-PRG-001"],
   },
 ];
@@ -642,8 +642,8 @@ export const careersPage = {
         key: "payload",
         title: "The payload",
         text: "Our space segment engineers take a multi-sensor payload from architecture to qualified flight hardware: budgets, electronics, integration and test.",
-        image: "/careers/payload.webp",
-        alt: "Gloved hands connecting a harness to satellite payload electronics on an ESD-safe workbench, test equipment softly out of focus.",
+        image: "/media/careers-payload.jpg",
+        alt: "Gloved hands connecting a wire harness to a payload circuit board on a dark workbench, test equipment softly out of focus.",
       },
       {
         key: "platform",

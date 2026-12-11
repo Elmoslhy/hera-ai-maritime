@@ -637,7 +637,7 @@ const dict: Record<string, string> = {
   "Gaps in reporting, judged against where receivers can hear, so a ship that chose to go dark stands out.": "فجوات الإبلاغ، التي تقيم على أساس نطاق استقبال الإشارات، لإبراز السفن التي اختارت أن تطفئ إشارتها.",
   "Gaps in reporting, judged against where receivers can hear.": "فجوات في الإبلاغ، تقيم وفق نطاق استقبال أجهزة الاستقبال.",
   "Geolocation": "تحديد الموقع الجغرافي",
-  "Gloved hands connecting a harness to satellite payload electronics on an ESD-safe workbench, test equipment softly out of focus.": "أيد ترتدي قفازات توصل حزمة أسلاك بإلكترونيات حمولة قمر صناعي على طاولة عمل محمية من التفريغ الكهروستاتيكي، مع معدات اختبار خارج نطاق التركيز قليلا.",
+  "Gloved hands connecting a wire harness to a payload circuit board on a dark workbench, test equipment softly out of focus.": "أيد ترتدي قفازات توصل حزمة أسلاك بلوحة إلكترونية للحمولة على طاولة عمل داكنة، مع معدات اختبار خارج نطاق التركيز قليلا.",
   "Go home": "العودة إلى الصفحة الرئيسية",
   "Gold": "ذهبي",
   "Good boarding history and a sheltered approach.": "سجل جيد للصعود إلى السفينة ومسار اقتراب محمي.",

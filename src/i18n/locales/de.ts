@@ -627,7 +627,7 @@ const dict: Record<string, string> = {
   "Gaps in reporting, judged against where receivers can hear, so a ship that chose to go dark stands out.": "Meldelücken, bewertet anhand der Empfangsreichweite, damit Schiffe auffallen, die ihr AIS bewusst abgeschaltet haben.",
   "Gaps in reporting, judged against where receivers can hear.": "Meldelücken, bewertet anhand der Empfangsabdeckung.",
   "Geolocation": "Geolokalisierung",
-  "Gloved hands connecting a harness to satellite payload electronics on an ESD-safe workbench, test equipment softly out of focus.": "Hände in Handschuhen schließen einen Kabelbaum an die Elektronik einer Satellitennutzlast auf einer ESD-sicheren Werkbank an, mit leicht unscharfen Prüfgeräten im Hintergrund.",
+  "Gloved hands connecting a wire harness to a payload circuit board on a dark workbench, test equipment softly out of focus.": "Hände in Handschuhen schließen einen Kabelbaum an eine Nutzlast-Leiterplatte auf einer dunklen Werkbank an, mit leicht unscharfen Prüfgeräten im Hintergrund.",
   "Go home": "Zur Startseite",
   "Good boarding history and a sheltered approach.": "Gute Übersteigehistorie und eine geschützte Anfahrt.",
   "Good flag performance and a recent clean inspection.": "Gute Leistungsbilanz des Flaggenstaats und eine kürzlich erfolgte Inspektion ohne Beanstandungen.",
