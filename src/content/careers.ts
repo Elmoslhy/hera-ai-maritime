@@ -9,7 +9,10 @@ export type Job = {
   location: string;
   workArrangement: string;
   employmentType: string;
-  reportsTo: string;
+  /** Shown on the role page only when the reporting line has been confirmed. */
+  reportsTo?: string;
+  /** Adds the gold PRIORITY tag beside the job ID on the role card. */
+  priority?: boolean;
   datePosted: string;
   summary: string;
   sections: JobSection[];
@@ -27,17 +30,175 @@ export const speculative = {
   text: "Do not see your role? If you build space hardware, data platforms or maritime intelligence products and want to work on European sovereign capability, send your CV to hr@seker-space.com with the subject SKR-GEN-000 and the area you are interested in.",
 };
 
-export const jobFamilies = [
-  { key: "SPC", name: "Space Segment Engineering", description: "Payload architecture, integration, verification and delivery to orbit." },
-  { key: "PLT", name: "Platform Engineering", description: "HERA AI: data pipelines, fusion models, product and infrastructure." },
-  { key: "PRG", name: "Programme Management", description: "Schedule, cost, risk and reporting across our programmes." },
-  { key: "QAS", name: "Product Assurance & Safety", description: "Independent quality, safety and configuration control." },
-  { key: "SEC", name: "Security & Compliance", description: "Information security, export control and regulatory compliance." },
-  { key: "COM", name: "Commercial", description: "Sales, customer success, partnerships and marketing." },
-  { key: "FIN", name: "Finance & Operations", description: "Finance, funding, people and legal." },
+/** The three groups under Open roles, in display order; roles lists the job IDs in card order. */
+export const jobGroups = [
+  {
+    key: "PLT",
+    name: "HERA AI: Software & Data",
+    description: "Our maritime intelligence platform: data pipelines, fusion models, product and infrastructure.",
+    image: "/careers/platform.webp",
+    roles: ["SKR-PLT-001", "SKR-PLT-002", "SKR-PLT-003", "SKR-PLT-004", "SKR-PLT-005"],
+  },
+  {
+    key: "COM",
+    name: "Commercial",
+    description: "Taking maritime intelligence to governments, defence and industry worldwide.",
+    image: "/media/careers-ocean.jpg",
+    roles: ["SKR-COM-001"],
+  },
+  {
+    key: "SPC",
+    name: "Space Segment & Programmes",
+    description: "Payload architecture, integration, verification and delivery to orbit, and the programmes that bring it together.",
+    image: "/careers/payload.webp",
+    roles: ["SKR-SPC-001", "SKR-SPC-002", "SKR-SPC-003", "SKR-SPC-004", "SKR-PRG-001"],
+  },
 ];
 
-export const jobs: Job[] = [
+export function groupOf(job: Job) {
+  return jobGroups.find((g) => g.roles.includes(job.id));
+}
+
+/** schema.org employmentType for each employment type shown on the page. */
+export const employmentSchema: Record<string, string> = {
+  "Full-time, permanent": "FULL_TIME",
+  Contract: "CONTRACTOR",
+};
+
+const APPLY = "Send your CV to hr@seker-space.com with the job ID in the subject line.";
+
+function role(
+  id: string,
+  title: string,
+  summary: string,
+  about: string,
+  doing: string[],
+  bring: string[],
+  extra: Partial<Job> = {},
+): Job {
+  return {
+    id,
+    slug: id.toLowerCase(),
+    status: "open",
+    family: id.split("-")[1] ?? "",
+    title,
+    location: "Luxembourg",
+    workArrangement: "On site",
+    employmentType: "Full-time, permanent",
+    datePosted: "2026-12-11",
+    summary,
+    sections: [
+      { heading: "About the role", paragraphs: [about] },
+      { heading: "What you will do", bullets: doing },
+      { heading: "What you bring", bullets: bring },
+      { heading: "How to apply", paragraphs: [APPLY] },
+    ],
+    ...extra,
+  };
+}
+
+const newJobs: Job[] = [
+  role(
+    "SKR-PLT-002",
+    "Head of Platform Software, HERA AI",
+    "Own HERA AI's code base and production platform, and lead the engineers who build and run it.",
+    "You lead software engineering for HERA AI, our maritime intelligence platform. You own the code base, the architecture and the production platform, and you lead the engineers who build it.",
+    [
+      "Set the architecture and engineering standards for HERA AI.",
+      "Lead and grow the platform engineering team.",
+      "Own production quality, releases and reliability.",
+      "Turn product requirements into a delivery plan and ship on time.",
+      "Work hand in hand with product and clients on what we build next.",
+    ],
+    [
+      "10+ years building production software and data platforms, including team leadership.",
+      "Strong hands-on Python and cloud data engineering.",
+      "Experience with large-scale geospatial or time-series data.",
+      "A record of shipping reliable systems to demanding clients.",
+      "Space, maritime or defence experience is a strong plus.",
+    ],
+  ),
+  role(
+    "SKR-PLT-003",
+    "Backend & Data Engineer, HERA AI",
+    "Build the data feeds, APIs and delivery pipelines that bring verified intelligence to our clients.",
+    "You build the backbone of HERA AI: the data feeds, APIs and pipelines that turn raw maritime data into intelligence our clients act on.",
+    [
+      "Build and run ingestion pipelines for large vessel and satellite data streams.",
+      "Design and maintain APIs and data delivery to clients.",
+      "Model and optimise geospatial data stores.",
+      "Write tested, maintainable code and monitor it in production.",
+    ],
+    [
+      "3+ years of backend or data engineering.",
+      "Strong Python and SQL, ideally PostgreSQL/PostGIS.",
+      "Experience with cloud data pipelines and APIs.",
+      "Care for data quality and reliability.",
+      "Maritime or geospatial experience is a plus.",
+    ],
+  ),
+  role(
+    "SKR-PLT-004",
+    "Data & AI Engineer, HERA AI",
+    "Turn large-scale vessel data into models and detections our clients can trust.",
+    "You turn large-scale vessel data into models and detections that our clients can trust, each with a clear level of confidence.",
+    [
+      "Build and evaluate machine learning models on vessel behaviour and satellite data.",
+      "Design features and pipelines that scale to millions of records.",
+      "Measure accuracy and confidence rigorously.",
+      "Work with the platform team to put models into production.",
+    ],
+    [
+      "A degree in data science, computer science or a related field.",
+      "Strong Python and data tooling (for example pandas, Polars, DuckDB).",
+      "Hands-on machine learning experience.",
+      "A rigorous approach to evaluation.",
+      "Interest in maritime and geospatial data.",
+    ],
+  ),
+  role(
+    "SKR-PLT-005",
+    "DevOps & Cloud Engineer, HERA AI",
+    "Make HERA AI secure, observable and reliable in production, from deployment to monitoring.",
+    "A contract role to make HERA AI secure, observable and reliable in production.",
+    [
+      "Build and maintain our cloud infrastructure as code.",
+      "Set up CI/CD, monitoring, alerting and backups.",
+      "Harden security and access control.",
+      "Support the engineering team on deployment and incident response.",
+    ],
+    [
+      "Solid experience with cloud infrastructure, containers and infrastructure as code.",
+      "CI/CD and monitoring tooling.",
+      "A security-first mindset.",
+      "Experience supporting data-heavy platforms.",
+    ],
+    { employmentType: "Contract" },
+  ),
+  role(
+    "SKR-COM-001",
+    "Chief Commercial Officer",
+    "Lead Seker's worldwide commercial strategy, build the sales team and win our key government, defence and industry clients.",
+    "You lead Seker's commercial organisation and take our maritime intelligence to governments, defence and industry worldwide. You report to the CEO.",
+    [
+      "Set and deliver the worldwide commercial strategy.",
+      "Build and lead the sales team.",
+      "Win and grow key accounts across defence, coast guard, commodity trading, energy, insurance and ports.",
+      "Lead major tenders and partnerships.",
+      "Bring client needs back into the product.",
+    ],
+    [
+      "15+ years in B2B or B2G sales of data, space or defence solutions, with senior leadership.",
+      "A proven record of winning large government and defence contracts.",
+      "A strong network across European and international institutions.",
+      "Experience building and leading sales teams.",
+      "Maritime or space data experience is a strong plus.",
+    ],
+    { reportsTo: "Chief Executive Officer", priority: true },
+  ),
+];
+
+const existingJobs: Job[] = [
   {
     id: "SKR-SPC-001",
     slug: "skr-spc-001",
@@ -463,6 +624,8 @@ export const jobs: Job[] = [
   },
 ];
 
+export const jobs: Job[] = [...existingJobs, ...newJobs];
+
 export const careersPage = {
   hero: {
     heading: "Help build a world where the sea can no longer hide.",
@@ -536,10 +699,5 @@ export const careersPage = {
         text: "We aim to give every candidate a clear answer promptly.",
       },
     ],
-  },
-  familyImages: {
-    SPC: "/careers/payload.webp",
-    PLT: "/careers/platform.webp",
-    PRG: "/careers/mission.webp",
   },
 };

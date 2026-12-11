@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Footer, Nav } from "@/components/seker/Chrome";
-import { applicantPrivacy, careersPage, jobFamilies, jobs, type Job } from "@/content/careers";
+import { applicantPrivacy, careersPage, employmentSchema, groupOf, jobs, type Job } from "@/content/careers";
 import { headLocale, localizeHead } from "@/i18n/head";
 import { translate } from "@/i18n/dict";
 
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/careers/$slug")({
       description: plain(job),
       identifier: { "@type": "PropertyValue", name: "Seker Space Intelligence", value: job.id },
       datePosted: job.datePosted,
-      employmentType: "FULL_TIME",
+      employmentType: employmentSchema[job.employmentType] ?? "FULL_TIME",
       hiringOrganization: {
         "@type": "Organization",
         name: "Seker Space Intelligence",
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/careers/$slug")({
       },
       jobLocation: {
         "@type": "Place",
-        address: { "@type": "PostalAddress", addressLocality: "Luxembourg", addressCountry: "LU" },
+        address: { "@type": "PostalAddress", addressLocality: job.location, addressCountry: "LU" },
       },
     };
     return localizeHead(ctx, {
@@ -73,10 +73,11 @@ function JobPage() {
     ["Location", job.location],
     ["Work arrangement", job.workArrangement],
     ["Employment type", job.employmentType],
-    ["Reports to", job.reportsTo],
+    ...(job.reportsTo ? [["Reports to", job.reportsTo]] : []),
   ];
-  const img = (careersPage.familyImages as Record<string, string>)[job.family] ?? careersPage.hero.image;
-  const fam = jobFamilies.find((f) => f.key === job.family)?.name;
+  const group = groupOf(job);
+  const img = group?.image ?? careersPage.hero.image;
+  const fam = group?.name;
   const href = `mailto:hr@seker-space.com?subject=${subject}`;
   return (
     <div className="min-h-screen bg-navy pb-20 lg:pb-0">

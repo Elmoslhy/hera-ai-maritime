@@ -1,12 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Footer, Nav } from "@/components/seker/Chrome";
-import { careersIntro, careersPage, jobFamilies, jobs, speculative } from "@/content/careers";
+import { careersIntro, careersPage, jobGroups, jobs, speculative } from "@/content/careers";
 import { localizeHead } from "@/i18n/head";
 import { CoreValueTiles, TenetCards } from "@/components/seker/Tenets";
 
 const TITLE = "Careers | Seker Space Intelligence";
 const DESC = careersIntro.slice(0, 155);
-const famImg = careersPage.familyImages as Record<string, string>;
 
 export const Route = createFileRoute("/careers/")({
   head: (ctx) => localizeHead(ctx, {
@@ -28,9 +27,9 @@ const btn =
 
 function CareersPage() {
   const open = jobs.filter((j) => j.status === "open");
-  const families = jobFamilies
-    .map((f) => ({ ...f, roles: open.filter((j) => j.family === f.key) }))
-    .filter((f) => f.roles.length > 0);
+  const families = jobGroups
+    .map((g) => ({ ...g, roles: g.roles.flatMap((id) => open.filter((j) => j.id === id)) }))
+    .filter((g) => g.roles.length > 0);
   const subject = encodeURIComponent(`${speculative.id} - ${speculative.title}`);
   const { hero, whatWeBuild, process } = careersPage;
 
@@ -75,10 +74,8 @@ function CareersPage() {
           {families.map((f) => (
             <div key={f.key} className="mt-16" aria-labelledby={`fam-${f.key}`}>
               <div className="flex items-center gap-4 border-b border-white/10 pb-5">
-                {famImg[f.key] && (
-                  <img src={famImg[f.key]} alt="" width={64} height={48} loading="lazy" className="h-12 w-16 rounded-md object-cover" />
-                )}
-                <div>
+                <img src={f.image} alt="" width={64} height={48} loading="lazy" className="h-12 w-16 shrink-0 rounded-md object-cover" />
+                <div className="min-w-0">
                   <h3 id={`fam-${f.key}`} className="text-2xl font-light text-foreground">{f.name}</h3>
                   <p className="mt-1 text-sm text-muted-foreground">{f.description}</p>
                 </div>
@@ -89,9 +86,16 @@ function CareersPage() {
                     key={j.id}
                     className="flex flex-col rounded-xl border border-white/10 bg-white/[0.03] p-6 transition hover:border-gold/40"
                   >
-                    <span className="self-start rounded-full border border-gold/40 bg-gold/10 px-3 py-1 font-mono text-[11px] tracking-[0.15em] text-gold">
-                      {j.id}
-                    </span>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="rounded-full border border-gold/40 bg-gold/10 px-3 py-1 font-mono text-[11px] tracking-[0.15em] text-gold">
+                        {j.id}
+                      </span>
+                      {j.priority && (
+                        <span className="rounded-full bg-gold px-2.5 py-1 font-mono text-[10px] tracking-[0.15em] text-navy-deep">
+                          PRIORITY
+                        </span>
+                      )}
+                    </div>
                     <h4 className="mt-4 text-xl font-normal text-foreground">{j.title}</h4>
                     <p className="mt-3 font-mono text-[11px] leading-relaxed tracking-[0.08em] text-muted-foreground">
                       {j.location} · {j.workArrangement} · {j.employmentType}

@@ -25,3 +25,4 @@
 - Wrap each route's head() in localizeHead (src/i18n/head.ts) so titles, canonical and hreflang follow the language.
 - Use logical Tailwind classes (ps/pe/ms/me/start/end/text-start) for layout that should mirror in Arabic, and dir="ltr" on product mock-ups, maps and coordinate-drawn diagrams that must not mirror.
 - Keep the vision, mission, Seker Tenets and core values in src/content/tenets.ts and render them through the shared Tenets components, so the Company and Careers pages never drift apart.
+- Define Careers groups and their card order in jobGroups (src/content/careers.ts) by job ID, and derive the role page group label, image and JobPosting employment type and location from the job record, so the listing, role pages and job-search data never drift apart.
