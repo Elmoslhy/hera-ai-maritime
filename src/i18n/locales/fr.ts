@@ -1944,7 +1944,13 @@ const dict: Record<string, string> = {
   "Excellence": "Excellence",
   "We hold ourselves to the highest professional standard in everything we deliver.": "Nous nous imposons le plus haut niveau professionnel dans tout ce que nous livrons.",
   "Independence": "Indépendance",
-  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "Nous sommes souverains et européens, et notre renseignement n’est jamais à vendre à ceux qui agissent contre nous."
+  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "Nous sommes souverains et européens, et notre renseignement n’est jamais à vendre à ceux qui agissent contre nous.",
+  "Help build a world where the sea can no longer hide.": "Contribuez à bâtir un monde où la mer ne peut plus rien cacher.",
+  "We deliver precision maritime intelligence that governments and industry act on. Join our team in Luxembourg.": "Nous fournissons un renseignement maritime précis sur lequel les gouvernements et les acteurs de l’industrie fondent leurs décisions. Rejoignez notre équipe au Luxembourg.",
+  "Calm ocean surface at night in deep navy tones.": "Surface calme de l’océan la nuit, dans des tons bleu marine profond.",
+  "On site": "Sur site",
+  "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.": "Seker Space Intelligence est une entreprise luxembourgeoise du secteur spatial maritime qui développe une capacité européenne souveraine en matière de renseignement maritime. Nous associons notre propre charge utile spatiale multicapteur à HERA AI, notre plateforme de fusion de données, pour fournir des renseignements vérifiés sur les navires aux entreprises et aux institutions publiques. Du matériel concret, des logiciels concrets, à l'échelle mondiale.",
+
 };
 
 export default dict;

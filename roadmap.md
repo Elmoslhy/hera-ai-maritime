@@ -13,3 +13,5 @@
 - [x] Languages: French, German and Arabic text for every public page (deck stays English); user's team reviews wording before publishing
 - [x] Languages: check every page in each language on desktop and phone
 - [ ] Languages: apply the team's wording corrections for French, German and Arabic (waits on their review)
+
+- [x] Careers: on-site role locations, calm ocean introduction, exact new copy and translated-page checks.

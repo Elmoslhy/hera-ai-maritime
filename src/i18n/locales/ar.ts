@@ -1975,7 +1975,13 @@ const dict: Record<string, string> = {
   "Excellence": "التميّز",
   "We hold ourselves to the highest professional standard in everything we deliver.": "نلتزم بأعلى المعايير المهنية في كل ما نقدّمه.",
   "Independence": "الاستقلالية",
-  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "نحن أصحاب سيادة وأوروبيون، ومعلوماتنا ليست للبيع أبدًا لمن يعملون ضدنا."
+  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "نحن أصحاب سيادة وأوروبيون، ومعلوماتنا ليست للبيع أبدًا لمن يعملون ضدنا.",
+  "Help build a world where the sea can no longer hide.": "ساهم في بناء عالم لا يعود فيه البحر قادرًا على إخفاء شيء.",
+  "We deliver precision maritime intelligence that governments and industry act on. Join our team in Luxembourg.": "نقدم معلومات استخباراتية بحرية دقيقة تستند إليها الحكومات والقطاعات الصناعية في اتخاذ إجراءاتها. انضم إلى فريقنا في لوكسمبورغ.",
+  "Calm ocean surface at night in deep navy tones.": "سطح محيط هادئ ليلًا بدرجات الأزرق البحري الداكن.",
+  "On site": "في مقر العمل",
+  "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.": "Seker Space Intelligence شركة فضائية بحرية مقرها لوكسمبورغ، تعمل على بناء قدرة سيادية أوروبية في مجال الاستخبارات البحرية. نجمع بين حمولتنا الفضائية متعددة المستشعرات ومنصتنا لدمج البيانات HERA AI، لتقديم معلومات استخباراتية موثقة عن السفن إلى المؤسسات التجارية والعامة. أجهزة فعلية، وبرمجيات فعلية، على نطاق عالمي.",
+
 };
 
 export default dict;

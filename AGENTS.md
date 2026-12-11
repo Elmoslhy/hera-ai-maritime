@@ -9,7 +9,7 @@
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
 
-- Keep careers satellite animation in a dedicated presentation component using transparent bundled satellite imagery and shared Motion values for satellite positions and connection paths, with reduced-motion support, so links stay attached and the original photo and copy remain independent.
+- Keep Careers introduction media and copy in src/content/careers.ts and serve its ocean image from public/media, so all localized Careers pages share the same calm visual without relying on the external asset gateway.
 - Keep the homepage pointer trail in a presentation-only canvas keyed to the descent section's scroll progress; keep the native cursor over controls (the CraftCursor component replaces it elsewhere on the homepage), skip controls and touch input, respect reduced motion, and stop drawing once traces fade to keep navigation accessible and idle rendering inexpensive.
 - /deck is a hidden, noindex presentation route composed from exported seker components and content files; never link it from Nav or Footer, so it stays private.
 - Share walkthrough film presentation and view selection across site walkthroughs and deck scenarios, with media pointers and extracted posters, to keep playback, accessibility and printed evidence consistent without changing scenario logic.

@@ -1989,7 +1989,13 @@ const dict: Record<string, string> = {
   "Excellence": "Exzellenz",
   "We hold ourselves to the highest professional standard in everything we deliver.": "Mir moossen eis an allem, wat mir liwweren, um héchste professionelle Standard.",
   "Independence": "Onofhängegkeet",
-  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "Mir si souverän an europäesch, an eis Informatioune sinn ni ze kafe fir déi, déi géint eis schaffen."
+  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "Mir si souverän an europäesch, an eis Informatioune sinn ni ze kafe fir déi, déi géint eis schaffen.",
+  "Help build a world where the sea can no longer hide.": "Hëlleft eng Welt opzebauen, an där d’Mier näischt méi verstoppe kann.",
+  "We deliver precision maritime intelligence that governments and industry act on. Join our team in Luxembourg.": "Mir liwwere präzis maritim Informatiounen, op deenen d’Regierungen an d’Industrie hir Entscheedunge baséieren. Gitt Deel vun eiser Ekipp zu Lëtzebuerg.",
+  "Calm ocean surface at night in deep navy tones.": "Roueg Mieresuewerfläch an der Nuecht an déif marinebloen Téin.",
+  "On site": "Op der Plaz",
+  "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.": "Seker Space Intelligence ass eng lëtzebuergesch maritim Raumfaartfirma, déi onofhängeg europäesch Kapazitéiten an der maritimmer Informatiounsanalys opbaut. Mir kombinéieren eis eege Multi-Sensor-Notzlaascht fir de Weltraum mat HERA AI, eiser Plattform fir Datefusioun, fir verifizéiert Schëffsinformatiounen u kommerziell an ëffentlech Institutiounen ze liwweren. Reell Hardware, reell Software, op weltwäitem Niveau.",
+
 };
 
 export default dict;

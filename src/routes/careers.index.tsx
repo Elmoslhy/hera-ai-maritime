@@ -1,7 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Globe, Layers, ShieldCheck, Users, type LucideIcon } from "lucide-react";
 import { Footer, Nav } from "@/components/seker/Chrome";
-import { CareersSatellites, CareersSatellitesOverlay } from "@/components/seker/CareersSatellites";
 import { careersIntro, careersPage, jobFamilies, jobs, speculative } from "@/content/careers";
 import { localizeHead } from "@/i18n/head";
 import { CoreValueTiles, TenetCards } from "@/components/seker/Tenets";
@@ -46,16 +45,14 @@ function CareersPage() {
         <img
           src={hero.image}
           alt={hero.alt}
-          width={2400}
-          height={1029}
+          width={1904}
+          height={816}
           fetchPriority="high"
           className="absolute inset-0 -z-20 h-full w-full object-cover"
         />
-        <CareersSatellitesOverlay />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy via-navy/85 to-navy/40" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy/90 via-navy/50 to-transparent" />
         <div className="relative mx-auto w-full max-w-6xl px-6 pb-20 pt-40">
-          <CareersSatellites />
           <p className="text-eyebrow text-gold">Careers</p>
           <h1 className="mt-5 max-w-3xl text-balance text-4xl font-light tracking-tight text-foreground sm:text-6xl">
             {hero.heading}

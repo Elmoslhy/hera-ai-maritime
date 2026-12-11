@@ -16,7 +16,7 @@ export type Job = {
 };
 
 export const careersIntro =
-  "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. We are building the most advanced maritime engineering company in Europe. Real hardware, real software, at global scale.";
+  "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.";
 
 export const applicantPrivacy =
   "By sending your application, you agree that Seker Space Intelligence processes your personal data for recruitment purposes only. We keep applications for 12 months, unless you ask us to delete yours sooner by writing to hr@seker-space.com.";
@@ -45,7 +45,7 @@ export const jobs: Job[] = [
     family: "SPC",
     title: "VP of Engineering",
     location: "Luxembourg",
-    workArrangement: "Hybrid. Candidates willing to relocate are welcome.",
+    workArrangement: "On site",
     employmentType: "Full-time, permanent",
     reportsTo: "Chief Technology Officer",
     datePosted: "2026-10-05",
@@ -118,7 +118,7 @@ export const jobs: Job[] = [
     family: "SPC",
     title: "Head of Engineering, Payload Delivery",
     location: "Luxembourg",
-    workArrangement: "Hybrid, with regular on-site presence for integration and test. Candidates willing to relocate are welcome.",
+    workArrangement: "On site",
     employmentType: "Full-time, permanent",
     reportsTo: "VP of Engineering",
     datePosted: "2026-10-05",
@@ -188,7 +188,7 @@ export const jobs: Job[] = [
     family: "SPC",
     title: "Payload Systems Engineer",
     location: "Luxembourg",
-    workArrangement: "Hybrid. Candidates willing to relocate are welcome.",
+    workArrangement: "On site",
     employmentType: "Full-time, permanent",
     reportsTo: "VP of Engineering, Space Segment",
     datePosted: "2026-10-05",
@@ -258,7 +258,7 @@ export const jobs: Job[] = [
     family: "SPC",
     title: "RF & Electronics Engineer",
     location: "Luxembourg",
-    workArrangement: "Hybrid, with regular lab presence. Candidates willing to relocate are welcome.",
+    workArrangement: "On site",
     employmentType: "Full-time, permanent",
     reportsTo: "VP of Engineering, Space Segment",
     datePosted: "2026-10-05",
@@ -327,7 +327,7 @@ export const jobs: Job[] = [
     family: "PLT",
     title: "Head of Platform Engineering, HERA AI",
     location: "Luxembourg",
-    workArrangement: "Hybrid. Candidates willing to relocate are welcome.",
+    workArrangement: "On site",
     employmentType: "Full-time, permanent",
     reportsTo: "Head of Engineering",
     datePosted: "2026-10-05",
@@ -399,7 +399,7 @@ export const jobs: Job[] = [
     family: "PRG",
     title: "Programme Manager",
     location: "Luxembourg",
-    workArrangement: "Hybrid. Candidates willing to relocate are welcome.",
+    workArrangement: "On site",
     employmentType: "Full-time, permanent",
     reportsTo: "Head of Engineering",
     datePosted: "2026-10-05",
@@ -465,12 +465,12 @@ export const jobs: Job[] = [
 
 export const careersPage = {
   hero: {
-    heading: "Build Europe's sovereign eye on the oceans",
-    subheading: "We design our own multi-sensor space payload and the AI platform that turns its data into verified maritime intelligence. Join the most advanced maritime engineering company in Europe.",
+    heading: "Help build a world where the sea can no longer hide.",
+    subheading: "We deliver precision maritime intelligence that governments and industry act on. Join our team in Luxembourg.",
     primaryCta: "See open roles",
     secondaryCta: "Send a speculative application",
-    image: "/careers/hero.webp",
-    alt: "Engineers in cleanroom suits integrating a compact satellite payload on an integration stand, lit in cool blue with warm gold highlights.",
+    image: "/media/careers-ocean.jpg",
+    alt: "Calm ocean surface at night in deep navy tones.",
   },
   whatWeBuild: {
     heading: "What we build",

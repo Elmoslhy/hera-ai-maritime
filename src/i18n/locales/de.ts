@@ -1940,7 +1940,13 @@ const dict: Record<string, string> = {
   "Excellence": "Exzellenz",
   "We hold ourselves to the highest professional standard in everything we deliver.": "Wir messen uns in allem, was wir liefern, am höchsten professionellen Maßstab.",
   "Independence": "Unabhängigkeit",
-  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "Wir sind souverän und europäisch, und unsere Aufklärung ist niemals käuflich für jene, die gegen uns arbeiten."
+  "We are sovereign and European, and our intelligence is never for sale to those who work against us.": "Wir sind souverän und europäisch, und unsere Aufklärung ist niemals käuflich für jene, die gegen uns arbeiten.",
+  "Help build a world where the sea can no longer hide.": "Helfen Sie, eine Welt zu gestalten, in der das Meer nichts mehr verbergen kann.",
+  "We deliver precision maritime intelligence that governments and industry act on. Join our team in Luxembourg.": "Wir liefern präzise maritime Aufklärung, auf deren Grundlage Regierungen und Unternehmen handeln. Werden Sie Teil unseres Teams in Luxemburg.",
+  "Calm ocean surface at night in deep navy tones.": "Ruhige Meeresoberfläche bei Nacht in tiefen Marineblautönen.",
+  "On site": "Vor Ort",
+  "Seker Space Intelligence is a Luxembourg maritime space company building European sovereign capability in maritime intelligence. We combine our own multi-sensor space payload with HERA AI, our data-fusion platform, to deliver verified vessel intelligence to commercial and public institutions. Real hardware, real software, at global scale.": "Seker Space Intelligence ist ein Luxemburger Raumfahrtunternehmen für maritime Anwendungen, das europäische souveräne Fähigkeiten in der maritimen Aufklärung aufbaut. Wir kombinieren unsere eigene Multisensor-Nutzlast im All mit HERA AI, unserer Datenfusionsplattform, um verifizierte Schiffsinformationen für Unternehmen und öffentliche Institutionen bereitzustellen. Echte Hardware, echte Software, im globalen Maßstab.",
+
 };
 
 export default dict;
