@@ -1932,7 +1932,7 @@ const dict: Record<string, string> = {
   "Integrity": "Integrität",
   "We tell the truth, even when it is inconvenient, and we never overstate what we know.": "Wir sagen die Wahrheit, auch wenn sie unbequem ist, und wir stellen nie mehr dar, als wir wissen.",
   "Trust": "Vertrauen",
-  "Our clients, partners and each other can rely on our word and on our data.": "Unsere Kunden, unsere Partner und wir untereinander können uns auf unser Wort und auf unsere Daten verlassen.",
+  "We earn the trust of our clients and partners by standing behind every word we say and every piece of data we deliver.": "Wir verdienen das Vertrauen unserer Kunden und Partner, indem wir hinter jedem Wort stehen, das wir sagen, und hinter jedem Datenpunkt, den wir liefern.",
   "Courage": "Mut",
   "We take on hard problems and powerful adversaries, and we stand by our findings.": "Wir stellen uns schwierigen Problemen und mächtigen Gegnern, und wir stehen zu unseren Erkenntnissen.",
   "Respect": "Respekt",

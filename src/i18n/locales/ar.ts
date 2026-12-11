@@ -1967,7 +1967,7 @@ const dict: Record<string, string> = {
   "Integrity": "النزاهة",
   "We tell the truth, even when it is inconvenient, and we never overstate what we know.": "نقول الحقيقة حتى عندما تكون غير مريحة، ولا نبالغ أبدًا في ما نعرفه.",
   "Trust": "الثقة",
-  "Our clients, partners and each other can rely on our word and on our data.": "يستطيع عملاؤنا وشركاؤنا وزملاؤنا الاعتماد على كلمتنا وعلى بياناتنا.",
+  "We earn the trust of our clients and partners by standing behind every word we say and every piece of data we deliver.": "نكسب ثقة عملائنا وشركائنا بالوقوف وراء كل كلمة نقولها وكل معلومة نقدمها.",
   "Courage": "الشجاعة",
   "We take on hard problems and powerful adversaries, and we stand by our findings.": "نتصدى للمشكلات الصعبة وللخصوم الأقوياء، ونتمسك بنتائجنا.",
   "Respect": "الاحترام",

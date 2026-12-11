@@ -28,7 +28,7 @@ export const tenets: { title: string; text: string }[] = [
 
 export const coreValues: { title: string; text: string }[] = [
   { title: "Integrity", text: "We tell the truth, even when it is inconvenient, and we never overstate what we know." },
-  { title: "Trust", text: "Our clients, partners and each other can rely on our word and on our data." },
+  { title: "Trust", text: "We earn the trust of our clients and partners by standing behind every word we say and every piece of data we deliver." },
   { title: "Courage", text: "We take on hard problems and powerful adversaries, and we stand by our findings." },
   { title: "Respect", text: "We treat every person, partner and client with dignity, and we respect the law, privacy and the people we protect." },
   { title: "Excellence", text: "We hold ourselves to the highest professional standard in everything we deliver." },

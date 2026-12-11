@@ -1981,7 +1981,7 @@ const dict: Record<string, string> = {
   "Integrity": "Integritéit",
   "We tell the truth, even when it is inconvenient, and we never overstate what we know.": "Mir soen d’Wourecht, och wann se onbequem ass, a mir stellen ni méi duer, wéi mir wëssen.",
   "Trust": "Vertrauen",
-  "Our clients, partners and each other can rely on our word and on our data.": "Eis Clienten, eis Partner a mir ënnerenee kënnen eis op eist Wuert an op eis Donnéeë verloossen.",
+  "We earn the trust of our clients and partners by standing behind every word we say and every piece of data we deliver.": "Mir verdéngen d’Vertraue vun eise Clienten a Partner, andeems mir hannert all Wuert stinn, dat mir soen, an hannert all Donnée, déi mir liwweren.",
   "Courage": "Courage",
   "We take on hard problems and powerful adversaries, and we stand by our findings.": "Mir stellen eis schwéiere Problemer a mächtege Géigner, a mir stinn zu eise Feststellungen.",
   "Respect": "Respekt",
