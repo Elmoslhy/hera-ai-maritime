@@ -5,6 +5,8 @@ const heroSar = { url: "/media/company-hero-sar-port.jpg" };
 import moustafa from "@/assets/team/moustafa-elmoslhy.jpg";
 import akash from "@/assets/team/akash-sharma.jpg";
 import { localizeHead } from "@/i18n/head";
+import { CoreValueTiles, TenetCards } from "@/components/seker/Tenets";
+import { mission, vision } from "@/content/tenets";
 
 const TITLE = "Company | SEKER";
 const DESC =
@@ -53,6 +55,8 @@ const gold =
   "inline-block bg-gold px-7 py-3.5 font-mono text-xs tracking-[0.2em] text-navy-deep transition-opacity hover:opacity-90";
 const outline =
   "inline-block border border-gold/60 px-7 py-3.5 font-mono text-xs tracking-[0.2em] text-gold transition-colors hover:bg-gold/10";
+
+const card = "rounded-sm border border-gold/25 bg-[#060d18]/70";
 
 function CompanyPage() {
   return (
@@ -155,6 +159,44 @@ function CompanyPage() {
               <a href="/#contact" className={gold}>DISCUSS YOUR USE CASE</a>
             </div>
           </Reveal>
+        </section>
+        <section className="bg-navy-deep px-6 py-24 text-center">
+          <div className="mx-auto max-w-4xl">
+            <Reveal><h2 className="text-eyebrow text-gold">Our Vision</h2></Reveal>
+            <Reveal delay={0.1}>
+              <p className="text-balance mt-6 text-4xl font-light leading-[1.08] tracking-tight text-foreground sm:text-6xl">
+                {vision}
+              </p>
+            </Reveal>
+            <Reveal delay={0.15}><h2 className="text-eyebrow mt-20 text-gold">Our Mission</h2></Reveal>
+            <Reveal delay={0.2}>
+              <p className="text-balance mx-auto mt-6 max-w-2xl text-2xl font-light text-foreground sm:text-3xl">
+                {mission}
+              </p>
+            </Reveal>
+          </div>
+        </section>
+
+        <section className="px-6 py-24">
+          <div className="mx-auto max-w-6xl">
+            <Reveal className="text-center">
+              <h2 className="text-3xl font-light tracking-tight text-foreground sm:text-4xl">The Seker Tenets</h2>
+            </Reveal>
+            <Reveal delay={0.1} className="mt-12">
+              <TenetCards cardClass={card} />
+            </Reveal>
+          </div>
+        </section>
+
+        <section className="bg-navy-deep px-6 py-24">
+          <div className="mx-auto max-w-6xl">
+            <Reveal className="text-center">
+              <h2 className="text-3xl font-light tracking-tight text-foreground sm:text-4xl">Our Core Values</h2>
+            </Reveal>
+            <Reveal delay={0.1} className="mt-12">
+              <CoreValueTiles cardClass={card} />
+            </Reveal>
+          </div>
         </section>
       </main>
       <Footer />

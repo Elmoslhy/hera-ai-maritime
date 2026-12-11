@@ -24,3 +24,4 @@
 - Write page copy in English in the components and content files; the project JSX runtime (jsxImportSource @/i18n in tsconfig) translates text, alt and aria labels and in-app anchors from src/i18n/locales/{fr,de,lb,ar}.ts keyed by the English string, so every new or changed English string needs an entry in every locale file or it shows in English. Strings built by concatenation are not translated: use whole sentences or useT().
 - Wrap each route's head() in localizeHead (src/i18n/head.ts) so titles, canonical and hreflang follow the language.
 - Use logical Tailwind classes (ps/pe/ms/me/start/end/text-start) for layout that should mirror in Arabic, and dir="ltr" on product mock-ups, maps and coordinate-drawn diagrams that must not mirror.
+- Keep the vision, mission, Seker Tenets and core values in src/content/tenets.ts and render them through the shared Tenets components, so the Company and Careers pages never drift apart.

@@ -4,6 +4,7 @@ import { Footer, Nav } from "@/components/seker/Chrome";
 import { CareersSatellites, CareersSatellitesOverlay } from "@/components/seker/CareersSatellites";
 import { careersIntro, careersPage, jobFamilies, jobs, speculative } from "@/content/careers";
 import { localizeHead } from "@/i18n/head";
+import { CoreValueTiles, TenetCards } from "@/components/seker/Tenets";
 
 const TITLE = "Careers | Seker Space Intelligence";
 const DESC = careersIntro.slice(0, 155);
@@ -119,6 +120,20 @@ function CareersPage() {
               })}
             </div>
           </div>
+        </section>
+
+        {/* The Seker Tenets */}
+        <section className="mx-auto max-w-6xl px-6 pt-24" aria-labelledby="tenets">
+          <h2 id="tenets" className="text-3xl font-light text-foreground sm:text-4xl">How We Work: The Seker Tenets</h2>
+          <div className="mt-12">
+            <TenetCards cardClass="rounded-xl border border-white/10 bg-white/[0.03]" />
+          </div>
+          <div className="mt-6">
+            <CoreValueTiles compact cardClass="rounded-xl border border-white/10 bg-white/[0.03]" />
+          </div>
+          <p className="mt-12 text-pretty text-lg leading-relaxed text-foreground/85">
+            If these principles describe you, we would like to hear from you.
+          </p>
         </section>
 
         {/* Open roles */}
