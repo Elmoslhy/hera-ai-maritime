@@ -26,3 +26,4 @@
 - Use logical Tailwind classes (ps/pe/ms/me/start/end/text-start) for layout that should mirror in Arabic, and dir="ltr" on product mock-ups, maps and coordinate-drawn diagrams that must not mirror.
 - Keep the vision, mission, Seker Tenets and core values in src/content/tenets.ts and render them through the shared Tenets components, so the Company, Careers and Our Principles pages never drift apart; the one-line values worded for /principles live there too as principlesValues.
 - Define Careers groups and their card order in jobGroups (src/content/careers.ts) by job ID, and derive the role page group label, image and JobPosting employment type and location from the job record, so the listing, role pages and job-search data never drift apart.
+- Keep glossary terms in src/content/glossary.ts with anchor ids derived from the English term, and read the page, its search and its DefinedTermSet data from there, so direct links stay the same in every language.

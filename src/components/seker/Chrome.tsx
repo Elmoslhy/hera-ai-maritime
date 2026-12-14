@@ -357,6 +357,9 @@ export function Footer() {
           <Link to="/principles" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
             OUR PRINCIPLES
           </Link>
+          <Link to="/glossary" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
+            GLOSSARY
+          </Link>
           <Link to="/careers" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
             CAREERS
           </Link>
