@@ -45,76 +45,21 @@ const IMAGES = [
   ["Platform", "/careers/platform.webp"],
 ] as const;
 
-type Pt = readonly [number, number];
-type TrackSet = { w: number; h: number; meet: Pt; tracks: readonly { from: Pt; via: Pt }[] };
-
-/** Vessel tracks that enter from the right and bottom edges and resolve into one confirmed position. */
-const TRACKS_WIDE: TrackSet = {
-  w: 1440,
-  h: 420,
-  meet: [1130, 190],
-  tracks: [
-    { from: [1440, 40], via: [1300, 150] },
-    { from: [1440, 215], via: [1290, 170] },
-    { from: [1440, 372], via: [1330, 250] },
-    { from: [1262, 420], via: [1232, 272] },
-    { from: [960, 420], via: [1012, 292] },
-  ],
-};
-const TRACKS_NARROW: TrackSet = {
-  w: 390,
-  h: 200,
-  meet: [306, 152],
-  tracks: [
-    { from: [390, 112], via: [352, 142] },
-    { from: [390, 192], via: [346, 160] },
-    { from: [216, 200], via: [256, 162] },
-  ],
-};
-const PAST_POSITIONS = [0.22, 0.44, 0.64, 0.82];
-
-function pointOn(from: Pt, via: Pt, to: Pt, t: number): Pt {
-  const u = 1 - t;
-  return [u * u * from[0] + 2 * u * t * via[0] + t * t * to[0], u * u * from[1] + 2 * u * t * via[1] + t * t * to[1]];
-}
-
-function TrackGraphic({ set, className }: { set: TrackSet; className: string }) {
-  const [mx, my] = set.meet;
+function HeroOcean() {
   return (
-    <svg className={className} width={set.w} height={set.h} viewBox={`0 0 ${set.w} ${set.h}`} fill="none">
-      {set.tracks.map((t, i) => (
-        <g key={i} stroke="var(--color-gold)" fill="var(--color-gold)" opacity={0.26 + (i % 3) * 0.04}>
-          <path className="news-fuse-line" fill="none" pathLength={1} strokeWidth={1} d={`M${t.from[0]} ${t.from[1]} Q${t.via[0]} ${t.via[1]} ${mx} ${my}`} />
-          {PAST_POSITIONS.map((p) => {
-            const [x, y] = pointOn(t.from, t.via, set.meet, p);
-            return <circle key={p} className="news-fuse-dot" cx={x} cy={y} r={1.8} stroke="none" style={{ animationDelay: `${(p * 1.8).toFixed(2)}s` }} />;
-          })}
-        </g>
-      ))}
-      <circle className="news-fuse-ring" cx={mx} cy={my} r={5} stroke="var(--color-gold)" strokeWidth={1} />
-      <circle className="news-fuse-dot" cx={mx} cy={my} r={3} fill="var(--color-gold)" style={{ animationDelay: "1.9s" }} />
-    </svg>
-  );
-}
-
-function HeroTracks() {
-  return (
-    <div
-      aria-hidden
-      className="pointer-events-none absolute inset-0 -z-10 overflow-hidden rtl:-scale-x-100 [mask-image:linear-gradient(to_right,transparent_12%,black_72%)] lg:[mask-image:linear-gradient(to_right,transparent_45%,black_80%)]"
-    >
-      <div
-        className="absolute inset-0"
-        style={{
-          backgroundImage:
-            "linear-gradient(to right, rgba(140, 170, 215, 0.055) 1px, transparent 1px), linear-gradient(to bottom, rgba(140, 170, 215, 0.055) 1px, transparent 1px)",
-          backgroundSize: "72px 72px",
-          backgroundPosition: "right bottom",
-        }}
+    <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+      <img
+        src="/media/newsroom-ocean.jpg"
+        alt=""
+        width={2600}
+        height={1733}
+        decoding="async"
+        className="news-hero-zoom h-full w-full object-cover object-[50%_33%]"
       />
-      <TrackGraphic set={TRACKS_WIDE} className="absolute bottom-0 right-0 hidden max-w-none lg:block" />
-      <TrackGraphic set={TRACKS_NARROW} className="absolute bottom-0 right-0 max-w-none lg:hidden" />
-      <style>{`.news-fuse-line{stroke-dasharray:1;stroke-dashoffset:0;animation:newsfusedraw 2s ease-out backwards}.news-fuse-dot{animation:newsfusedot .5s ease-out backwards}.news-fuse-ring{transform-box:fill-box;transform-origin:center;opacity:0;animation:newsfusepulse 3s ease-out 2s infinite}@keyframes newsfusedraw{from{stroke-dashoffset:1}}@keyframes newsfusedot{from{opacity:0}}@keyframes newsfusepulse{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(5);opacity:0}}@media (prefers-reduced-motion: reduce){.news-fuse-line,.news-fuse-dot,.news-fuse-ring{animation:none}}`}</style>
+      <div className="absolute inset-0 bg-navy/75 md:hidden" />
+      <div className="absolute inset-0 hidden bg-gradient-to-r from-navy/85 via-navy/60 to-navy/35 rtl:bg-gradient-to-l md:block" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent via-60% to-navy" />
+      <style>{`.news-hero-zoom{transform:scale(1);animation:newsherozoom 30s ease-in-out infinite alternate}@keyframes newsherozoom{from{transform:scale(1)}to{transform:scale(1.05)}}@media (prefers-reduced-motion: reduce){.news-hero-zoom{animation:none;transform:none}}`}</style>
     </div>
   );
 }
@@ -158,8 +103,8 @@ function NewsroomPage() {
   return (
     <div className="min-h-screen bg-navy">
       <Nav />
-      <section className="relative isolate overflow-hidden bg-gradient-to-b from-navy-deep to-navy px-6 pb-20 pt-40">
-        <HeroTracks />
+      <section className="relative isolate overflow-hidden bg-navy px-6 pb-20 pt-40">
+        <HeroOcean />
         <div className="mx-auto max-w-6xl">
           <p className="text-eyebrow text-gold">SEKER SPACE INTELLIGENCE</p>
           <h1 className="mt-4 text-5xl font-light text-foreground sm:text-6xl">{newsroom.hero.heading}</h1>
