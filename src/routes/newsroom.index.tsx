@@ -45,13 +45,13 @@ const IMAGES = [
   ["Platform", "/careers/platform.webp"],
 ] as const;
 
-function Track() {
+function HeroGlow() {
   return (
-    <svg className="news-tracks pointer-events-none absolute inset-0 -z-10 h-full w-full opacity-30" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden>
-      <path d="M-20 320 C 300 260, 600 340, 1220 180" fill="none" stroke="var(--color-gold)" strokeWidth="1" strokeDasharray="4 10" />
-      <path d="M-20 220 C 400 140, 800 260, 1220 90" fill="none" stroke="var(--color-gold)" strokeWidth="1" strokeDasharray="4 10" />
-      <style>{`.news-tracks path{animation:newsdash 30s linear infinite}@keyframes newsdash{to{stroke-dashoffset:-280}}@media (prefers-reduced-motion: reduce){.news-tracks path{animation:none}}`}</style>
-    </svg>
+    <div
+      aria-hidden
+      className="pointer-events-none absolute inset-0 -z-10"
+      style={{ background: "radial-gradient(60% 70% at 28% 55%, rgba(19, 43, 79, 0.35), transparent 70%)" }}
+    />
   );
 }
 
@@ -95,7 +95,7 @@ function NewsroomPage() {
     <div className="min-h-screen bg-navy">
       <Nav />
       <section className="relative isolate overflow-hidden bg-gradient-to-b from-navy-deep to-navy px-6 pb-20 pt-40">
-        <Track />
+        <HeroGlow />
         <div className="mx-auto max-w-6xl">
           <p className="text-eyebrow text-gold">SEKER SPACE INTELLIGENCE</p>
           <h1 className="mt-4 text-5xl font-light text-foreground sm:text-6xl">{newsroom.hero.heading}</h1>

@@ -7,6 +7,7 @@ import {
   useRouterState,
   HeadContent,
   Scripts,
+  useLocation,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -144,13 +145,16 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathname = useLocation({ select: (l) => l.pathname });
+  const plainPointer = splitLocale(pathname).path.replace(/\/$/, "") === "/newsroom";
 
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
-      <PointerTrail />
-      <CraftCursor />
+      {/* The Newsroom listing keeps a plain navy hero: no satellite pointer or trail there. */}
+      {!plainPointer && <PointerTrail />}
+      {!plainPointer && <CraftCursor />}
     </QueryClientProvider>
   );
 }
