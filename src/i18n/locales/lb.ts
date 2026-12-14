@@ -2067,6 +2067,21 @@ const dict: Record<string, string> = {
   "Experience building and leading sales teams.": "Erfarung am Opbau an an der Leedung vu Verkafsekippen.",
   "Maritime or space data experience is a strong plus.": "Erfarung mat maritimmen Daten oder Raumfaartdaten ass e grousse Plus.",
 
+  "Our Principles": "Eis Prinzipien",
+  "What we stand for, how we work and what we will never compromise.": "Wofir mir stinn, wéi mir schaffen a wou mir ni Kompromësser maachen.",
+  "Core Values": "Grondwäerter",
+  "What we will never compromise": "Wou mir ni Kompromësser maachen",
+  "We tell the truth and never overstate what we know.": "Mir soen d’Wourecht a stellen ni méi duer, wéi mir wëssen.",
+  "Our clients, our partners and each other rely on our word and our data.": "Eis Clienten, eis Partner a mir ënnerteneen verloossen eis op eist Wuert an eis Donnéeën.",
+  "We respect the dignity of people, the rule of law and the privacy of those we protect.": "Mir respektéieren d’Dignitéit vun de Mënschen, de Rechtsstaat an d’Privatsphär vun deenen, déi mir schützen.",
+  "We hold ourselves to the highest professional standard in everything we do.": "Mir moossen eis an allem, wat mir maachen, um héchste professionelle Standard.",
+  "We are sovereign and European. Our intelligence is never for sale to those who work against us.": "Mir si souverän an europäesch. Eis Informatioune sinn ni ze kafe fir déi, déi géint eis schaffen.",
+  "Our principles guide every decision we make, from the intelligence we deliver to the people we hire.": "Eis Prinzipie leeden all Entscheedung, déi mir treffen, vun den Informatiounen, déi mir liwweren, bis bei d’Leit, déi mir astellen.",
+  "TALK TO US →": "SCHWÄTZT MAT EIS →",
+  "JOIN THE TEAM →": "KOMMT AN D’EQUIPE →",
+  "Read all our principles →": "All eis Prinzipie liesen →",
+  "The vision, mission, Seker Tenets and core values that guide SEKER Space Intelligence.": "D’Visioun, d’Missioun, d’Seker-Grondsätz an d’Grondwäerter, déi SEKER Space Intelligence leeden.",
+  "Our Vision and Our Mission": "Eis Visioun an eis Missioun",
 };
 
 export default dict;

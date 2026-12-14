@@ -2053,6 +2053,21 @@ const dict: Record<string, string> = {
   "Experience building and leading sales teams.": "خبرة في بناء فرق المبيعات وقيادتها.",
   "Maritime or space data experience is a strong plus.": "الخبرة في البيانات البحرية أو الفضائية ميزة قوية.",
 
+  "Our Principles": "مبادئنا",
+  "What we stand for, how we work and what we will never compromise.": "ما ندافع عنه، وكيف نعمل، وما لن نتنازل عنه أبدًا.",
+  "Core Values": "القيم الأساسية",
+  "What we will never compromise": "ما لن نتنازل عنه أبدًا",
+  "We tell the truth and never overstate what we know.": "نقول الحقيقة ولا نبالغ أبدًا في ما نعرفه.",
+  "Our clients, our partners and each other rely on our word and our data.": "يعتمد عملاؤنا وشركاؤنا وكل واحد منا على كلمتنا وبياناتنا.",
+  "We respect the dignity of people, the rule of law and the privacy of those we protect.": "نحترم كرامة الناس وسيادة القانون وخصوصية من نحميهم.",
+  "We hold ourselves to the highest professional standard in everything we do.": "نلتزم بأعلى المعايير المهنية في كل ما نفعله.",
+  "We are sovereign and European. Our intelligence is never for sale to those who work against us.": "نحن أصحاب سيادة وأوروبيون. معلوماتنا ليست للبيع أبدًا لمن يعملون ضدنا.",
+  "Our principles guide every decision we make, from the intelligence we deliver to the people we hire.": "مبادئنا توجّه كل قرار نتخذه، من المعلومات التي نقدّمها إلى الأشخاص الذين نوظّفهم.",
+  "TALK TO US →": "تحدث إلينا ←",
+  "JOIN THE TEAM →": "انضم إلى الفريق ←",
+  "Read all our principles →": "اقرأ جميع مبادئنا ←",
+  "The vision, mission, Seker Tenets and core values that guide SEKER Space Intelligence.": "الرؤية والمهمة ومبادئ Seker والقيم الأساسية التي توجّه SEKER Space Intelligence.",
+  "Our Vision and Our Mission": "رؤيتنا ومهمتنا",
 };
 
 export default dict;

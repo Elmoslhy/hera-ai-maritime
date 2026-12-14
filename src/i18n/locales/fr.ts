@@ -2023,6 +2023,21 @@ const dict: Record<string, string> = {
   "Experience building and leading sales teams.": "Expérience de la constitution et de la direction d’équipes de vente.",
   "Maritime or space data experience is a strong plus.": "Une expérience des données maritimes ou spatiales est un atout majeur.",
 
+  "Our Principles": "Nos principes",
+  "What we stand for, how we work and what we will never compromise.": "Ce que nous défendons, notre façon de travailler et ce sur quoi nous ne transigerons jamais.",
+  "Core Values": "Valeurs fondamentales",
+  "What we will never compromise": "Ce sur quoi nous ne transigerons jamais",
+  "We tell the truth and never overstate what we know.": "Nous disons la vérité et ne surestimons jamais ce que nous savons.",
+  "Our clients, our partners and each other rely on our word and our data.": "Nos clients, nos partenaires et chacun d’entre nous comptent sur notre parole et sur nos données.",
+  "We respect the dignity of people, the rule of law and the privacy of those we protect.": "Nous respectons la dignité des personnes, l’État de droit et la vie privée de ceux que nous protégeons.",
+  "We hold ourselves to the highest professional standard in everything we do.": "Nous nous imposons le plus haut niveau professionnel dans tout ce que nous faisons.",
+  "We are sovereign and European. Our intelligence is never for sale to those who work against us.": "Nous sommes souverains et européens. Notre renseignement n’est jamais à vendre à ceux qui agissent contre nous.",
+  "Our principles guide every decision we make, from the intelligence we deliver to the people we hire.": "Nos principes guident chacune de nos décisions, du renseignement que nous livrons aux personnes que nous recrutons.",
+  "TALK TO US →": "PARLONS-EN →",
+  "JOIN THE TEAM →": "REJOINDRE L’ÉQUIPE →",
+  "Read all our principles →": "Lire tous nos principes →",
+  "The vision, mission, Seker Tenets and core values that guide SEKER Space Intelligence.": "La vision, la mission, les principes de Seker et les valeurs fondamentales qui guident SEKER Space Intelligence.",
+  "Our Vision and Our Mission": "Notre vision et notre mission",
 };
 
 export default dict;

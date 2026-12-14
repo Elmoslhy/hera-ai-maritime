@@ -15,6 +15,7 @@ import { Route as CompanyRouteImport } from './routes/company'
 import { Route as ConstellationRouteImport } from './routes/constellation'
 import { Route as DeckRouteImport } from './routes/deck'
 import { Route as IntelligenceRouteImport } from './routes/intelligence'
+import { Route as PrinciplesRouteImport } from './routes/principles'
 import { Route as CareersIndexRouteImport } from './routes/careers.index'
 import { Route as CareersSlugRouteImport } from './routes/careers.$slug'
 import { Route as IndustriesSlugRouteImport } from './routes/industries.$slug'
@@ -50,6 +51,11 @@ const DeckRoute = DeckRouteImport.update({
 const IntelligenceRoute = IntelligenceRouteImport.update({
   id: '/intelligence',
   path: '/intelligence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrinciplesRoute = PrinciplesRouteImport.update({
+  id: '/principles',
+  path: '/principles',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CareersIndexRoute = CareersIndexRouteImport.update({
@@ -90,6 +96,7 @@ export interface FileRoutesByFullPath {
   '/constellation': typeof ConstellationRoute
   '/deck': typeof DeckRoute
   '/intelligence': typeof IntelligenceRoute
+  '/principles': typeof PrinciplesRoute
   '/careers/$slug': typeof CareersSlugRoute
   '/industries/$slug': typeof IndustriesSlugRoute
   '/newsroom/$slug': typeof NewsroomSlugRoute
@@ -104,6 +111,7 @@ export interface FileRoutesByTo {
   '/constellation': typeof ConstellationRoute
   '/deck': typeof DeckRoute
   '/intelligence': typeof IntelligenceRoute
+  '/principles': typeof PrinciplesRoute
   '/careers/$slug': typeof CareersSlugRoute
   '/industries/$slug': typeof IndustriesSlugRoute
   '/newsroom/$slug': typeof NewsroomSlugRoute
@@ -119,6 +127,7 @@ export interface FileRoutesById {
   '/constellation': typeof ConstellationRoute
   '/deck': typeof DeckRoute
   '/intelligence': typeof IntelligenceRoute
+  '/principles': typeof PrinciplesRoute
   '/careers/$slug': typeof CareersSlugRoute
   '/industries/$slug': typeof IndustriesSlugRoute
   '/newsroom/$slug': typeof NewsroomSlugRoute
@@ -135,6 +144,7 @@ export interface FileRouteTypes {
     | '/constellation'
     | '/deck'
     | '/intelligence'
+    | '/principles'
     | '/careers/$slug'
     | '/industries/$slug'
     | '/newsroom/$slug'
@@ -149,6 +159,7 @@ export interface FileRouteTypes {
     | '/constellation'
     | '/deck'
     | '/intelligence'
+    | '/principles'
     | '/careers/$slug'
     | '/industries/$slug'
     | '/newsroom/$slug'
@@ -163,6 +174,7 @@ export interface FileRouteTypes {
     | '/constellation'
     | '/deck'
     | '/intelligence'
+    | '/principles'
     | '/careers/$slug'
     | '/industries/$slug'
     | '/newsroom/$slug'
@@ -178,6 +190,7 @@ export interface RootRouteChildren {
   ConstellationRoute: typeof ConstellationRoute
   DeckRoute: typeof DeckRoute
   IntelligenceRoute: typeof IntelligenceRoute
+  PrinciplesRoute: typeof PrinciplesRoute
   CareersSlugRoute: typeof CareersSlugRoute
   IndustriesSlugRoute: typeof IndustriesSlugRoute
   NewsroomSlugRoute: typeof NewsroomSlugRoute
@@ -228,6 +241,13 @@ declare module '@tanstack/react-router' {
       path: '/intelligence'
       fullPath: '/intelligence'
       preLoaderRoute: typeof IntelligenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/principles': {
+      id: '/principles'
+      path: '/principles'
+      fullPath: '/principles'
+      preLoaderRoute: typeof PrinciplesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/careers/': {
@@ -282,6 +302,7 @@ const rootRouteChildren: RootRouteChildren = {
   ConstellationRoute: ConstellationRoute,
   DeckRoute: DeckRoute,
   IntelligenceRoute: IntelligenceRoute,
+  PrinciplesRoute: PrinciplesRoute,
   CareersSlugRoute: CareersSlugRoute,
   IndustriesSlugRoute: IndustriesSlugRoute,
   NewsroomSlugRoute: NewsroomSlugRoute,

@@ -158,6 +158,11 @@ function CareersPage() {
           <a href="#open-roles" className="mt-4 inline-block font-mono text-xs tracking-[0.2em] text-gold hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold">
             SEE OPEN ROLES →
           </a>
+          <p className="mt-4">
+            <Link to="/principles" className="font-sans text-sm text-gold hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold">
+              Read all our principles →
+            </Link>
+          </p>
         </section>
 
         {/* How we hire */}

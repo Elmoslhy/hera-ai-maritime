@@ -17,3 +17,4 @@
 - [x] Careers: on-site role locations, calm ocean introduction, exact new copy and translated-page checks.
 
 - [x] Careers: reorder sections, remove superseded cards and verify new links and copy in every language.
+- [x] Our Principles page at /principles, with footer and Careers links, in every language.

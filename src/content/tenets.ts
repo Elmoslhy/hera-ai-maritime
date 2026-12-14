@@ -34,3 +34,13 @@ export const coreValues: { title: string; text: string }[] = [
   { title: "Excellence", text: "We hold ourselves to the highest professional standard in everything we deliver." },
   { title: "Independence", text: "We are sovereign and European, and our intelligence is never for sale to those who work against us." },
 ];
+
+// One-line core values as worded on the Our Principles page.
+export const principlesValues: { title: string; text: string }[] = [
+  { title: "Integrity", text: "We tell the truth and never overstate what we know." },
+  { title: "Trust", text: "Our clients, our partners and each other rely on our word and our data." },
+  { title: "Courage", text: "We take on hard problems and powerful adversaries, and we stand by our findings." },
+  { title: "Respect", text: "We respect the dignity of people, the rule of law and the privacy of those we protect." },
+  { title: "Excellence", text: "We hold ourselves to the highest professional standard in everything we do." },
+  { title: "Independence", text: "We are sovereign and European. Our intelligence is never for sale to those who work against us." },
+];
