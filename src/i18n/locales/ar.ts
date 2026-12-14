@@ -2149,6 +2149,23 @@ const dict: Record<string, string> = {
   "A live model of maritime traffic used to replay the past and anticipate what happens next.": "نموذج حي لحركة الملاحة البحرية يُستخدم لإعادة عرض الماضي واستشراف ما سيحدث.",
   "Akash leads Seker's commercial growth worldwide. He builds and manages our relationships with customers, data providers and industry partners, takes new clients from first conversation to commercial contract, and leads our expansion in India and Asia.": "يقود Akash النمو التجاري لشركة Seker حول العالم. يبني ويدير علاقاتنا مع العملاء ومزوّدي البيانات وشركاء القطاع، ويرافق العملاء الجدد من أول محادثة حتى العقد التجاري، ويقود توسّعنا في الهند وآسيا.",
   "Before joining Seker, Akash was a Senior Manager at EY, where he focused on the space and satellite data sector. He brings that experience in how satellite data is bought, valued and put to work to every client we serve.": "قبل انضمامه إلى Seker، كان Akash مديرًا أول في EY، حيث ركّز على قطاع الفضاء وبيانات الأقمار الصناعية. ويضع خبرته في كيفية شراء بيانات الأقمار الصناعية وتقييمها وتوظيفها في خدمة كل عميل لدينا.",
+  "Resources": "موارد",
+  "14 December 2026": "14 ديسمبر 2026",
+  "Our vision, mission and principles": "رؤيتنا ومهمتنا ومبادئنا",
+  "We are publishing the vision, mission, Tenets and core values that guide every decision we make.": "ننشر الرؤية والمهمة ومبادئ Seker والقيم الأساسية التي توجّه كل قرار نتخذه.",
+  "Calm dark sea with the line: A world where the sea can no longer hide.": "بحر هادئ داكن مع عبارة: A world where the sea can no longer hide.",
+  "Today we are publishing the principles that guide Seker Space Intelligence.": "ننشر اليوم المبادئ التي توجّه Seker Space Intelligence.",
+  "Our vision is a world where the sea can no longer hide. Our mission is to deliver precision maritime intelligence, allowing our clients to act with confidence.": "رؤيتنا عالم لا يستطيع البحر فيه أن يخفي شيئًا. ومهمتنا تقديم معلومات بحرية دقيقة تتيح لعملائنا التصرف بثقة.",
+  "Five Seker Tenets describe how we work: Defend Humanity, Precision to the Point, Innovate Relentlessly, Own It, and Adapt and Deliver. Six core values set out what we will never compromise: Integrity, Trust, Courage, Respect, Excellence and Independence.": "خمسة من مبادئ Seker تصف طريقة عملنا: حماية الإنسانية، الدقة في الصميم، الابتكار بلا توقف، تحمّل المسؤولية، والتكيّف والإنجاز. وست قيم أساسية تحدد ما لن نتنازل عنه أبدًا: النزاهة والثقة والشجاعة والاحترام والتميّز والاستقلالية.",
+  "These principles shape the intelligence we deliver, the partners we choose and the people we hire. Our clients make critical decisions on what we deliver, and they deserve to know what we stand for.": "هذه المبادئ تشكّل المعلومات التي نقدّمها والشركاء الذين نختارهم والأشخاص الذين نوظّفهم. يتخذ عملاؤنا قرارات حاسمة بناءً على ما نقدّمه، ومن حقهم أن يعرفوا ما ندافع عنه.",
+  "Read our principles": "اقرأ مبادئنا",
+  "Maritime intelligence, in plain words": "المعلومات البحرية بكلمات بسيطة",
+  "Our new glossary explains the acronyms and terms of maritime intelligence, one plain line at a time.": "مسردنا الجديد يشرح اختصارات ومصطلحات المعلومات البحرية، سطرًا واضحًا في كل مرة.",
+  "Dark navy card showing the acronyms AIS, SAR, RF, MDA, VDES and STS in gold.": "بطاقة كحلية داكنة تعرض الاختصارات AIS وSAR وRF وMDA وVDES وSTS باللون الذهبي.",
+  "Maritime intelligence has a language of its own. AIS, SAR, RF, MDA, VDES, STS: the acronyms come quickly, and our clients have told us they can get in the way of what matters.": "للمعلومات البحرية لغتها الخاصة. AIS وSAR وRF وMDA وVDES وSTS: تتوالى الاختصارات سريعًا، وقد أخبرنا عملاؤنا أنها قد تحجب ما هو مهم.",
+  "We listened. Today we are launching the Seker Maritime Intelligence Glossary, a cheat sheet that explains the terms of our industry in one plain line each. It covers the acronyms, the vessel behaviours we detect, such as dark vessels and spoofing, and the identity, compliance and data terms that appear in our reports.": "لقد استمعنا. نطلق اليوم مسرد Seker للمعلومات البحرية، وهو ورقة مرجعية سريعة تشرح مصطلحات قطاعنا بسطر واضح لكل مصطلح. يغطي الاختصارات، وسلوكيات السفن التي نرصدها، مثل السفن المظلمة والتزييف، ومصطلحات الهوية والامتثال والبيانات التي ترد في تقاريرنا.",
+  "The glossary is searchable and free to use. Share it with your teams, and tell us if a term is missing. We will add it.": "المسرد قابل للبحث ومتاح مجانًا. شاركه مع فرقك وأخبرنا إن كان هناك مصطلح ناقص. سنضيفه.",
+  "Open the glossary": "افتح المسرد",
 };
 
 export default dict;

@@ -19,3 +19,4 @@
 - [x] Careers: reorder sections, remove superseded cards and verify new links and copy in every language.
 - [x] Our Principles page at /principles, with footer and Careers links, in every language.
 - [x] Glossary page at /glossary with search, category chips, A to Z jump bar and footer link, in every language.
+- [x] Newsroom: two new posts (principles, glossary) with card images, article buttons and translations.

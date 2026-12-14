@@ -29,6 +29,8 @@ const CHIPS: { label: string; type: NewsType | "All" }[] = [
   { label: "Press releases", type: "Press release" },
   { label: "News", type: "News" },
   { label: "Events", type: "Event" },
+  { label: "Company", type: "Company" },
+  { label: "Resources", type: "Resources" },
 ];
 const LOGOS = [
   ["White (for dark backgrounds)", "seker-logo-white", "#061428"],

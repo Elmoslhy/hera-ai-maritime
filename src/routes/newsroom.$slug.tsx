@@ -78,7 +78,7 @@ function ArticlePage() {
     <div className="min-h-screen bg-navy">
       <Nav />
       <header className="relative isolate flex min-h-[52vh] items-end overflow-hidden">
-        <img src={n.image} alt={n.alt} width={2400} height={1029} className="absolute inset-0 -z-20 h-full w-full object-cover" />
+        <img src={n.heroImage ?? n.image} alt={n.heroImage ? "" : n.alt} width={2400} height={1029} className="absolute inset-0 -z-20 h-full w-full object-cover" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy via-navy/80 to-navy/50" />
         <div className="mx-auto w-full max-w-3xl px-6 pb-10 pt-40">
           <div className="flex flex-wrap items-center gap-3">
@@ -96,7 +96,7 @@ function ArticlePage() {
           {n.body.map((p, i) => (
             <div key={i}>
               <p>
-                {i === 0 && <strong className="font-semibold [font-variant:small-caps]">{n.dateline}. </strong>}
+                {i === 0 && n.dateline && <strong className="font-semibold [font-variant:small-caps]">{n.dateline}. </strong>}
                 {p}
               </p>
               {i === 1 && n.quote && (

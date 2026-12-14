@@ -1,5 +1,6 @@
+// Newsroom content. Posts sharing a date keep the order they are listed in here, newest first.
 // Newsroom content. Only status "published" items render anywhere.
-export type NewsType = "Press release" | "News" | "Event";
+export type NewsType = "Press release" | "News" | "Event" | "Company" | "Resources";
 
 export type NewsItem = {
   slug: string;
@@ -10,8 +11,11 @@ export type NewsItem = {
   subtitle: string;
   summary: string;
   image: string;
+  /** Plain backdrop for the article page when the card image carries wording of its own. */
+  heroImage?: string;
   alt: string;
-  dateline: string;
+  /** Place and date opening a press release; omitted on posts that open with their own first line. */
+  dateline?: string;
   body: string[];
   quote?: { text: string; author: string; role: string };
   cta?: { label: string; href: string };
@@ -63,6 +67,43 @@ export const newsroom = {
 };
 
 export const newsItems: NewsItem[] = [
+  {
+    slug: "our-vision-mission-and-principles",
+    type: "Company",
+    status: "published",
+    date: "2026-12-14",
+    title: "Our vision, mission and principles",
+    subtitle: "We are publishing the vision, mission, Tenets and core values that guide every decision we make.",
+    summary: "We are publishing the vision, mission, Tenets and core values that guide every decision we make.",
+    image: "/media/news-principles.jpg",
+    heroImage: "/media/careers-ocean.jpg",
+    alt: "Calm dark sea with the line: A world where the sea can no longer hide.",
+    body: [
+      "Today we are publishing the principles that guide Seker Space Intelligence.",
+      "Our vision is a world where the sea can no longer hide. Our mission is to deliver precision maritime intelligence, allowing our clients to act with confidence.",
+      "Five Seker Tenets describe how we work: Defend Humanity, Precision to the Point, Innovate Relentlessly, Own It, and Adapt and Deliver. Six core values set out what we will never compromise: Integrity, Trust, Courage, Respect, Excellence and Independence.",
+      "These principles shape the intelligence we deliver, the partners we choose and the people we hire. Our clients make critical decisions on what we deliver, and they deserve to know what we stand for.",
+    ],
+    cta: { label: "Read our principles", href: "/principles" },
+  },
+  {
+    slug: "maritime-intelligence-in-plain-words",
+    type: "Resources",
+    status: "published",
+    date: "2026-12-14",
+    title: "Maritime intelligence, in plain words",
+    subtitle: "Our new glossary explains the acronyms and terms of maritime intelligence, one plain line at a time.",
+    summary: "Our new glossary explains the acronyms and terms of maritime intelligence, one plain line at a time.",
+    image: "/media/news-glossary.jpg",
+    heroImage: "/media/news-glossary-bg.jpg",
+    alt: "Dark navy card showing the acronyms AIS, SAR, RF, MDA, VDES and STS in gold.",
+    body: [
+      "Maritime intelligence has a language of its own. AIS, SAR, RF, MDA, VDES, STS: the acronyms come quickly, and our clients have told us they can get in the way of what matters.",
+      "We listened. Today we are launching the Seker Maritime Intelligence Glossary, a cheat sheet that explains the terms of our industry in one plain line each. It covers the acronyms, the vessel behaviours we detect, such as dark vessels and spoofing, and the identity, compliance and data terms that appear in our reports.",
+      "The glossary is searchable and free to use. Share it with your teams, and tell us if a term is missing. We will add it.",
+    ],
+    cta: { label: "Open the glossary", href: "/glossary" },
+  },
   {
     slug: "seker-growing-fast-q4-2026",
     type: "News",
