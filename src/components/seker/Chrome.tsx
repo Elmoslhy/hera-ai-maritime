@@ -90,6 +90,57 @@ function IndustriesMenu() {
   );
 }
 
+const COMPANY_ITEMS = [
+  { to: "/company" as const, label: "About Seker" },
+  { to: "/principles" as const, label: "Our Principles" },
+  { to: "/glossary" as const, label: "Glossary" },
+];
+
+function CompanyMenu() {
+  const [open, setOpen] = useState(false);
+  const path = useCurrentPath();
+  const onCompany = COMPANY_ITEMS.some((i) => path === i.to);
+  const bp = useNavBp();
+  return (
+    <div
+      className={`relative ${SHOW_BLOCK[bp]}`}
+      onMouseEnter={() => setOpen(true)}
+      onMouseLeave={() => setOpen(false)}
+      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}
+      onKeyDown={(e) => { if (e.key === "Escape") setOpen(false); }}
+    >
+      <Link
+        to="/company"
+        aria-expanded={open}
+        aria-current={path === "/company" ? "page" : undefined}
+        onClick={() => setOpen(false)}
+        className={`flex items-center gap-1 tracking-[0.2em] transition-colors ${NAV_RULE} ${navState(onCompany || open)}`}
+      >
+        COMPANY <ChevronDown className={`h-3 w-3 transition-transform ${open ? "rotate-180" : ""}`} />
+      </Link>
+      {open && (
+        <div className="absolute left-1/2 top-full w-56 -translate-x-1/2 pt-3">
+          <div className="rounded-lg border border-white/10 bg-navy/90 p-2 backdrop-blur">
+            {COMPANY_ITEMS.map((item) => {
+              const active = path === item.to;
+              return (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setOpen(false)}
+                  className={`block rounded-md px-3 py-3 text-[10px] uppercase tracking-[0.18em] transition-colors hover:bg-white/5 ${active ? "bg-white/5 text-gold" : "text-foreground"}`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 // Address of the page being viewed, in another language. Plain links, so the page reloads with that language's wording.
 function useLanguageLinks(): { locale: Locale; name: string; href: string }[] {
   const target = useRouterState({ select: (s) => s.location.pathname + s.location.searchStr + s.location.hash.replace(/^(?=.)/, "#") });
@@ -227,9 +278,7 @@ export function Nav() {
             SEKER-1 · SEKER-2
           </Link>
           <IndustriesMenu />
-          <Link to="/company" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
-            COMPANY
-          </Link>
+          <CompanyMenu />
           <Link to="/careers" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
             CAREERS
           </Link>
@@ -297,8 +346,19 @@ function MobileMenu() {
               {i.navName.toUpperCase()}
             </Link>
           ))}
+          <p className="pt-8 font-mono text-[10px] tracking-[0.22em] text-gold">COMPANY</p>
+          {COMPANY_ITEMS.map((item) => (
+            <Link
+              key={item.to}
+              to={item.to}
+              onClick={close}
+              activeProps={{ "aria-current": "page" }}
+              className={mobileItem(path === item.to)}
+            >
+              {item.label.toUpperCase()}
+            </Link>
+          ))}
           <p className="pt-8 font-mono text-[10px] tracking-[0.22em] text-gold">SEKER</p>
-          <Link to="/company" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/company")}>COMPANY</Link>
           <Link to="/careers" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path.startsWith("/careers"))}>CAREERS</Link>
           <Link to="/newsroom" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path.startsWith("/newsroom"))}>NEWSROOM</Link>
           <MobileLanguages />
