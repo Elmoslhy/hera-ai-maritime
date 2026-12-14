@@ -40,14 +40,17 @@ const TEAM = [
     alt: "Moustafa Elmoslhy, Founder and CEO of Seker",
     name: "Mustafa Elmoslhy",
     title: "Founder and CEO",
-    bio: "A mechatronics engineer, Moustafa was Managing Director and Head of Engineering at a satellite manufacturing company in the EU with offices worldwide. Before that, he led autonomous vehicle development as an R&D Engineering Manager at Amazon Robotics, across Europe and North America. Across his career he has managed projects worth $100M to $750M and contributed to several patented technologies in space and robotics.",
+    bio: ["A mechatronics engineer, Moustafa was Managing Director and Head of Engineering at a satellite manufacturing company in the EU with offices worldwide. Before that, he led autonomous vehicle development as an R&D Engineering Manager at Amazon Robotics, across Europe and North America. Across his career he has managed projects worth $100M to $750M and contributed to several patented technologies in space and robotics."],
   },
   {
     photo: akash,
     alt: "Akash Sharma, Chief Growth Officer of Seker",
     name: "Akash Sharma",
     title: "Chief Growth Officer",
-    bio: "Akash leads Seker's commercial growth and its partnerships with customers and data providers worldwide. He was previously a Senior Manager at EY, focused on space and satellite data.",
+    bio: [
+      "Akash leads Seker's commercial growth worldwide. He builds and manages our relationships with customers, data providers and industry partners, takes new clients from first conversation to commercial contract, and leads our expansion in India and Asia.",
+      "Before joining Seker, Akash was a Senior Manager at EY, where he focused on the space and satellite data sector. He brings that experience in how satellite data is bought, valued and put to work to every client we serve.",
+    ],
   },
 ];
 
@@ -110,9 +113,11 @@ function CompanyPage() {
                     <p className="mt-2 font-mono text-xs uppercase tracking-[0.22em] text-gold">
                       {m.title}
                     </p>
-                    <p className="text-pretty mt-4 text-sm leading-relaxed text-muted-foreground">
-                      {m.bio}
-                    </p>
+                    {m.bio.map((para) => (
+                      <p key={para} className="text-pretty mt-4 text-sm leading-relaxed text-muted-foreground">
+                        {para}
+                      </p>
+                    ))}
                   </div>
                 </Reveal>
               ))}

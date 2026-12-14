@@ -107,7 +107,6 @@ const dict: Record<string, string> = {
   "Agree the lee and boarding side with the master before arrival.": "اتفق مع ربان السفينة على الجانب المحمي من الرياح وجانب الصعود قبل الوصول.",
   "Akash Sharma": "أكاش شارما",
   "Akash Sharma, Chief Growth Officer of Seker": "أكاش شارما، الرئيس التنفيذي للنمو في Seker",
-  "Akash leads Seker's commercial growth and its partnerships with customers and data providers worldwide. He was previously a Senior Manager at EY, focused on space and satellite data.": "يقود أكاش النمو التجاري لشركة Seker وشراكاتها مع العملاء ومزودي البيانات حول العالم. وكان سابقًا مديرًا أول في EY، مع التركيز على الفضاء وبيانات الأقمار الصناعية.",
   "Alert": "تنبيه",
   "Alert harbour control now.": "نبه مراقبة الميناء الآن.",
   "Alert · 1 day ago": "تنبيه · قبل 1 يوم",
@@ -2148,6 +2147,8 @@ const dict: Record<string, string> = {
   "Directing a satellite, drone or other sensor to collect data over a chosen area or ship.": "توجيه قمر صناعي أو طائرة مسيّرة أو مستشعر آخر لجمع بيانات فوق منطقة أو سفينة محددة.",
   "How often a sensor can observe the same place again.": "عدد المرات التي يستطيع فيها المستشعر رصد المكان نفسه مجددًا.",
   "A live model of maritime traffic used to replay the past and anticipate what happens next.": "نموذج حي لحركة الملاحة البحرية يُستخدم لإعادة عرض الماضي واستشراف ما سيحدث.",
+  "Akash leads Seker's commercial growth worldwide. He builds and manages our relationships with customers, data providers and industry partners, takes new clients from first conversation to commercial contract, and leads our expansion in India and Asia.": "يقود Akash النمو التجاري لشركة Seker حول العالم. يبني ويدير علاقاتنا مع العملاء ومزوّدي البيانات وشركاء القطاع، ويرافق العملاء الجدد من أول محادثة حتى العقد التجاري، ويقود توسّعنا في الهند وآسيا.",
+  "Before joining Seker, Akash was a Senior Manager at EY, where he focused on the space and satellite data sector. He brings that experience in how satellite data is bought, valued and put to work to every client we serve.": "قبل انضمامه إلى Seker، كان Akash مديرًا أول في EY، حيث ركّز على قطاع الفضاء وبيانات الأقمار الصناعية. ويضع خبرته في كيفية شراء بيانات الأقمار الصناعية وتقييمها وتوظيفها في خدمة كل عميل لدينا.",
 };
 
 export default dict;

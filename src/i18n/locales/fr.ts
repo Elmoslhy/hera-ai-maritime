@@ -105,7 +105,6 @@ const dict: Record<string, string> = {
   "Aggregated exposure rose 18% against last quarter's baseline.": "L'exposition cumulée a augmenté de 18% par rapport au niveau de référence du trimestre dernier.",
   "Agree the lee and boarding side with the master before arrival.": "Convenez avec le commandant du côté sous le vent et du côté d'embarquement avant l'arrivée.",
   "Akash Sharma, Chief Growth Officer of Seker": "Akash Sharma, directeur de la croissance de Seker",
-  "Akash leads Seker's commercial growth and its partnerships with customers and data providers worldwide. He was previously a Senior Manager at EY, focused on space and satellite data.": "Akash dirige la croissance commerciale de Seker et ses partenariats avec des clients et des fournisseurs de données dans le monde entier. Il était auparavant manager senior chez EY, spécialisé dans le spatial et les données satellitaires.",
   "Alert": "Alerte",
   "Alert harbour control now.": "Alertez immédiatement la capitainerie.",
   "Alert · 1 day ago": "Alerte · il y a 1 jour",
@@ -2118,6 +2117,8 @@ const dict: Record<string, string> = {
   "Directing a satellite, drone or other sensor to collect data over a chosen area or ship.": "Fait de diriger un satellite, un drone ou un autre capteur pour collecter des données sur une zone ou un navire choisi.",
   "How often a sensor can observe the same place again.": "Fréquence à laquelle un capteur peut observer de nouveau le même endroit.",
   "A live model of maritime traffic used to replay the past and anticipate what happens next.": "Modèle en temps réel du trafic maritime, utilisé pour rejouer le passé et anticiper la suite.",
+  "Akash leads Seker's commercial growth worldwide. He builds and manages our relationships with customers, data providers and industry partners, takes new clients from first conversation to commercial contract, and leads our expansion in India and Asia.": "Akash dirige la croissance commerciale de Seker dans le monde entier. Il noue et entretient nos relations avec les clients, les fournisseurs de données et les partenaires du secteur, accompagne les nouveaux clients du premier échange au contrat commercial, et pilote notre expansion en Inde et en Asie.",
+  "Before joining Seker, Akash was a Senior Manager at EY, where he focused on the space and satellite data sector. He brings that experience in how satellite data is bought, valued and put to work to every client we serve.": "Avant de rejoindre Seker, Akash était Senior Manager chez EY, où il se consacrait au secteur spatial et des données satellitaires. Il met cette expérience de la manière dont les données satellitaires sont achetées, valorisées et exploitées au service de chacun de nos clients.",
 };
 
 export default dict;

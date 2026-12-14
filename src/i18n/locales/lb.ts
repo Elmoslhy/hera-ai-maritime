@@ -104,7 +104,6 @@ const dict: Record<string, string> = {
   "Aggregated exposure rose 18% against last quarter's baseline.": "Déi kumuléiert Expositioun ass ëm 18% géintiwwer dem Referenzwäert vum leschte Véierel geklommen.",
   "Agree the lee and boarding side with the master before arrival.": "Stëmmt virun der Arrivée mat dem Kapitän d'Lee- an d'U-Bord-Säit of.",
   "Akash Sharma, Chief Growth Officer of Seker": "Akash Sharma, Chief Growth Officer vu Seker",
-  "Akash leads Seker's commercial growth and its partnerships with customers and data providers worldwide. He was previously a Senior Manager at EY, focused on space and satellite data.": "Den Akash leet de kommerzielle Wuesstem vu Seker an d'Partnerschafte mat Clienten an Dateliwweranten op der ganzer Welt. Virdru war hie Senior Manager bei EY, mat Fokus op Raumfaart- a Satellittendonnéeën.",
   "Alert": "Alarm",
   "Alert harbour control now.": "Informéiert elo d'Hafekontroll.",
   "Alert · 1 day ago": "Alarm · virun 1 Dag",
@@ -2162,6 +2161,8 @@ const dict: Record<string, string> = {
   "Directing a satellite, drone or other sensor to collect data over a chosen area or ship.": "E Satellit, eng Dron oder en anere Sensor dirigéieren, fir Daten iwwer e gewielte Gebitt oder Schëff ze sammelen.",
   "How often a sensor can observe the same place again.": "Wéi dacks e Sensor déiselwecht Plaz nach eng Kéier observéiere kann.",
   "A live model of maritime traffic used to replay the past and anticipate what happens next.": "E Live-Modell vum Mierverkéier, mat deem ee d’Vergaangenheet nospille kann a virausgesäit, wat duerno geschitt.",
+  "Akash leads Seker's commercial growth worldwide. He builds and manages our relationships with customers, data providers and industry partners, takes new clients from first conversation to commercial contract, and leads our expansion in India and Asia.": "Den Akash leet de weltwäite kommerzielle Wuesstem vu Seker. Hie baut eis Relatioune mat Clienten, Datefournisseuren an Industriepartner op a fleegt se, begleet nei Clienten vum éischte Gespréich bis bei de kommerzielle Kontrakt, a leet eis Expansioun an Indien an Asien.",
+  "Before joining Seker, Akash was a Senior Manager at EY, where he focused on the space and satellite data sector. He brings that experience in how satellite data is bought, valued and put to work to every client we serve.": "Ier hie bei Seker koum, war den Akash Senior Manager bei EY, wou hie sech op de Secteur vum Weltraum a vun de Satellittendaten konzentréiert huet. Dës Erfarung doran, wéi Satellittendate kaaft, bewäert an agesat ginn, bréngt hie fir all eis Clienten an.",
 };
 
 export default dict;
