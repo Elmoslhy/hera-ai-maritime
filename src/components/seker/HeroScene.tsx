@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import satellite from "@/assets/satellite-real.png";
-import earthTexture from "@/assets/earth-texture.jpg";
+import earthTexture from "@/assets/earth-hires.jpg";
+import SekerSatelliteLens from "@/components/SekerSatelliteLens";
 
 type Orbit = {
   /** semi-major axis, % of stage */
@@ -192,6 +193,7 @@ export function HeroScene() {
 
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,rgba(9,18,31,0.5),rgba(9,18,31,0.16)_38%,transparent_62%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,12,21,0.5)_0%,transparent_18%,transparent_76%,rgba(6,12,21,0.72)_100%)]" />
+      <SekerSatelliteLens />
     </div>
   );
 }

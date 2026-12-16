@@ -114,7 +114,9 @@ export function PointerTrail() {
     const move = (event: PointerEvent) => {
       if (!enabled() || event.pointerType === "touch") return;
       const target = event.target;
-      if (target instanceof Element && target.closest("a, button, input, textarea, select, [role='button']")) {
+      // No trail under the hero's satellite lens (it sets cursor: none on its section while active).
+      const lensOn = target instanceof Element && target.closest<HTMLElement>("section")?.style.cursor === "none";
+      if (lensOn || (target instanceof Element && target.closest("a, button, input, textarea, select, [role='button']"))) {
         previous = null;
         return;
       }

@@ -77,7 +77,9 @@ export function CraftCursor() {
       if (!visible) { x = e.clientX; y = e.clientY; }
       tx = e.clientX; ty = e.clientY;
       visible = true;
-      overControl = e.target instanceof Element && !!e.target.closest(CONTROLS);
+      // Over the hero globe the satellite lens takes over as the pointer (it sets cursor: none on its section).
+      const lensOn = e.target instanceof Element && e.target.closest<HTMLElement>("section")?.style.cursor === "none";
+      overControl = lensOn || (e.target instanceof Element && !!e.target.closest(CONTROLS));
       kick();
     };
     const hide = () => { visible = false; kick(); };
