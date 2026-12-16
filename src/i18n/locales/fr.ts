@@ -2197,6 +2197,23 @@ const dict: Record<string, string> = {
   "HERA Market Watch reflects how we work: precise, verified and on time. It is open to everyone at seker-space.com/market-watch, with a new edition every week.": "HERA Market Watch reflète notre façon de travailler : précis, vérifié et à temps. Il est ouvert à tous sur seker-space.com/market-watch, avec une nouvelle édition chaque semaine.",
   "Read HERA Market Watch": "Lire HERA Market Watch",
   "Dark navy card with the title HERA Market Watch and its themes in gold.": "Carte bleu marine sombre avec le titre HERA Market Watch et ses thèmes en doré.",
+  "The maritime picture of the week: the dark fleet, sanctions, chokepoints and illegal fishing, selected by the Seker team.": "Le tableau maritime de la semaine : la flotte fantôme, les sanctions, les points de passage stratégiques et la pêche illégale, sélectionnés par l’équipe Seker.",
+  "Week": "Semaine",
+  "READ THE WATCH": "LIRE LA VEILLE",
+  "ALL SOURCES": "TOUTES LES SOURCES",
+  "THIS WEEK'S RECORD": "LE RELEVÉ DE LA SEMAINE",
+  "Themes": "Thèmes",
+  "SOURCES LINKED": "SOURCES LIÉES",
+  "by": "par",
+  "Seker analysts": "Analystes Seker",
+  "Sources": "Sources",
+  "public reporting, linked on every item": "informations publiques, liées sur chaque élément",
+  "The week in brief:": "La semaine en bref :",
+  "TOP OF THE WATCH": "À LA UNE DE LA VEILLE",
+  "BY THEME": "PAR THÈME",
+  "WHERE": "OÙ",
+  "WHAT HAPPENED": "CE QUI S’EST PASSÉ",
+  "READ AT": "LIRE SUR",
 };
 
 export default dict;

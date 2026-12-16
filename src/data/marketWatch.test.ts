@@ -1,6 +1,6 @@
 import { describe, test } from "node:test";
 import { strict as assert } from "node:assert";
-import { itemsForTheme, themeSlug, themesOf } from "@/lib/market-watch";
+import { isoWeek, sourcesOf, themesOf, twoDigits } from "@/lib/market-watch";
 import { currentEdition, pastEditions } from "./marketWatch";
 
 const editions = [currentEdition, ...pastEditions];
@@ -17,22 +17,18 @@ describe("HERA Market Watch", () => {
     assert.equal(JSON.stringify(editions).includes("\u2014"), false);
   });
 
-  test("the filter offers each theme once and shows only that theme's developments", () => {
-    const { items } = currentEdition;
-    const themes = themesOf(items);
-    assert.equal(new Set(themes).size, themes.length);
-    for (const theme of themes) {
-      const shown = itemsForTheme(items, themeSlug(theme));
-      assert.ok(shown.length > 0);
-      assert.ok(shown.every((i) => i.theme === theme));
-    }
-    assert.equal(itemsForTheme(items, undefined).length, items.length);
-    assert.equal(itemsForTheme(items, "no-such-theme").length, items.length);
+  test("the week number follows the ISO calendar", () => {
+    assert.equal(isoWeek("16 December 2026"), 51);
+    assert.equal(isoWeek("1 January 2027"), 53);
+    assert.equal(isoWeek("4 January 2027"), 1);
+    assert.equal(isoWeek("not a date"), undefined);
   });
 
-  test("the first edition has six developments and two on spoofing and jamming", () => {
+  test("the first edition counts six developments, five themes and six sources", () => {
     if (currentEdition.number !== 1) return;
     assert.equal(currentEdition.items.length, 6);
-    assert.equal(itemsForTheme(currentEdition.items, "spoofing-and-jamming").length, 2);
+    assert.equal(themesOf(currentEdition.items).length, 5);
+    assert.equal(sourcesOf(currentEdition.items).length, 6);
+    assert.equal(twoDigits(currentEdition.number), "01");
   });
 });
