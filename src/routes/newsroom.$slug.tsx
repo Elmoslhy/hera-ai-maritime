@@ -90,7 +90,9 @@ function ArticlePage() {
 
       <main className="mx-auto max-w-3xl px-6 pb-24">
         <h1 className="mt-6 text-balance text-3xl font-light leading-tight text-foreground sm:text-5xl">{n.title}</h1>
-        <p className="mt-6 text-xl font-light leading-relaxed text-foreground/75 sm:text-2xl">{n.subtitle}</p>
+        {n.subtitle !== n.body[0] && (
+          <p className="mt-6 text-xl font-light leading-relaxed text-foreground/75 sm:text-2xl">{n.subtitle}</p>
+        )}
 
         <div className="mt-12 max-w-[70ch] space-y-6 text-lg leading-relaxed text-foreground/90">
           {n.body.map((p, i) => (

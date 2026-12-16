@@ -1,6 +1,6 @@
 // Newsroom content. Posts sharing a date keep the order they are listed in here, newest first.
 // Newsroom content. Only status "published" items render anywhere.
-export type NewsType = "Press release" | "News" | "Event" | "Company" | "Resources";
+export type NewsType = "Press release" | "News" | "Event" | "Company" | "Resources" | "Announcement";
 
 export type NewsItem = {
   slug: string;
@@ -67,6 +67,25 @@ export const newsroom = {
 };
 
 export const newsItems: NewsItem[] = [
+  {
+    slug: "introducing-hera-market-watch",
+    type: "Announcement",
+    status: "published",
+    date: "2026-12-17",
+    title: "Introducing HERA Market Watch",
+    // No separate standfirst was supplied: the opening line doubles as the card text and is shown once on the article.
+    subtitle: "Today we are launching HERA Market Watch, a free weekly selection of the developments shaping maritime security and trade.",
+    summary: "Today we are launching HERA Market Watch, a free weekly selection of the developments shaping maritime security and trade.",
+    image: "/media/news-market-watch.jpg",
+    heroImage: "/media/news-glossary-bg.jpg",
+    alt: "Dark navy card with the title HERA Market Watch and its themes in gold.",
+    body: [
+      "Today we are launching HERA Market Watch, a free weekly selection of the developments shaping maritime security and trade.",
+      "Each edition brings together what moved at sea that week, from sanctions enforcement and chokepoint security to navigation interference and illegal fishing. Every item is summarised in our own words, explains why it matters for those who act at sea, and links to the original source.",
+      "HERA Market Watch reflects how we work: precise, verified and on time. It is open to everyone at seker-space.com/market-watch, with a new edition every week.",
+    ],
+    cta: { label: "Read HERA Market Watch", href: "/market-watch" },
+  },
   {
     slug: "our-vision-mission-and-principles",
     type: "Company",
