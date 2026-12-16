@@ -71,7 +71,7 @@ export const newsItems: NewsItem[] = [
     slug: "introducing-hera-market-watch",
     type: "Announcement",
     status: "published",
-    date: "2026-12-17",
+    date: "2026-12-16",
     title: "Introducing HERA Market Watch",
     // No separate standfirst was supplied: the opening line doubles as the card text and is shown once on the article.
     subtitle: "Today we are launching HERA Market Watch, a free weekly selection of the developments shaping maritime security and trade.",

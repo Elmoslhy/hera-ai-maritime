@@ -2214,6 +2214,9 @@ const dict: Record<string, string> = {
   "WHERE": "OÙ",
   "WHAT HAPPENED": "CE QUI S’EST PASSÉ",
   "READ AT": "LIRE SUR",
+  "What moved at sea this week.": "Ce qui a bougé en mer cette semaine.",
+  "A weekly selection of maritime security and trade developments, summarised by the Seker team with a link to every source.": "Une sélection hebdomadaire des évolutions de la sécurité et du commerce maritimes, résumée par l’équipe Seker avec un lien vers chaque source.",
+  "READ THIS WEEK'S WATCH": "LIRE LA VEILLE DE LA SEMAINE",
 };
 
 export default dict;

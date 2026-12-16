@@ -38,12 +38,15 @@ const navActive = (bp: Bp) => ({ "aria-current": "page" as const, className: nav
 const navInactive = (bp: Bp) => ({ className: navLinkClass(false, bp) });
 
 const loginBase = (bp: Bp) =>
-  `${SHOW_INLINE[bp]} border border-gold/60 px-4 py-2 text-[10px] tracking-[0.22em] text-navy-deep transition-colors`;
+  `${SHOW_INLINE[bp]} border border-gold/60 px-4 py-2 text-[10px] tracking-[0.22em] text-navy-deep lg:px-3 lg:tracking-[0.14em] xl:px-4 xl:tracking-[0.18em] transition-colors`;
 const loginActive = (bp: Bp) => ({
   "aria-current": "page" as const,
   className: `${loginBase(bp)} bg-gold ring-2 ring-offset-2 ring-offset-navy ring-gold`,
 });
 const loginInactive = (bp: Bp) => ({ className: `${loginBase(bp)} bg-gold/90 hover:bg-gold` });
+
+// Cyan point before MARKET WATCH: the page is updated every week.
+const WEEKLY_DOT = <span aria-hidden className="me-2 inline-block h-1.5 w-1.5 rounded-full bg-cyan align-middle" />;
 
 function useCurrentPath() {
   return useRouterState({ select: (s) => s.location.pathname });
@@ -60,7 +63,7 @@ function IndustriesMenu() {
         type="button"
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
-        className={`flex items-center gap-1 tracking-[0.2em] transition-colors ${NAV_RULE} ${navState(onIndustry || open)}`}
+        className={`flex items-center gap-1 transition-colors ${NAV_RULE} ${navState(onIndustry || open)}`}
       >
         INDUSTRIES <ChevronDown className={`h-3 w-3 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
@@ -114,7 +117,7 @@ function CompanyMenu() {
         aria-expanded={open}
         aria-current={path === "/company" ? "page" : undefined}
         onClick={() => setOpen(false)}
-        className={`flex items-center gap-1 tracking-[0.2em] transition-colors ${NAV_RULE} ${navState(onCompany || open)}`}
+        className={`flex items-center gap-1 transition-colors ${NAV_RULE} ${navState(onCompany || open)}`}
       >
         COMPANY <ChevronDown className={`h-3 w-3 transition-transform ${open ? "rotate-180" : ""}`} />
       </Link>
@@ -263,7 +266,8 @@ export function Nav() {
         <Link to="/" aria-label="SEKER — home" className="inline-flex">
           <SekerLogo className="h-9 w-auto text-foreground" />
         </Link>
-        <div className="flex items-center gap-4 font-mono text-[10px] tracking-[0.2em] sm:gap-6">
+        {/* From laptop width every label has to share one line, so gaps and letter spacing tighten a little there. */}
+        <div className="flex items-center gap-4 font-mono text-[10px] tracking-[0.2em] sm:gap-6 lg:gap-3 lg:tracking-[0.12em] xl:gap-4 xl:tracking-[0.16em]">
           <span className={bp === "lg" ? "hidden whitespace-nowrap text-muted-foreground xl:inline" : "hidden"}>
             UTC <span className="text-foreground/80">{utc}</span>
           </span>
@@ -276,6 +280,9 @@ export function Nav() {
           </Link>
           <Link to="/constellation" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
             SEKER-1 · SEKER-2
+          </Link>
+          <Link to="/market-watch" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
+            {WEEKLY_DOT}<span translate="no">MARKET WATCH</span>
           </Link>
           <IndustriesMenu />
           <CompanyMenu />
@@ -332,6 +339,9 @@ function MobileMenu() {
         <div className={`fixed inset-x-0 bottom-0 top-[68px] z-50 overflow-y-auto bg-navy-deep/95 px-6 pb-10 backdrop-blur-md ${HIDE_FROM[bp]}`}>
           <Link to="/intelligence" onClick={close} activeProps={{ "aria-current": "page" }} className={`${mobileItem(path === "/intelligence")} mt-4`}>HERA AI</Link>
           <Link to="/constellation" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/constellation")}>SEKER-1 · SEKER-2</Link>
+          <Link to="/market-watch" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/market-watch")}>
+            {WEEKLY_DOT}<span translate="no">MARKET WATCH</span>
+          </Link>
           <p className="pt-6 font-mono text-[10px] tracking-[0.22em] text-gold">INDUSTRIES</p>
           <a href="/#industries" onClick={close} className={mobileItem(false)}>ALL INDUSTRIES</a>
           {industries.map((i) => (

@@ -3,6 +3,7 @@ import { Footer, Nav, ScrollProgress } from "@/components/seker/Chrome";
 import { SecondLookSection } from "@/components/seker/DroneFilm";
 import { DashboardSection } from "@/components/seker/Dashboard";
 import { DescentSection } from "@/components/seker/Descent";
+import { MarketWatchTeaser } from "@/components/seker/MarketWatchTeaser";
 import {
   ConstellationSection,
   ContactSection,
@@ -50,6 +51,7 @@ function Index() {
         <HeroSection />
         <NameSection />
         <SensorToDecisionSection />
+        <MarketWatchTeaser />
         <ProblemSection />
         <WhyNowSection />
         <DescentSection />

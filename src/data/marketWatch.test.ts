@@ -2,6 +2,7 @@ import { describe, test } from "node:test";
 import { strict as assert } from "node:assert";
 import { isoWeek, sourcesOf, themesOf, twoDigits } from "@/lib/market-watch";
 import { currentEdition, pastEditions } from "./marketWatch";
+import { publishedNews } from "@/content/newsroom";
 
 const editions = [currentEdition, ...pastEditions];
 
@@ -22,6 +23,10 @@ describe("HERA Market Watch", () => {
     assert.equal(isoWeek("1 January 2027"), 53);
     assert.equal(isoWeek("4 January 2027"), 1);
     assert.equal(isoWeek("not a date"), undefined);
+  });
+
+  test("the launch post is dated 16 December 2026", () => {
+    assert.equal(publishedNews().find((n) => n.slug === "introducing-hera-market-watch")?.date, "2026-12-16");
   });
 
   test("the first edition counts six developments, five themes and six sources", () => {
