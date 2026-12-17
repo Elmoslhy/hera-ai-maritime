@@ -2,13 +2,13 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Footer, Nav, ScrollProgress } from "@/components/seker/Chrome";
 import { Reveal } from "@/components/seker/primitives";
 import { currentEdition, pastEditions } from "@/data/marketWatch";
-import { isoWeek, sourcesOf, themesOf, twoDigits, type MarketWatchItem } from "@/lib/market-watch";
-import { useLocale, useT } from "@/i18n/context";
+import { keptEditions, sourcesOf, themesOf, twoDigits, type MarketWatchItem } from "@/lib/market-watch";
+import { useT } from "@/i18n/context";
 import { localizeHead } from "@/i18n/head";
 
 const TITLE = "HERA Market Watch | Seker";
 const DESC =
-  "A weekly selection of maritime security and trade developments, summarised by Seker with links to every original source.";
+  "A daily selection of maritime security and trade developments, summarised by Seker with links to every original source.";
 
 export const Route = createFileRoute("/market-watch")({
   head: (ctx) =>
@@ -52,17 +52,24 @@ function SourceRow({ item, n, id }: { item: MarketWatchItem; n: number; id?: str
   );
 }
 
+/** One compact row inside an opened past edition. */
+function PastItem({ item }: { item: MarketWatchItem }) {
+  return (
+    <li>
+      <p className="mw-mono mw-muted">{item.theme} · {item.region} · {item.date}</p>
+      <a href={item.sourceUrl} target="_blank" rel="noopener nofollow" className="mw-row-title">
+        {item.headline} <span aria-hidden className="mw-gold">↗</span>
+      </a>
+    </li>
+  );
+}
+
 function MarketWatchPage() {
   const t = useT();
-  const locale = useLocale();
   const edition = currentEdition;
   const items = edition.items;
   const themes = themesOf(items);
-  const week = isoWeek(edition.weekEnding);
   const numberOf = (item: MarketWatchItem) => items.indexOf(item) + 1;
-  // German and Luxembourgish nouns keep their capital after the colon.
-  const briefTitle = t(edition.briefTitle).trim();
-  const briefLead = locale === "de" || locale === "lb" ? briefTitle : briefTitle.charAt(0).toLowerCase() + briefTitle.slice(1);
 
   return (
     <div className="mw">
@@ -79,13 +86,13 @@ function MarketWatchPage() {
             </Reveal>
             <Reveal delay={0.1}>
               <h1 className="mw-h1">
-                {week !== undefined && <span className="mw-muted">Week {week}</span>}
-                <span>{edition.weekEnding}</span>
+                <span className="mw-muted">{edition.dayName}</span>
+                <span>{edition.date}</span>
               </h1>
             </Reveal>
             <Reveal delay={0.2}>
               <p className="mw-tag">
-                The maritime picture of the week: the dark fleet, sanctions, chokepoints and illegal fishing, selected by the Seker team.
+                The maritime picture of the day: the dark fleet, sanctions, chokepoints, smuggling and illegal fishing, selected by the Seker team every weekday morning.
               </p>
             </Reveal>
             <Reveal delay={0.3}>
@@ -98,7 +105,7 @@ function MarketWatchPage() {
           <Reveal delay={0.2}>
             <aside className="mw-panel p-7">
               <div className="mw-head mw-mono">
-                <span className="mw-gold">THIS WEEK'S RECORD</span>
+                <span className="mw-gold">TODAY'S RECORD</span>
                 <span aria-hidden className="mw-rule" />
                 <span className="mw-cyan">EDITION {twoDigits(edition.number)}</span>
               </div>
@@ -108,12 +115,13 @@ function MarketWatchPage() {
                 <div><strong>{sourcesOf(items).length}</strong><span className="mw-mono mw-muted">SOURCES LINKED</span></div>
               </div>
               <dl className="mw-fields mt-6">
-                <div><dt className="mw-mono mw-cyan">week ending</dt><dd>{edition.weekEnding}</dd></div>
+                <div><dt className="mw-mono mw-cyan">date</dt><dd>{edition.date}</dd></div>
+                <div><dt className="mw-mono mw-cyan">covering</dt><dd>{edition.coverage}</dd></div>
                 <div><dt className="mw-mono mw-cyan">by</dt><dd>Seker analysts</dd></div>
                 <div><dt className="mw-mono mw-cyan">sources</dt><dd>public reporting, linked on every item</dd></div>
               </dl>
               <p className="mw-brief">
-                {`${t("The week in brief:")} ${briefLead}. ${t(edition.briefText).trim()}`}
+                {`${t("Today in brief:")} ${t(edition.briefTitle).trim()}. ${t(edition.briefText).trim()}`}
               </p>
             </aside>
           </Reveal>
@@ -174,30 +182,27 @@ function MarketWatchPage() {
 
         <section className="mw-section" aria-labelledby="mw-04">
           <SectionTitle n="04" title="PAST EDITIONS" id="mw-04" />
-          {pastEditions.length === 0 ? (
-            <p className="mw-empty">Each new edition moves the previous one here. This is the first edition.</p>
-          ) : (
-            <ul className="mw-rows mw-past">
-              {pastEditions.map((past) => (
-                <li key={past.number}>
-                  <details>
-                    <summary className="mw-row">
-                      <span className="mw-mono mw-cyan">{twoDigits(past.number)}</span>
-                      <span className="min-w-0">
-                        <span className="mw-mono mw-muted block">
-                          <span className="mw-gold">EDITION {twoDigits(past.number)}</span>{" · "}Week ending {past.weekEnding}
-                        </span>
-                        <span className="mw-row-title">{past.briefTitle}</span>
+          <ul className="mw-rows mw-past">
+            {keptEditions(pastEditions).map((past) => (
+              <li key={past.number}>
+                <details>
+                  <summary className="mw-row">
+                    <span className="mw-mono mw-cyan">{twoDigits(past.number)}</span>
+                    <span className="min-w-0">
+                      <span className="mw-mono mw-muted block">
+                        <span className="mw-gold">{past.dayName} {past.date}</span>{" · "}{past.items.length}{" "}{past.items.length === 1 ? "item" : "items"}
                       </span>
-                    </summary>
-                    <ol className="ps-6 sm:ps-14">
-                      {past.items.map((item, i) => <SourceRow key={item.headline} item={item} n={i + 1} />)}
-                    </ol>
-                  </details>
-                </li>
-              ))}
-            </ul>
-          )}
+                      <span className="mw-row-title">{past.briefTitle}</span>
+                    </span>
+                  </summary>
+                  <ol className="mw-past-items">
+                    {past.items.map((item) => <PastItem key={item.headline} item={item} />)}
+                  </ol>
+                </details>
+              </li>
+            ))}
+          </ul>
+          <p className="mw-kept">The last ten editions are kept here.</p>
         </section>
 
         <section className="mw-panel mw-panel-cyan mw-cta">
@@ -206,7 +211,7 @@ function MarketWatchPage() {
         </section>
 
         <p className="mw-note">
-          HERA Market Watch is published by Seker for information only. Each item is a short summary in our own words of publicly available reporting, with a link to the original publisher, who owns the reporting. We do not reproduce articles. It is not legal, investment or operational advice, and the facts remain those of the cited sources.
+          HERA Market Watch is published by Seker every weekday morning, for information only. Each item is a short summary in our own words of publicly available reporting, with a link to the original publisher, who owns the reporting. We do not reproduce articles. It is not legal, investment or operational advice, and the facts remain those of the cited sources.
         </p>
       </main>
       <Footer />

@@ -12,7 +12,12 @@ export type MarketWatchItem = {
 
 export type MarketWatchEdition = {
   number: number;
-  weekEnding: string;
+  /** The day the edition is published, written like "18 December 2026". */
+  date: string;
+  /** Its weekday, "Monday" to "Friday". */
+  dayName: string;
+  /** What the edition covers, for example "News published 16 to 17 December". */
+  coverage: string;
   briefTitle: string;
   briefText: string;
   items: MarketWatchItem[];
@@ -27,18 +32,8 @@ export const sourcesOf = (items: MarketWatchItem[]): string[] => [...new Set(ite
 /** "01", "02" … as shown on cards and source rows. */
 export const twoDigits = (n: number): string => String(n).padStart(2, "0");
 
-const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+/** How many past editions the page keeps. */
+export const PAST_EDITIONS_KEPT = 10;
 
-/** ISO week number of a date written like "16 December 2026"; undefined when the date cannot be read. */
-export function isoWeek(date: string): number | undefined {
-  const [d, m, y] = date.trim().split(/\s+/);
-  const day = Number(d);
-  const month = MONTHS.indexOf((m ?? "").toLowerCase());
-  const year = Number(y);
-  if (!Number.isInteger(day) || month < 0 || !Number.isInteger(year)) return undefined;
-  // The ISO week is the week of the date's Thursday, counted from the first Thursday of that year.
-  const thursday = new Date(Date.UTC(year, month, day));
-  thursday.setUTCDate(thursday.getUTCDate() + 4 - (thursday.getUTCDay() || 7));
-  const yearStart = Date.UTC(thursday.getUTCFullYear(), 0, 1);
-  return Math.ceil(((thursday.getTime() - yearStart) / 86_400_000 + 1) / 7);
-}
+/** Past editions as shown, newest first: anything beyond the last ten is dropped. */
+export const keptEditions = (past: MarketWatchEdition[]): MarketWatchEdition[] => past.slice(0, PAST_EDITIONS_KEPT);

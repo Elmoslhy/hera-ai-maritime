@@ -17,12 +17,12 @@ export function MarketWatchTeaser() {
             <p className="mw-mono mw-gold">
               <span translate="no">HERA MARKET WATCH</span>{" · "}EDITION {twoDigits(edition.number)}
             </p>
-            <p className="mw-mono mw-cyan mt-1.5">WEEK ENDING {edition.weekEnding}</p>
-            <h2 id="mw-teaser-title">What moved at sea this week.</h2>
+            <p className="mw-mono mw-cyan mt-1.5">{edition.dayName} {edition.date}</p>
+            <h2 id="mw-teaser-title">What moved at sea today.</h2>
             <p className="mw-band-text">
-              A weekly selection of maritime security and trade developments, summarised by the Seker team with a link to every source.
+              A daily selection of maritime security and trade developments, summarised by the Seker team with a link to every source.
             </p>
-            <Link to="/market-watch" className="mw-btn mw-btn-gold mt-8">READ THIS WEEK'S WATCH{" →"}</Link>
+            <Link to="/market-watch" className="mw-btn mw-btn-gold mt-8">READ TODAY'S WATCH{" →"}</Link>
           </div>
           <ol className="mw-rows min-w-0">
             {edition.items.slice(0, TEASER_HEADLINES).map((item, i) => (

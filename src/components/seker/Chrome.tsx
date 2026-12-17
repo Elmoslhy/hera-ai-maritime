@@ -45,8 +45,8 @@ const loginActive = (bp: Bp) => ({
 });
 const loginInactive = (bp: Bp) => ({ className: `${loginBase(bp)} bg-gold/90 hover:bg-gold` });
 
-// Cyan point before MARKET WATCH: the page is updated every week.
-const WEEKLY_DOT = <span aria-hidden className="me-2 inline-block h-1.5 w-1.5 rounded-full bg-cyan align-middle" />;
+// Cyan point before MARKET WATCH: the page is updated every weekday.
+const UPDATED_DOT = <span aria-hidden className="me-2 inline-block h-1.5 w-1.5 rounded-full bg-cyan align-middle" />;
 
 function useCurrentPath() {
   return useRouterState({ select: (s) => s.location.pathname });
@@ -282,7 +282,7 @@ export function Nav() {
             SEKER-1 · SEKER-2
           </Link>
           <Link to="/market-watch" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
-            {WEEKLY_DOT}<span translate="no">MARKET WATCH</span>
+            {UPDATED_DOT}<span translate="no">MARKET WATCH</span>
           </Link>
           <IndustriesMenu />
           <CompanyMenu />
@@ -340,7 +340,7 @@ function MobileMenu() {
           <Link to="/intelligence" onClick={close} activeProps={{ "aria-current": "page" }} className={`${mobileItem(path === "/intelligence")} mt-4`}>HERA AI</Link>
           <Link to="/constellation" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/constellation")}>SEKER-1 · SEKER-2</Link>
           <Link to="/market-watch" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/market-watch")}>
-            {WEEKLY_DOT}<span translate="no">MARKET WATCH</span>
+            {UPDATED_DOT}<span translate="no">MARKET WATCH</span>
           </Link>
           <p className="pt-6 font-mono text-[10px] tracking-[0.22em] text-gold">INDUSTRIES</p>
           <a href="/#industries" onClick={close} className={mobileItem(false)}>ALL INDUSTRIES</a>
