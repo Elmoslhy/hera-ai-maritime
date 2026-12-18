@@ -3,7 +3,6 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import { Satellite, Orbit, Drone, ChevronLeft, ChevronRight, Check, X } from "lucide-react";
 import { HeroHud } from "@/components/seker/HeroScene";
 import { IntelPanel } from "@/components/seker/IntelPanel";
-import { SekerLogo } from "@/components/seker/Logo";
 import { SensorImagers } from "@/components/seker/SensorImagers";
 import { FindingCard } from "@/components/seker/UseCases";
 import { DeckScenarioMap } from "@/components/seker/DeckMaps";
@@ -116,7 +115,7 @@ function Stars() {
 function TitleCentre() {
   return (
     <div className="deck-text absolute inset-0 z-10 flex flex-col items-center justify-center text-center">
-      <SekerLogo className="w-[520px] text-foreground" />
+      <img src="/brand/seker-logo-white.png" alt="Seker Space" translate="no" width={1016} height={463} className="mx-6 h-[165px] w-[520px] object-contain" />
       <h1 className="mt-10 text-[104px] font-light leading-[1.02] tracking-tight text-foreground">
         The right intelligence<br /><span className="text-gold">starts with better data.</span>
       </h1>

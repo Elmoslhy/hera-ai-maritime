@@ -189,12 +189,12 @@ function NewsroomPage() {
               {LOGOS.map(([label, file, bg]) => (
                 <li key={file} className="rounded-lg bg-[#132B4F] p-4">
                   <div className="mb-3 flex aspect-[16/9] items-center justify-center rounded-md p-6" style={{ background: bg }}>
-                    <img src={`/press/${file}.svg`} alt={`Seker logo, ${label.toLowerCase()}`} className="max-h-full max-w-[70%] object-contain" loading="lazy" />
+                    <img src={file === "seker-logo-white" ? "/brand/seker-logo-white.png" : `/press/${file}.svg`} alt={file === "seker-logo-white" ? "Seker Space" : `Seker logo, ${label.toLowerCase()}`} width={file === "seker-logo-white" ? 1016 : undefined} height={file === "seker-logo-white" ? 463 : undefined} className="max-h-full max-w-[70%] object-contain" loading="lazy" />
                   </div>
                   <p className="text-sm text-[#FFFFFF]">Logo · {label}</p>
                   <p className="mt-2 flex gap-4 text-xs">
-                    <a href={`/press/${file}.svg`} download className={`text-[#C0972B] hover:underline ${focus}`}>SVG</a>
-                    <a href={`/press/${file}.png`} download className={`text-[#C0972B] hover:underline ${focus}`}>PNG</a>
+                    {file !== "seker-logo-white" && <a href={`/press/${file}.svg`} download className={`text-[#C0972B] hover:underline ${focus}`}>SVG</a>}
+                    <a href={file === "seker-logo-white" ? "/brand/seker-logo-white.png" : `/press/${file}.png`} download className={`text-[#C0972B] hover:underline ${focus}`}>PNG</a>
                   </p>
                 </li>
               ))}

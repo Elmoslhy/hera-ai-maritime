@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Reveal } from "./primitives";
-import { SekerLogo } from "./Logo";
 import { EyeCanvas } from "./EyeCanvas";
 import { heraAppImage } from "@/content/hera-images";
 
@@ -434,7 +433,7 @@ export function WindowChrome({ children, hideSignalCount = false }: { children: 
           <span className="h-2.5 w-2.5 rounded-full bg-amber/80" />
           <span className="h-2.5 w-2.5 rounded-full bg-cyan/80" />
         </div>
-        <SekerLogo className="h-5 w-auto text-foreground" />
+        <img src="/brand/seker-logo-white.png" alt="Seker Space" translate="no" width={1016} height={463} loading="lazy" className="mx-6 my-6 h-9 w-auto shrink-0" />
         <div className="mr-auto">
           <p className="text-lg font-light tracking-wide text-cyan">HERA AI</p>
           <p className="font-mono text-[8px] tracking-[0.24em] text-muted-foreground">

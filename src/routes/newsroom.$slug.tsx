@@ -25,7 +25,7 @@ export const Route = createFileRoute("/newsroom/$slug")({
       datePublished: n.date,
       image: [img],
       author: org,
-      publisher: { ...org, logo: { "@type": "ImageObject", url: `${SITE_URL}/press/seker-logo-gold.png` } },
+      publisher: { ...org, logo: { "@type": "ImageObject", url: `${SITE_URL}/brand/seker-logo-white.png` } },
     };
     return localizeHead(ctx, {
       meta: [
