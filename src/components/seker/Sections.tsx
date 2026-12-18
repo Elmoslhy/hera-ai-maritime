@@ -6,7 +6,7 @@ const heroSar = { url: "/media/company-hero-sar-port.jpg" };
 import ocean from "@/assets/ocean.jpg";
 import vessels from "@/assets/vessels.jpg";
 import { SekerLogo } from "./Logo";
-import { HeroScene, HeroShipCard } from "./HeroScene";
+import { HeroScene } from "./HeroScene";
 import { Reveal, SectionBackground } from "./primitives";
 import { IndustryExplorer } from "./IndustryExplorer";
 import { useLocale, useT } from "@/i18n/context";
@@ -130,8 +130,7 @@ export function HeroSection() {
       
       <div className="absolute inset-0 bg-navy-deep" />
       <HeroScene />
-      <HeroShipCard />
-      <div className="relative z-10 flex w-full flex-col items-center px-6 text-center lg:ps-8 lg:pe-[340px] 2xl:px-6">
+      <div className="relative z-10 flex w-full flex-col items-center px-6 text-center">
         <Reveal>
           <SekerLogo className="mx-auto w-[min(72vw,460px)] text-foreground" />
         </Reveal>
@@ -161,14 +160,18 @@ export function HeroSection() {
         </Reveal>
 
         <Reveal delay={0.4}>
-          <div className="relative mt-7 flex max-w-full flex-col items-center gap-2.5 rounded-sm border border-cyan/25 bg-navy-deep/75 px-4 py-3 backdrop-blur-sm sm:flex-row sm:gap-5">
-            <span className="whitespace-nowrap font-mono text-[9px] tracking-[0.2em] text-cyan">NEW FROM HERA AI</span>
-            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-              <Link to="/market-watch" className="font-mono text-[10px] tracking-[0.12em] text-foreground transition-colors hover:text-gold">
-                <span translate="no">HERA MARKET WATCH</span><span aria-hidden className="ms-1.5 text-gold">→</span>
+          <div className="relative mt-8 w-full max-w-2xl rounded-md border border-gold/40 bg-navy-deep/90 px-5 py-5 shadow-2xl backdrop-blur-md sm:px-8 sm:py-6">
+            <div className="flex items-center justify-center gap-3">
+              <span aria-hidden className="h-px w-6 bg-gold/60 sm:w-10" />
+              <span className="whitespace-nowrap font-mono text-xs font-bold tracking-[0.24em] text-gold sm:text-sm">NEW FROM SEKER</span>
+              <span aria-hidden className="h-px w-6 bg-gold/60 sm:w-10" />
+            </div>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              <Link to="/market-watch" className="flex items-center justify-center gap-2 rounded-sm border border-cyan/35 bg-cyan/10 px-4 py-3 font-mono text-xs font-bold tracking-[0.1em] text-foreground transition-colors hover:border-gold/60 hover:bg-gold/10 hover:text-gold sm:text-sm">
+                <span translate="no">HERA MARKET WATCH</span><span aria-hidden className="text-gold">→</span>
               </Link>
-              <Link to="/current" className="font-mono text-[10px] tracking-[0.12em] text-foreground transition-colors hover:text-gold">
-                <span translate="no">HERA CURRENT</span><span aria-hidden className="ms-1.5 text-gold">→</span>
+              <Link to="/current" className="flex items-center justify-center gap-2 rounded-sm border border-cyan/35 bg-cyan/10 px-4 py-3 font-mono text-xs font-bold tracking-[0.1em] text-foreground transition-colors hover:border-gold/60 hover:bg-gold/10 hover:text-gold sm:text-sm">
+                <span translate="no">HERA CURRENT</span><span aria-hidden className="text-gold">→</span>
               </Link>
             </div>
           </div>

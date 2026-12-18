@@ -1,6 +1,6 @@
 // Wording for this language, keyed by the English text used in the components and content files.
 const dict: Record<string, string> = {
-  "NEW FROM HERA AI": "NEI VUN HERA AI",
+  "NEW FROM SEKER": "NEI VU SEKER",
   "HERA AI overview": "HERA AI am Iwwerbléck",
   "% AI-DETECTED": "% MAT KI ERKANNT",
   "% CONF": "% KONFIDENZ",
