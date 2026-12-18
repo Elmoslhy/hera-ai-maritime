@@ -160,6 +160,20 @@ export function HeroSection() {
           </div>
         </Reveal>
 
+        <Reveal delay={0.4}>
+          <div className="relative mt-7 flex max-w-full flex-col items-center gap-2.5 rounded-sm border border-cyan/25 bg-navy-deep/75 px-4 py-3 backdrop-blur-sm sm:flex-row sm:gap-5">
+            <span className="whitespace-nowrap font-mono text-[9px] tracking-[0.2em] text-cyan">NEW FROM HERA AI</span>
+            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+              <Link to="/market-watch" className="font-mono text-[10px] tracking-[0.12em] text-foreground transition-colors hover:text-gold">
+                <span translate="no">HERA MARKET WATCH</span><span aria-hidden className="ms-1.5 text-gold">→</span>
+              </Link>
+              <Link to="/current" className="font-mono text-[10px] tracking-[0.12em] text-foreground transition-colors hover:text-gold">
+                <span translate="no">HERA CURRENT</span><span aria-hidden className="ms-1.5 text-gold">→</span>
+              </Link>
+            </div>
+          </div>
+        </Reveal>
+
         <Reveal delay={0.5}>
           <div className="mt-9 flex flex-col items-center gap-4 sm:flex-row sm:gap-8">
             <Link

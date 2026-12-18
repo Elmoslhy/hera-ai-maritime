@@ -1,5 +1,7 @@
 // Wording for this language, keyed by the English text used in the components and content files.
 const dict: Record<string, string> = {
+  "NEW FROM HERA AI": "جديد من HERA AI",
+  "HERA AI overview": "نظرة عامة على HERA AI",
   "% AI-DETECTED": "% المكتشف بالذكاء الاصطناعي",
   "% CONF": "% الثقة",
   "+40% VS 30-DAY NORMAL": "+40% مقارنة بالمعدل المعتاد خلال 30 يومًا",

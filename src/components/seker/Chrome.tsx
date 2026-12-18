@@ -93,6 +93,58 @@ function IndustriesMenu() {
   );
 }
 
+const HERA_ITEMS = [
+  { to: "/intelligence" as const, label: "HERA AI overview" },
+  { to: "/market-watch" as const, label: "HERA Market Watch" },
+  { to: "/current" as const, label: "HERA Current" },
+];
+
+function HeraMenu() {
+  const [open, setOpen] = useState(false);
+  const path = useCurrentPath();
+  const onHera = HERA_ITEMS.some((item) => path === item.to);
+  const bp = useNavBp();
+  return (
+    <div
+      className={`relative ${SHOW_BLOCK[bp]}`}
+      onMouseEnter={() => setOpen(true)}
+      onMouseLeave={() => setOpen(false)}
+      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}
+      onKeyDown={(e) => { if (e.key === "Escape") setOpen(false); }}
+    >
+      <Link
+        to="/intelligence"
+        aria-expanded={open}
+        aria-current={path === "/intelligence" ? "page" : undefined}
+        onClick={() => setOpen(false)}
+        className={`flex items-center gap-1 transition-colors ${NAV_RULE} ${navState(onHera || open)}`}
+      >
+        HERA AI <ChevronDown className={`h-3 w-3 transition-transform ${open ? "rotate-180" : ""}`} />
+      </Link>
+      {open && (
+        <div className="absolute left-1/2 top-full w-64 -translate-x-1/2 pt-3">
+          <div className="rounded-lg border border-white/10 bg-navy/90 p-2 backdrop-blur">
+            {HERA_ITEMS.map((item) => {
+              const active = path === item.to;
+              return (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setOpen(false)}
+                  className={`block rounded-md px-3 py-3 text-[10px] uppercase tracking-[0.18em] transition-colors hover:bg-white/5 ${active ? "bg-white/5 text-gold" : "text-foreground"}`}
+                >
+                  {item.to === "/market-watch" && UPDATED_DOT}
+                  {item.to === "/intelligence" ? item.label : <span translate="no">{item.label}</span>}
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 const COMPANY_ITEMS = [
   { to: "/company" as const, label: "About Seker" },
   { to: "/principles" as const, label: "Our Principles" },
@@ -275,17 +327,9 @@ export function Nav() {
             <span className="blink-dot h-1.5 w-1.5 rounded-full bg-cyan" />
             LIVE
           </span>
-          <Link to="/intelligence" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
-            HERA AI
-          </Link>
+          <HeraMenu />
           <Link to="/constellation" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
             SEKER-1 · SEKER-2
-          </Link>
-          <Link to="/market-watch" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
-            {UPDATED_DOT}<span translate="no">MARKET WATCH</span>
-          </Link>
-          <Link to="/current" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
-            <span translate="no">HERA CURRENT</span>
           </Link>
           <IndustriesMenu />
           <CompanyMenu />
@@ -340,14 +384,20 @@ function MobileMenu() {
       </button>
       {open && createPortal(
         <div className={`fixed inset-x-0 bottom-0 top-[68px] z-50 overflow-y-auto bg-navy-deep/95 px-6 pb-10 backdrop-blur-md ${HIDE_FROM[bp]}`}>
-          <Link to="/intelligence" onClick={close} activeProps={{ "aria-current": "page" }} className={`${mobileItem(path === "/intelligence")} mt-4`}>HERA AI</Link>
+          <p className="mt-4 pt-6 font-mono text-[10px] tracking-[0.22em] text-gold">HERA AI</p>
+          {HERA_ITEMS.map((item) => (
+            <Link
+              key={item.to}
+              to={item.to}
+              onClick={close}
+              activeProps={{ "aria-current": "page" }}
+              className={`${mobileItem(path === item.to)} uppercase`}
+            >
+              {item.to === "/market-watch" && UPDATED_DOT}
+              {item.to === "/intelligence" ? item.label : <span translate="no">{item.label}</span>}
+            </Link>
+          ))}
           <Link to="/constellation" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/constellation")}>SEKER-1 · SEKER-2</Link>
-          <Link to="/market-watch" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/market-watch")}>
-            {UPDATED_DOT}<span translate="no">MARKET WATCH</span>
-          </Link>
-          <Link to="/current" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/current")}>
-            <span translate="no">HERA CURRENT</span>
-          </Link>
           <p className="pt-6 font-mono text-[10px] tracking-[0.22em] text-gold">INDUSTRIES</p>
           <a href="/#industries" onClick={close} className={mobileItem(false)}>ALL INDUSTRIES</a>
           {industries.map((i) => (
