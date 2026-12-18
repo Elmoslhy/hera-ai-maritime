@@ -13,12 +13,12 @@ import { useLocale } from "@/i18n/context";
 const NAV_RULE =
   "relative after:absolute after:-bottom-2 after:start-0 after:h-[2px] after:bg-gold after:content-[''] after:transition-[width] after:duration-300";
 
-// The full menu shows once the header has room for every label on one line: from laptop width in English,
+// The full menu shows once the header has room for every label on one line: from 1120 px in English ("lg" below),
 // and a little later in the other languages, whose labels are longer. Below that, the phone menu is used.
 type Bp = "lg" | "xl";
-const SHOW_INLINE: Record<Bp, string> = { lg: "hidden whitespace-nowrap lg:inline-block", xl: "hidden whitespace-nowrap xl:inline-block" };
-const SHOW_BLOCK: Record<Bp, string> = { lg: "hidden whitespace-nowrap lg:block", xl: "hidden whitespace-nowrap xl:block" };
-const HIDE_FROM: Record<Bp, string> = { lg: "lg:hidden", xl: "xl:hidden" };
+const SHOW_INLINE: Record<Bp, string> = { lg: "hidden whitespace-nowrap nav:inline-block", xl: "hidden whitespace-nowrap xl:inline-block" };
+const SHOW_BLOCK: Record<Bp, string> = { lg: "hidden whitespace-nowrap nav:block", xl: "hidden whitespace-nowrap xl:block" };
+const HIDE_FROM: Record<Bp, string> = { lg: "nav:hidden", xl: "xl:hidden" };
 function useNavBp(): Bp {
   return useLocale() === "en" ? "lg" : "xl";
 }
@@ -38,7 +38,7 @@ const navActive = (bp: Bp) => ({ "aria-current": "page" as const, className: nav
 const navInactive = (bp: Bp) => ({ className: navLinkClass(false, bp) });
 
 const loginBase = (bp: Bp) =>
-  `${SHOW_INLINE[bp]} border border-gold/60 px-4 py-2 text-[10px] tracking-[0.22em] text-navy-deep lg:px-3 lg:tracking-[0.14em] xl:px-4 xl:tracking-[0.18em] transition-colors`;
+  `${SHOW_INLINE[bp]} border border-gold/60 px-4 py-2 text-[10px] tracking-[0.22em] text-navy-deep nav:px-3 nav:tracking-[0.14em] xl:px-4 xl:tracking-[0.16em] transition-colors`;
 const loginActive = (bp: Bp) => ({
   "aria-current": "page" as const,
   className: `${loginBase(bp)} bg-gold ring-2 ring-offset-2 ring-offset-navy ring-gold`,
@@ -267,11 +267,11 @@ export function Nav() {
           <SekerLogo className="h-9 w-auto text-foreground" />
         </Link>
         {/* From laptop width every label has to share one line, so gaps and letter spacing tighten a little there. */}
-        <div className="flex items-center gap-4 font-mono text-[10px] tracking-[0.2em] sm:gap-6 lg:gap-3 lg:tracking-[0.12em] xl:gap-4 xl:tracking-[0.16em]">
+        <div className="flex items-center gap-4 font-mono text-[10px] tracking-[0.2em] sm:gap-6 nav:gap-3 nav:tracking-[0.12em] xl:gap-2.5">
           <span className={bp === "lg" ? "hidden whitespace-nowrap text-muted-foreground xl:inline" : "hidden"}>
             UTC <span className="text-foreground/80">{utc}</span>
           </span>
-          <span className={`items-center gap-2 whitespace-nowrap text-cyan ${bp === "lg" ? "flex lg:hidden xl:flex" : "flex"}`}>
+          <span className={`items-center gap-2 whitespace-nowrap text-cyan ${bp === "lg" ? "flex nav:hidden xl:flex" : "flex"}`}>
             <span className="blink-dot h-1.5 w-1.5 rounded-full bg-cyan" />
             LIVE
           </span>
@@ -283,6 +283,9 @@ export function Nav() {
           </Link>
           <Link to="/market-watch" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
             {UPDATED_DOT}<span translate="no">MARKET WATCH</span>
+          </Link>
+          <Link to="/current" activeProps={NAV_ACTIVE} inactiveProps={NAV_INACTIVE}>
+            <span translate="no">HERA CURRENT</span>
           </Link>
           <IndustriesMenu />
           <CompanyMenu />
@@ -341,6 +344,9 @@ function MobileMenu() {
           <Link to="/constellation" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/constellation")}>SEKER-1 · SEKER-2</Link>
           <Link to="/market-watch" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/market-watch")}>
             {UPDATED_DOT}<span translate="no">MARKET WATCH</span>
+          </Link>
+          <Link to="/current" onClick={close} activeProps={{ "aria-current": "page" }} className={mobileItem(path === "/current")}>
+            <span translate="no">HERA CURRENT</span>
           </Link>
           <p className="pt-6 font-mono text-[10px] tracking-[0.22em] text-gold">INDUSTRIES</p>
           <a href="/#industries" onClick={close} className={mobileItem(false)}>ALL INDUSTRIES</a>
@@ -432,6 +438,9 @@ export function Footer() {
           </Link>
           <Link to="/market-watch" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
             HERA MARKET WATCH
+          </Link>
+          <Link to="/current" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
+            <span translate="no">HERA CURRENT</span>
           </Link>
           <Link to="/careers" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
             CAREERS

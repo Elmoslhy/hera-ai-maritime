@@ -83,6 +83,8 @@
  */
 
 @theme inline {
+  /* Where the English header switches from the phone menu to the full row of links. */
+  --breakpoint-nav: 70rem;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -377,6 +379,35 @@ a.mw-row-title:hover { color: var(--mw-gold); }
 .mw-cta { margin-top: 84px; padding: 56px 28px; text-align: center; }
 .mw-cta h2 { max-width: 20ch; margin-inline: auto; font-weight: 200; font-size: clamp(26px, 3.6vw, 34px); line-height: 1.25; text-wrap: balance; }
 .mw-note { max-width: 780px; margin-inline: auto; padding-block: 44px 64px; text-align: center; font-size: 12px; line-height: 1.7; color: var(--mw-faint); }
+/* HERA Current (/current): the Market Watch look, with its own few layouts. */
+.hc-hero { grid-template-columns: minmax(0,1fr); }
+.hc-dot { display: inline-block; width: 6px; height: 6px; margin-inline-end: 10px; border-radius: 50%; background: var(--mw-cyan); box-shadow: 0 0 10px rgba(77,217,192,.7); vertical-align: middle; }
+.hc-tag { max-width: 30ch; }
+.hc-lead { margin-top: 22px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: var(--mw-soft); }
+.hc-btns { align-items: center; gap: 14px 28px; }
+.hc-h2 { margin-top: 22px; font-weight: 200; font-size: clamp(28px, 3.6vw, 40px); line-height: 1.15; letter-spacing: -.02em; color: var(--mw-gold); }
+.hc-text { font-size: 15px; line-height: 1.65; color: var(--mw-soft); }
+.hc-text strong { font-weight: 400; color: #fff; }
+.hc-cards { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 22px; margin-top: 30px; }
+.hc-cards > li { grid-column: span 2; }
+.hc-cards > li:nth-child(n+4) { grid-column: span 3; }
+.hc-cols { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.mw-themes.hc-cols p { display: block; }
+.hc-delivery { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 48px; margin-top: 30px; border-bottom: 1px solid var(--mw-line); }
+.hc-delivery > li { display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 18px; align-items: start; padding-block: 22px; border-top: 1px solid var(--mw-line); }
+.hc-icon { width: 26px; height: 26px; color: var(--mw-cyan); }
+.hc-quote { margin-top: 30px; padding: 48px; }
+.hc-quote blockquote { max-width: 60ch; font-weight: 200; font-size: clamp(20px, 2.4vw, 27px); line-height: 1.5; color: var(--mw-text); }
+.hc-quote figcaption { display: grid; gap: 6px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--mw-gline); }
+.hc-by { font-size: 16px; color: var(--mw-gold); }
+.hc-pilot .hc-lead { margin-inline: auto; }
+.hc-pilot h2 { margin-top: 18px; max-width: 24ch; }
+@media (max-width: 900px) {
+  .hc-cards { grid-template-columns: minmax(0,1fr); }
+  .hc-cards > li, .hc-cards > li:nth-child(n+4) { grid-column: auto; }
+  .hc-cols, .hc-delivery { grid-template-columns: minmax(0,1fr); }
+  .hc-quote { padding: 26px; }
+}
 /* The homepage band that points to HERA Market Watch, in the same look. */
 .mw-band { padding: 96px 24px; background: #09121f; border-block: 1px solid var(--mw-line); color: var(--mw-text); font-family: var(--font-sans); font-weight: 300; }
 .mw-band-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 56px; align-items: center; max-width: 1200px; margin-inline: auto; padding: 44px; }

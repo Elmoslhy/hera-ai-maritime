@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AccessRouteImport } from './routes/access'
 import { Route as CompanyRouteImport } from './routes/company'
 import { Route as ConstellationRouteImport } from './routes/constellation'
+import { Route as CurrentRouteImport } from './routes/current'
 import { Route as DeckRouteImport } from './routes/deck'
 import { Route as GlossaryRouteImport } from './routes/glossary'
 import { Route as IntelligenceRouteImport } from './routes/intelligence'
@@ -43,6 +44,11 @@ const CompanyRoute = CompanyRouteImport.update({
 const ConstellationRoute = ConstellationRouteImport.update({
   id: '/constellation',
   path: '/constellation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CurrentRoute = CurrentRouteImport.update({
+  id: '/current',
+  path: '/current',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DeckRoute = DeckRouteImport.update({
@@ -106,6 +112,7 @@ export interface FileRoutesByFullPath {
   '/access': typeof AccessRoute
   '/company': typeof CompanyRoute
   '/constellation': typeof ConstellationRoute
+  '/current': typeof CurrentRoute
   '/deck': typeof DeckRoute
   '/glossary': typeof GlossaryRoute
   '/intelligence': typeof IntelligenceRoute
@@ -123,6 +130,7 @@ export interface FileRoutesByTo {
   '/access': typeof AccessRoute
   '/company': typeof CompanyRoute
   '/constellation': typeof ConstellationRoute
+  '/current': typeof CurrentRoute
   '/deck': typeof DeckRoute
   '/glossary': typeof GlossaryRoute
   '/intelligence': typeof IntelligenceRoute
@@ -141,6 +149,7 @@ export interface FileRoutesById {
   '/access': typeof AccessRoute
   '/company': typeof CompanyRoute
   '/constellation': typeof ConstellationRoute
+  '/current': typeof CurrentRoute
   '/deck': typeof DeckRoute
   '/glossary': typeof GlossaryRoute
   '/intelligence': typeof IntelligenceRoute
@@ -160,6 +169,7 @@ export interface FileRouteTypes {
     | '/access'
     | '/company'
     | '/constellation'
+    | '/current'
     | '/deck'
     | '/glossary'
     | '/intelligence'
@@ -177,6 +187,7 @@ export interface FileRouteTypes {
     | '/access'
     | '/company'
     | '/constellation'
+    | '/current'
     | '/deck'
     | '/glossary'
     | '/intelligence'
@@ -194,6 +205,7 @@ export interface FileRouteTypes {
     | '/access'
     | '/company'
     | '/constellation'
+    | '/current'
     | '/deck'
     | '/glossary'
     | '/intelligence'
@@ -212,6 +224,7 @@ export interface RootRouteChildren {
   AccessRoute: typeof AccessRoute
   CompanyRoute: typeof CompanyRoute
   ConstellationRoute: typeof ConstellationRoute
+  CurrentRoute: typeof CurrentRoute
   DeckRoute: typeof DeckRoute
   GlossaryRoute: typeof GlossaryRoute
   IntelligenceRoute: typeof IntelligenceRoute
@@ -253,6 +266,13 @@ declare module '@tanstack/react-router' {
       path: '/constellation'
       fullPath: '/constellation'
       preLoaderRoute: typeof ConstellationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/current': {
+      id: '/current'
+      path: '/current'
+      fullPath: '/current'
+      preLoaderRoute: typeof CurrentRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/deck': {
@@ -340,6 +360,7 @@ const rootRouteChildren: RootRouteChildren = {
   AccessRoute: AccessRoute,
   CompanyRoute: CompanyRoute,
   ConstellationRoute: ConstellationRoute,
+  CurrentRoute: CurrentRoute,
   DeckRoute: DeckRoute,
   GlossaryRoute: GlossaryRoute,
   IntelligenceRoute: IntelligenceRoute,
