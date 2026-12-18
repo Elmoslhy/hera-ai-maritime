@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Menu, X } from "lucide-react";
-import { SekerLogo } from "./Logo";
 import { industries } from "@/content/industries";
 import { LanguageFlag } from "./LanguageFlag";
 import { LOCALES, LOCALE_NAMES, localizePath, type Locale } from "@/i18n/config";
@@ -314,9 +313,9 @@ export function Nav() {
         scrolled ? "border-b border-white/5 bg-navy/85 backdrop-blur-md" : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <Link to="/" aria-label="SEKER — home" className="inline-flex">
-          <SekerLogo className="h-9 w-auto text-foreground" />
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-6">
+        <Link to="/" aria-label="SEKER — home" className="inline-flex shrink-0">
+          <img src="/brand/seker-logo-white.png" alt="Seker Space" translate="no" width={1016} height={463} className="h-9 w-auto sm:h-11" />
         </Link>
         {/* From laptop width every label has to share one line, so gaps and letter spacing tighten a little there. */}
         <div className="flex items-center gap-4 font-mono text-[10px] tracking-[0.2em] sm:gap-6 nav:gap-3 nav:tracking-[0.12em] xl:gap-2.5">
@@ -461,7 +460,7 @@ export function Footer() {
     <footer className="border-t border-white/5 bg-navy-deep px-6 py-14">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 text-center">
         <Link to="/" aria-label="SEKER — home" className="inline-flex">
-          <SekerLogo className="h-6 w-auto text-gold opacity-60" />
+          <img src="/brand/seker-logo-white.png" alt="Seker Space" translate="no" width={1016} height={463} loading="lazy" className="h-14 w-auto" />
         </Link>
         <div className="flex flex-wrap justify-center gap-x-8 gap-y-3">
           {industries.map((i) => (
