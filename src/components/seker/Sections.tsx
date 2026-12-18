@@ -135,7 +135,7 @@ export function HeroSection() {
           <SekerLogo className="mx-auto w-[min(72vw,460px)] text-foreground" />
         </Reveal>
         <Reveal delay={0.15}>
-          <div className="relative mt-8">
+          <div className="relative mt-9 sm:mt-10">
             {/* soft navy scrim so the gold label stays readable over the bright side of the Earth */}
             <div className="pointer-events-none absolute -inset-x-8 -inset-y-3 bg-[radial-gradient(ellipse_at_center,rgba(6,12,21,0.95)_0%,rgba(6,12,21,0.74)_58%,transparent_80%)] blur-md" />
             <p className="relative font-mono text-[11px] tracking-[0.22em] text-gold sm:text-[13px]">SPACE INTELLIGENCE</p>
@@ -159,8 +159,8 @@ export function HeroSection() {
           </div>
         </Reveal>
 
-        <Reveal delay={0.4}>
-          <div className="relative mt-8 w-full max-w-2xl rounded-md border border-gold/40 bg-navy-deep/90 px-5 py-5 shadow-2xl backdrop-blur-md sm:px-8 sm:py-6">
+        <Reveal delay={0.4} className="w-full max-w-[560px]">
+          <div className="relative mt-8 w-full rounded-md border border-gold/40 bg-navy-deep/90 px-5 py-5 shadow-2xl backdrop-blur-md sm:px-8 sm:py-6">
             <div className="flex items-center justify-center gap-3">
               <span aria-hidden className="h-px w-6 bg-gold/60 sm:w-10" />
               <span className="whitespace-nowrap font-mono text-xs font-bold tracking-[0.24em] text-gold sm:text-sm">NEW FROM SEKER</span>
