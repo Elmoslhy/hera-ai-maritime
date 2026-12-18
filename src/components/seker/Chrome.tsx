@@ -95,7 +95,6 @@ function IndustriesMenu() {
 const HERA_ITEMS = [
   { to: "/intelligence" as const, label: "HERA AI overview" },
   { to: "/market-watch" as const, label: "HERA Market Watch" },
-  { to: "/current" as const, label: "HERA Current" },
 ];
 
 function HeraMenu() {
@@ -487,9 +486,6 @@ export function Footer() {
           </Link>
           <Link to="/market-watch" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
             HERA MARKET WATCH
-          </Link>
-          <Link to="/current" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
-            <span translate="no">HERA CURRENT</span>
           </Link>
           <Link to="/careers" className="font-mono text-xs tracking-[0.2em] text-foreground/80 hover:text-gold">
             CAREERS

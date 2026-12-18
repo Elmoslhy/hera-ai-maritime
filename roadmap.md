@@ -22,3 +22,5 @@
 - [x] Our Principles page at /principles, with footer and Careers links, in every language.
 - [x] Glossary page at /glossary with search, category chips, A to Z jump bar and footer link, in every language.
 - [x] Newsroom: two new posts (principles, glossary) with card images, article buttons and translations.
+
+- [x] Hide HERA Current publicly, preserve its page and brand files, redirect old addresses home and verify all public pages.

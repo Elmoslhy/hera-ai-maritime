@@ -166,12 +166,9 @@ export function HeroSection() {
               <span className="whitespace-nowrap font-mono text-xs font-bold tracking-[0.24em] text-gold sm:text-sm">NEW FROM SEKER</span>
               <span aria-hidden className="h-px w-6 bg-gold/60 sm:w-10" />
             </div>
-            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <div className="mt-4 grid gap-3">
               <Link to="/market-watch" className="flex items-center justify-center gap-2 rounded-sm border border-cyan/35 bg-cyan/10 px-4 py-3 font-mono text-xs font-bold tracking-[0.1em] text-foreground transition-colors hover:border-gold/60 hover:bg-gold/10 hover:text-gold sm:text-sm">
                 <span translate="no">HERA MARKET WATCH</span><span aria-hidden className="text-gold">→</span>
-              </Link>
-              <Link to="/current" className="flex items-center justify-center gap-2 rounded-sm border border-cyan/35 bg-cyan/10 px-4 py-3 font-mono text-xs font-bold tracking-[0.1em] text-foreground transition-colors hover:border-gold/60 hover:bg-gold/10 hover:text-gold sm:text-sm">
-                <span translate="no">HERA CURRENT</span><span aria-hidden className="text-gold">→</span>
               </Link>
             </div>
           </div>
