@@ -435,8 +435,8 @@ export function WindowChrome({ children, hideSignalCount = false }: { children: 
         </div>
         <img src="/brand/seker-logo-white.png" alt="Seker Space" translate="no" width={1016} height={463} loading="lazy" className="mx-6 my-6 h-9 w-auto shrink-0" />
         <div className="mr-auto">
-          <p className="text-lg font-light tracking-wide text-cyan">HERA AI</p>
-          <p className="font-mono text-[8px] tracking-[0.24em] text-muted-foreground">
+          <img src="/brand/hera-ai-logo-horizontal-white.png" alt="HERA AI" translate="no" width={1535} height={348} loading="lazy" className="block h-7 w-auto" />
+          <p className="mt-6 font-mono text-[8px] tracking-[0.24em] text-muted-foreground">
             INTELLIGENCE PLATFORM
           </p>
         </div>
@@ -471,7 +471,7 @@ export function DashboardSection() {
     <section id="hera-ai" className="bg-navy px-6 py-28">
       <div className="mx-auto max-w-[1500px]">
         <Reveal className="text-center">
-          <p className="text-eyebrow text-gold">HERA AI</p>
+          <img src="/brand/hera-ai-logo-horizontal-white.png" alt="HERA AI" translate="no" width={1535} height={348} loading="lazy" className="mx-auto block h-7 w-auto" />
           <h2 className="text-balance mt-6 text-3xl font-light tracking-tight text-foreground sm:text-5xl">
             Meet HERA AI.
           </h2>

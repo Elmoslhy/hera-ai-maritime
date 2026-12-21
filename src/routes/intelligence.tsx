@@ -148,7 +148,7 @@ function IntelligencePage() {
           <HeroHud large />
           <div className="relative mx-auto w-full max-w-7xl">
             <Reveal className="lg:max-w-[60%]">
-              <p className="text-eyebrow text-gold">HERA AI</p>
+              <img src="/brand/hera-ai-logo-horizontal-white.png" alt="HERA AI" translate="no" width={1535} height={348} className="block h-7 w-auto" />
               <h1 className="text-balance mt-7 text-4xl font-light leading-[1.05] tracking-tight text-foreground sm:text-7xl">
                 One platform.
                 <br />

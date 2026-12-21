@@ -590,9 +590,9 @@ function StatBlock({ value, label, hera }: { value: React.ReactNode; label: stri
         </p>
         {hera && (
           <div className="mt-auto pt-6">
-            <div className="border-t border-white/10 pt-4">
-              <p className="font-mono text-[10px] tracking-[0.2em] text-gold">HERA AI</p>
-              <p className="mt-2 text-sm leading-relaxed text-foreground">{hera}</p>
+            <div className="border-t border-white/10 pt-6">
+              <img src="/brand/hera-ai-logo-horizontal-white.png" alt="HERA AI" translate="no" width={1535} height={348} loading="lazy" className="block h-7 w-auto" />
+              <p className="mt-6 text-sm leading-relaxed text-foreground">{hera}</p>
             </div>
           </div>
         )}
