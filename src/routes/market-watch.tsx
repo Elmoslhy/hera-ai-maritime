@@ -1,9 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Footer, Nav, ScrollProgress } from "@/components/seker/Chrome";
 import { Reveal } from "@/components/seker/primitives";
-import { currentEdition, pastEditions } from "@/data/marketWatch";
-import { keptEditions, sourcesOf, themesOf, twoDigits, type MarketWatchItem } from "@/lib/market-watch";
-import { useT } from "@/i18n/context";
+import { bundledFeed } from "@/data/marketWatch";
+import { keptEditions, loadMarketWatch, sourcesOf, themesOf, twoDigits, type MarketWatchItem } from "@/lib/market-watch";
+import { useLocale, useT } from "@/i18n/context";
+import { addWording } from "@/i18n/dict";
 import { localizeHead } from "@/i18n/head";
 
 const TITLE = "HERA Market Watch | Seker";
@@ -22,6 +23,7 @@ export const Route = createFileRoute("/market-watch")({
         { name: "twitter:card", content: "summary_large_image" },
       ],
     }, "/market-watch"),
+  loader: () => loadMarketWatch(bundledFeed),
   component: MarketWatchPage,
 });
 
@@ -65,8 +67,12 @@ function PastItem({ item }: { item: MarketWatchItem }) {
 }
 
 function MarketWatchPage() {
+  const feed = Route.useLoaderData();
+  const locale = useLocale();
+  addWording(locale, feed.translations?.[locale as "fr"]);
   const t = useT();
-  const edition = currentEdition;
+  const edition = feed.currentEdition;
+  const pastEditions = feed.pastEditions;
   const items = edition.items;
   const themes = themesOf(items);
   const numberOf = (item: MarketWatchItem) => items.indexOf(item) + 1;

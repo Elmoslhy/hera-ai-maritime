@@ -1,14 +1,18 @@
 import { Link } from "@tanstack/react-router";
 import { Reveal } from "./primitives";
-import { currentEdition } from "@/data/marketWatch";
-import { twoDigits } from "@/lib/market-watch";
+import { bundledFeed } from "@/data/marketWatch";
+import { twoDigits, type MarketWatchFeed } from "@/lib/market-watch";
+import { useLocale } from "@/i18n/context";
+import { addWording } from "@/i18n/dict";
 
 /** How many of the current edition's headlines the homepage band shows. */
 export const TEASER_HEADLINES = 3;
 
 /** Homepage band pointing to /market-watch; everything in it is read from the current edition. */
-export function MarketWatchTeaser() {
-  const edition = currentEdition;
+export function MarketWatchTeaser({ feed = bundledFeed }: { feed?: MarketWatchFeed }) {
+  const locale = useLocale();
+  addWording(locale, feed.translations?.[locale as "fr"]);
+  const edition = feed.currentEdition;
   return (
     <section className="mw-band" aria-labelledby="mw-teaser-title">
       <Reveal>

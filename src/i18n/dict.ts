@@ -30,6 +30,30 @@ export async function loadDict(locale: Locale): Promise<void> {
     folded.set(k.toLowerCase(), value);
   }
   cache[locale] = { exact, folded };
+  for (const [key, value] of Object.entries(extra[locale] ?? {})) addEntry(cache[locale]!, key, value);
+}
+
+// Wording that arrives with content read at request time (HERA Market Watch editions newer than the locale files).
+const extra: Partial<Record<Locale, Record<string, string>>> = {};
+
+function addEntry(index: Index, key: string, value: string) {
+  if (!value) return;
+  const k = normalize(key);
+  if (index.exact.has(k)) return;
+  index.exact.set(k, value);
+  index.folded.set(k.toLowerCase(), value);
+}
+
+/** Adds wording for one language; the locale files win where both have an entry. Safe to call on every render. */
+export function addWording(locale: Locale, entries: Record<string, string> | undefined): void {
+  if (locale === "en" || !entries) return;
+  const store = (extra[locale] ??= {});
+  const index = cache[locale];
+  for (const [key, value] of Object.entries(entries)) {
+    if (store[key] === value) continue;
+    store[key] = value;
+    if (index) addEntry(index, key, value);
+  }
 }
 
 // Development aid: every English string that reached the page, so missing wording can be listed.

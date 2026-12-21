@@ -1,6 +1,6 @@
 import { describe, test } from "node:test";
 import { strict as assert } from "node:assert";
-import { keptEditions, PAST_EDITIONS_KEPT, sourcesOf, themesOf, twoDigits } from "@/lib/market-watch";
+import { isMarketWatchFeed, keptEditions, newerFeed, PAST_EDITIONS_KEPT, sourcesOf, themesOf, twoDigits } from "@/lib/market-watch";
 import { currentEdition, pastEditions } from "./marketWatch";
 import { publishedNews } from "@/content/newsroom";
 
@@ -49,15 +49,13 @@ describe("HERA Market Watch", () => {
     assert.equal(twoDigits(first.number), "01");
   });
 
-  test("edition 3 is Monday 21 December 2026 with five developments, after Friday's edition 2", () => {
-    const second = editions.find((e) => e.number === 3);
-    if (!second) return;
-    assert.equal(pastEditions[0]?.number, 2);
-    assert.equal(pastEditions[0]?.date, "18 December 2026");
-    assert.equal(second.dayName, "Monday");
-    assert.equal(second.date, "21 December 2026");
-    assert.equal(second.coverage, "News published 16 to 20 December");
-    assert.equal(second.items.length, 5);
+  test("the bundled feed passes the same check the site applies to the published one", () => {
+    assert.ok(isMarketWatchFeed({ currentEdition, pastEditions }));
+    assert.equal(isMarketWatchFeed({ currentEdition: { ...currentEdition, items: [] }, pastEditions }), false);
+    const older = { currentEdition: { ...currentEdition, number: currentEdition.number - 1 }, pastEditions };
+    const bundled = { currentEdition, pastEditions };
+    assert.equal(newerFeed(older, bundled), bundled);
+    assert.equal(newerFeed("not a feed", bundled), bundled);
   });
 
   test("the launch post is dated 16 December 2026", () => {

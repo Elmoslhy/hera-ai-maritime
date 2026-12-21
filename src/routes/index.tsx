@@ -4,6 +4,8 @@ import { SecondLookSection } from "@/components/seker/DroneFilm";
 import { DashboardSection } from "@/components/seker/Dashboard";
 import { DescentSection } from "@/components/seker/Descent";
 import { MarketWatchTeaser } from "@/components/seker/MarketWatchTeaser";
+import { bundledFeed } from "@/data/marketWatch";
+import { loadMarketWatch } from "@/lib/market-watch";
 import {
   ConstellationSection,
   ContactSection,
@@ -39,10 +41,12 @@ export const Route = createFileRoute("/")({
       { name: "twitter:image", content: OG_IMAGE },
     ],
   }, "/"),
+  loader: () => loadMarketWatch(bundledFeed),
   component: Index,
 });
 
 function Index() {
+  const marketWatch = Route.useLoaderData();
   return (
     <div className="bg-navy">
       <ScrollProgress />
@@ -51,7 +55,7 @@ function Index() {
         <HeroSection />
         <NameSection />
         <SensorToDecisionSection />
-        <MarketWatchTeaser />
+        <MarketWatchTeaser feed={marketWatch} />
         <ProblemSection />
         <WhyNowSection />
         <DescentSection />
