@@ -35,8 +35,7 @@ const CHIPS: { label: string; type: NewsType | "All" }[] = [
 ];
 const LOGOS = [
   ["White (for dark backgrounds)", "seker-logo-white", "#061428"],
-  ["Gold", "seker-logo-gold", "#061428"],
-  ["Dark (for light backgrounds)", "seker-logo-dark", "#FFFFFF"],
+  // The gold and dark cards showed the previous Seker mark; add them back here once the official gold and dark files are supplied.
 ] as const;
 const HEAD_FONT = "'Schibsted Grotesk', sans-serif";
 const BODY_FONT = "'Public Sans', sans-serif";
