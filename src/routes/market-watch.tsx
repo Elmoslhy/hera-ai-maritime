@@ -86,6 +86,17 @@ function MarketWatchPage() {
         <section className="mw-hero">
           <div className="min-w-0">
             <Reveal>
+              <img
+                src="/brand/hera-watch-logo-white.png"
+                alt="HERA Watch"
+                translate="no"
+                width={836}
+                height={790}
+                fetchPriority="high"
+                className="mx-auto mb-6 block h-auto w-full max-w-[220px] sm:max-w-[300px]"
+              />
+            </Reveal>
+            <Reveal>
               <p className="mw-mono" style={{ fontSize: 12 }}>
                 <span className="mw-gold">HERA AI · </span><span className="mw-cyan">MARKET WATCH</span>
               </p>

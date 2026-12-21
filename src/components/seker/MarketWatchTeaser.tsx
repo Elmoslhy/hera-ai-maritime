@@ -18,10 +18,19 @@ export function MarketWatchTeaser({ feed = bundledFeed }: { feed?: MarketWatchFe
       <Reveal>
         <div data-testid="market-watch-teaser" className="mw-panel mw-band-grid">
           <div className="min-w-0">
-            <p className="mw-mono mw-gold">
-              <span translate="no">HERA MARKET WATCH</span>{" · "}EDITION {twoDigits(edition.number)}
+            <p className="mw-mono mw-gold flex flex-wrap items-center gap-y-6">
+              <img
+                src="/brand/hera-watch-logo-horizontal-white.png"
+                alt="HERA Watch"
+                translate="no"
+                width={1607}
+                height={255}
+                loading="lazy"
+                className="me-6 h-7 w-auto"
+              />
+              <span className="whitespace-nowrap"><span aria-hidden>·</span> EDITION {twoDigits(edition.number)}</span>
             </p>
-            <p className="mw-mono mw-cyan mt-1.5">{edition.dayName} {edition.date}</p>
+            <p className="mw-mono mw-cyan mt-6">{edition.dayName} {edition.date}</p>
             <h2 id="mw-teaser-title">What moved at sea today.</h2>
             <p className="mw-band-text">
               A daily selection of maritime security and trade developments, summarised by the Seker team with a link to every source.
