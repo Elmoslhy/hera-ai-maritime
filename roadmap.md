@@ -24,3 +24,4 @@
 - [x] Newsroom: two new posts (principles, glossary) with card images, article buttons and translations.
 
 - [x] Hide HERA Current publicly, preserve its page and brand files, redirect old addresses home and verify all public pages.
+- [x] HERA Market Watch: Monday 21 December is Edition 3; Friday 18 December stays as Edition 2 under Past editions (user answer).

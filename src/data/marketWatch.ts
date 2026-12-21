@@ -3,14 +3,50 @@
 import type { MarketWatchEdition } from "@/lib/market-watch";
 
 export const currentEdition: MarketWatchEdition = {
-  number: 2,
-  date: "18 December 2026",
-  dayName: "Friday",
-  coverage: "News published 16 to 17 December",
-  briefTitle: "Europe widens its shadow fleet blacklist to 735 tankers",
+  number: 3,
+  date: "21 December 2026",
+  dayName: "Monday",
+  coverage: "News published 16 to 20 December",
+  briefTitle: "Europe boards a second shadow fleet tanker as Gulf strikes continue",
   briefText:
-    "The EU listed 74 more vessels and barred services to tankers insured in Russia. The UK kept a sanctioned tanker in detention, the US targeted a network accused of moving cocaine on commercial ships, and intruders boarded a bulk carrier in the Gulf of Aden.",
+    "EU naval forces boarded the flagless tanker MD Miranda in the Gulf of Aden, as the EU listed 74 more vessels. At least eight tankers were struck in a single day last week, and a bulk carrier was hit in the Strait of Hormuz on Sunday night. The US targeted a network accused of moving cocaine on commercial ships.",
   items: [
+    {
+      theme: "Dark fleet and sanctions",
+      region: "Gulf of Aden",
+      date: "16 Dec 2026",
+      headline: "EU naval force boards a second suspected shadow fleet tanker this month",
+      summary:
+        "Forces of the EU's Operation Atalanta boarded the tanker MD Miranda in the Gulf of Aden on 16 December to verify its flag, the mission announced on 18 December. The ship, suspected of links to Russia's shadow fleet and of being on the EU sanctions list, had 23 crew aboard and was bound for Shinas, Oman. The master cooperated, the mission confirmed the ship was flagless, reported to the authorities at its next port of call and let it continue.",
+      whyItMatters:
+        "Two boardings in one month show enforcement becoming routine. Each one starts with knowing which ship is which, and where it has really been, before anyone goes aboard.",
+      sourceName: "The Kyiv Independent",
+      sourceUrl: "https://kyivindependent.com/eu-forces-board-russian-shadow-fleet-tanker-in-gulf-of-aden/",
+    },
+    {
+      theme: "Chokepoints and regions",
+      region: "Gulf, Gulf of Oman and Gulf of Aden",
+      date: "16 to 17 Dec 2026",
+      headline: "At least eight tankers hit in 24 hours, the most in a single day since the war began",
+      summary:
+        "Maritime security sources told Reuters that at least eight oil tankers were struck within 24 hours on 16 and 17 December, the highest single-day count since the war with Iran began. Incidents were reported off Basra, off Fujairah, east of Ras al-Khafji and in the Strait of Hormuz. A tanker hit by an unknown projectile 33 nautical miles northeast of Djibouti sank, and crew members are missing. Iran did not immediately comment, and no group has claimed the Djibouti attack.",
+      whyItMatters:
+        "When strikes spread across three seas in a single day, routing and cover decisions need a picture of what is moving and where, refreshed hour by hour.",
+      sourceName: "Al Jazeera",
+      sourceUrl: "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    },
+    {
+      theme: "Chokepoints and regions",
+      region: "Strait of Hormuz",
+      date: "20 Dec 2026",
+      headline: "Bulk carrier struck by a projectile in the Strait of Hormuz, fire on board",
+      summary:
+        "UKMTO received a report at 2145 UTC on 20 December that a bulk carrier in the Strait of Hormuz had been hit on its starboard quarter by a projectile, and a fire broke out. The advisory is numbered 256-26.",
+      whyItMatters:
+        "Attacks are no longer limited to tankers. Every operator transiting the strait now needs a current view of the threat, not last week's.",
+      sourceName: "Gulf News",
+      sourceUrl: "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+    },
     {
       theme: "Dark fleet and sanctions",
       region: "Europe",
@@ -24,18 +60,6 @@ export const currentEdition: MarketWatchEdition = {
       sourceUrl: "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
     },
     {
-      theme: "Dark fleet and sanctions",
-      region: "English Channel",
-      date: "14 Dec 2026",
-      headline: "UK keeps the sanctioned tanker Smyrtos in detention",
-      summary:
-        "The UK Transport Secretary told Parliament on 14 December that the detention of the tanker Smyrtos will continue. British forces boarded the ship in the English Channel in June 2026 while it was carrying Russian oil, and its master has been charged over alleged sanctions violations.",
-      whyItMatters:
-        "A detention that lasts rests on a record that holds up: where the ship went, what it carried and who operated it, documented from independent sources.",
-      sourceName: "SAFETY4SEA",
-      sourceUrl: "https://safety4sea.com/uk-extends-detention-of-russian-shadow-fleet-tanker/",
-    },
-    {
       theme: "Smuggling and trafficking",
       region: "Caribbean",
       date: "16 Dec 2026",
@@ -47,23 +71,70 @@ export const currentEdition: MarketWatchEdition = {
       sourceName: "gCaptain",
       sourceUrl: "https://gcaptain.com/u-s-sanctions-bahamas-drug-network-accused-of-using-commercial-ships-to-move-cocaine/",
     },
-    {
-      theme: "Piracy and armed robbery",
-      region: "Gulf of Aden",
-      date: "15 Dec 2026",
-      headline: "Four intruders board a bulk carrier in the Gulf of Aden",
-      summary:
-        "A westbound bulk carrier in the Internationally Recommended Transit Corridor, 98 nautical miles south of Nishtun, Yemen, was approached by a small craft on 15 December and the crew took shelter in the safe room. Military authorities confirmed four unauthorised people on board and a skiff carrying boarding equipment. Ships in the area are advised to proceed with caution.",
-      whyItMatters:
-        "Every minute of warning counts for a crew. An early, reliable picture of small craft near a transit corridor gives crews and naval forces time to act.",
-      sourceName: "MarineLink",
-      sourceUrl: "https://www.marinelink.com/news/four-intruders-board-bulk-carrier-off-545118",
-    },
   ],
 };
 
 // Newest first, at most ten: when a new edition is added, the oldest beyond ten is removed.
 export const pastEditions: MarketWatchEdition[] = [
+  {
+    number: 2,
+    date: "18 December 2026",
+    dayName: "Friday",
+    coverage: "News published 16 to 17 December",
+    briefTitle: "Europe widens its shadow fleet blacklist to 735 tankers",
+    briefText:
+      "The EU listed 74 more vessels and barred services to tankers insured in Russia. The UK kept a sanctioned tanker in detention, the US targeted a network accused of moving cocaine on commercial ships, and intruders boarded a bulk carrier in the Gulf of Aden.",
+    items: [
+      {
+        theme: "Dark fleet and sanctions",
+        region: "Europe",
+        date: "17 Dec 2026",
+        headline: "EU adds 74 tankers to its shadow fleet list, bringing the total to 735",
+        summary:
+          "The Council of the EU adopted its 22nd sanctions package against Russia on 17 December. It lists 74 more vessels and removes 11 that took significant steps to stop circumventing EU rules, for a total of 735 listed vessels. Services to oil and LNG tankers insured in Russia are now prohibited, and economic sanctions are extended until the end of December 2029.",
+        whyItMatters:
+          "Every new listing has to be matched to the right ship at sea, even when names, flags and identities change. Verified vessel identity is what turns a list into enforcement.",
+        sourceName: "Council of the EU",
+        sourceUrl: "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      },
+      {
+        theme: "Dark fleet and sanctions",
+        region: "English Channel",
+        date: "14 Dec 2026",
+        headline: "UK keeps the sanctioned tanker Smyrtos in detention",
+        summary:
+          "The UK Transport Secretary told Parliament on 14 December that the detention of the tanker Smyrtos will continue. British forces boarded the ship in the English Channel in June 2026 while it was carrying Russian oil, and its master has been charged over alleged sanctions violations.",
+        whyItMatters:
+          "A detention that lasts rests on a record that holds up: where the ship went, what it carried and who operated it, documented from independent sources.",
+        sourceName: "SAFETY4SEA",
+        sourceUrl: "https://safety4sea.com/uk-extends-detention-of-russian-shadow-fleet-tanker/",
+      },
+      {
+        theme: "Smuggling and trafficking",
+        region: "Caribbean",
+        date: "16 Dec 2026",
+        headline: "US sanctions a Bahamas network accused of moving cocaine on commercial ships",
+        summary:
+          "The US Treasury sanctioned 17 individuals and six companies on 16 December. It accuses a Bahamas-based network of moving about 15 metric tons of cocaine a year, mainly to the United States, using container ships, fishing boats, speedboats, yachts and aircraft. These are allegations, not a finding of guilt.",
+        whyItMatters:
+          "Smuggling hides inside ordinary trade. Spotting vessels that behave unlike their declared business helps authorities focus inspections where they count.",
+        sourceName: "gCaptain",
+        sourceUrl: "https://gcaptain.com/u-s-sanctions-bahamas-drug-network-accused-of-using-commercial-ships-to-move-cocaine/",
+      },
+      {
+        theme: "Piracy and armed robbery",
+        region: "Gulf of Aden",
+        date: "15 Dec 2026",
+        headline: "Four intruders board a bulk carrier in the Gulf of Aden",
+        summary:
+          "A westbound bulk carrier in the Internationally Recommended Transit Corridor, 98 nautical miles south of Nishtun, Yemen, was approached by a small craft on 15 December and the crew took shelter in the safe room. Military authorities confirmed four unauthorised people on board and a skiff carrying boarding equipment. Ships in the area are advised to proceed with caution.",
+        whyItMatters:
+          "Every minute of warning counts for a crew. An early, reliable picture of small craft near a transit corridor gives crews and naval forces time to act.",
+        sourceName: "MarineLink",
+        sourceUrl: "https://www.marinelink.com/news/four-intruders-board-bulk-carrier-off-545118",
+      },
+    ],
+  },
   {
     number: 1,
     date: "16 December 2026",
