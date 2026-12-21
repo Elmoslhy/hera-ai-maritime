@@ -62,7 +62,16 @@ function CurrentPage() {
               </p>
             </Reveal>
             <Reveal delay={0.1}>
-              <h1 className="mw-h1" translate="no">{currentHero.title}</h1>
+              <h1 className="mw-h1" translate="no" style={{ marginTop: 24 }}>
+                <img
+                  src="/brand/hera-current-logo-white.png"
+                  alt="HERA Current"
+                  width={836}
+                  height={790}
+                  fetchPriority="high"
+                  className="block h-auto w-full max-w-[260px] sm:max-w-[380px]"
+                />
+              </h1>
             </Reveal>
             <Reveal delay={0.2}>
               <p className="mw-tag hc-tag">{currentHero.subtitle}</p>
