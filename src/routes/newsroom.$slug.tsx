@@ -16,6 +16,7 @@ export const Route = createFileRoute("/newsroom/$slug")({
     const n = loaderData.item;
     const title = `${n.title} | Seker Space Intelligence`;
     const img = SITE_URL + n.image;
+    const [imgW, imgH] = n.imageSize ?? [1600, 1000];
     const org = { "@type": "Organization", name: "Seker Space Intelligence", legalName: "Seker Space Intelligence S.à r.l.", address: { "@type": "PostalAddress", streetAddress: "68, avenue de la Liberté", postalCode: "L-1930", addressLocality: "Luxembourg", addressCountry: "LU" } };
     const ld = {
       "@context": "https://schema.org",
@@ -35,6 +36,8 @@ export const Route = createFileRoute("/newsroom/$slug")({
         { property: "og:description", content: n.summary },
         { property: "og:type", content: "article" },
         { property: "og:image", content: img },
+        { property: "og:image:width", content: String(imgW) },
+        { property: "og:image:height", content: String(imgH) },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:image", content: img },
       ],

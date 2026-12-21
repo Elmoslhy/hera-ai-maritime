@@ -20,6 +20,8 @@ import { LocaleContext } from "@/i18n/context";
 import { loadDict } from "@/i18n/dict";
 import { headLocale } from "@/i18n/head";
 
+export const DEFAULT_SHARE_IMAGE = "https://seker-space.com/brand/seker-share-1200x630.png";
+
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -94,7 +96,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "Verified maritime intelligence from orbit." },
       { name: "author", content: "Seker Space Intelligence S.à r.l." },
       { property: "og:type", content: "website" },
+      // Default share image; a page with its own image overrides these entries.
+      { property: "og:image", content: DEFAULT_SHARE_IMAGE },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: DEFAULT_SHARE_IMAGE },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },

@@ -46,7 +46,7 @@ export const Route = createFileRoute("/careers/$slug")({
         { property: "og:title", content: title },
         { property: "og:description", content: job.summary },
         { property: "og:type", content: "article" },
-        { name: "twitter:card", content: "summary" },
+        { name: "twitter:card", content: "summary_large_image" },
       ],
       scripts: [{ type: "application/ld+json", children: JSON.stringify(ld) }],
     }, `/careers/${job.slug}`);

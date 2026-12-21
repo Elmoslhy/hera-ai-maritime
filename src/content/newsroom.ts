@@ -11,6 +11,8 @@ export type NewsItem = {
   subtitle: string;
   summary: string;
   image: string;
+  /** Pixel size of `image` when it is not the usual 1600 × 1000, so link previews describe it correctly. */
+  imageSize?: [number, number];
   /** Plain backdrop for the article page when the card image carries wording of its own. */
   heroImage?: string;
   alt: string;
@@ -132,6 +134,7 @@ export const newsItems: NewsItem[] = [
     subtitle: "Seker is growing fast and has signed new clients in the fourth quarter of 2026, across trading, insurance, banking and the public sector.",
     summary: "Seker is growing fast and has signed new clients in Q4 2026.",
     image: "/careers/mission.webp",
+    imageSize: [1600, 1200],
     alt: "A small satellite in orbit above the ocean at dawn, with faint vessel wakes on the sea below.",
     dateline: "LUXEMBOURG, 25 November 2026",
     body: [

@@ -32,7 +32,7 @@ export const Route = createFileRoute("/deck")({
       { property: "og:title", content: "Seker Space Intelligence | Deck" },
       { property: "og:description", content: "Seker Space Intelligence presentation deck for HERA AI." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Deck,

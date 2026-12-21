@@ -61,7 +61,7 @@ export const Route = createFileRoute("/glossary")({
         { property: "og:title", content: TITLE },
         { property: "og:description", content: DESC },
         { property: "og:type", content: "website" },
-        { name: "twitter:card", content: "summary" },
+        { name: "twitter:card", content: "summary_large_image" },
       ],
       scripts: [{ type: "application/ld+json", children: JSON.stringify(ld) }],
     }, "/glossary");
