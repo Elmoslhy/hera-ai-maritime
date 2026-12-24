@@ -1,55 +1,95 @@
 {
   "currentEdition": {
-    "number": 4,
-    "date": "22 December 2026",
-    "dayName": "Tuesday",
-    "coverage": "News published 21 December",
-    "briefTitle": "Fourteen ships struck in the Strait of Hormuz this month",
-    "briefText": "Attacks spread to the Gulf of Oman and a transfer zone off Iraq, and piracy off Somalia has nearly quadrupled this year. At the IMO, governments adopted standards for a backup to satellite navigation.",
+    "number": 5,
+    "date": "24 December 2026",
+    "dayName": "Thursday",
+    "coverage": "News published 22 to 23 December",
+    "briefTitle": "Strikes reach gas carriers as sanctions cover a fifth of crude tankers",
+    "briefText": "LNG carriers were hit near Khor Fakkan and in the Gulf, and drones struck more tankers near Iraq's oil terminals. New research shows that one crude tanker in five is now under sanctions.",
     "items": [
       {
         "theme": "Chokepoints and regions",
-        "region": "Strait of Hormuz and Gulf of Oman",
-        "date": "20 to 21 Dec 2026",
-        "headline": "Three more ships attacked as strikes in the Strait of Hormuz reach 14 this month",
-        "summary": "UKMTO reported three more attacks from Sunday: a tanker off Sohar, Oman, whose crew are all safe, a tanker in the Strait of Hormuz that caught fire before the blaze was put out, and a bulk carrier in the strait whose master reported a fire after a strike. The Joint Maritime Information Center counts 12 vessels confirmed struck in the strait since 1 December, 14 with Sunday's two incidents, and keeps the threat level at severe. None of the ships were named and no one has claimed responsibility.",
-        "whyItMatters": "At this pace, yesterday's picture of the strait is already out of date. Transit decisions need verified, current information on what is moving and where.",
-        "sourceName": "gCaptain",
-        "sourceUrl": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+        "region": "Off the UAE",
+        "date": "22 Dec 2026",
+        "headline": "LNG tanker and cargo ship struck by projectiles near Khor Fakkan",
+        "summary": "An LNG tanker and a cargo ship were each struck by an unidentified projectile near Khor Fakkan, UAE, on 22 December, according to UKMTO warnings 261-26 and 262-26. A fire on the LNG tanker was put out, and all crew on both ships are accounted for. The full extent of the damage is not yet known.",
+        "whyItMatters": "Strikes now reach gas carriers and the waters off the UAE coast, not only tankers in the strait. Every ship calling in the region needs a current threat picture for its own route.",
+        "sourceName": "SAFETY4SEA",
+        "sourceUrl": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan/"
       },
       {
         "theme": "Chokepoints and regions",
-        "region": "Off southern Iraq",
-        "date": "20 Dec 2026",
-        "headline": "Drone hits a tanker in a ship-to-ship transfer zone off Iraq",
-        "summary": "A drone struck the funnel of the tanker SHT2 on Sunday in a ship-to-ship transfer zone off southern Iraq, and debris fell on the tanker OPHELIA1 anchored nearby, according to the office of Iraq's commander-in-chief. No casualties were reported. UKMTO separately reported an attack that damaged a tanker 22.5 nautical miles south of Al Faw.",
-        "whyItMatters": "Transfer zones put cargo, ships and risk in one place. Knowing which vessels are alongside each other, and why, matters for both safety and compliance.",
-        "sourceName": "Insurance Journal",
-        "sourceUrl": "https://www.insurancejournal.com/news/international/2026/12/21/896639.htm"
+        "region": "Off Basra, Iraq",
+        "date": "22 to 23 Dec 2026",
+        "headline": "Drones hit more tankers near Iraq's oil export terminals",
+        "summary": "Iraqi authorities confirmed that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra on 23 December, with no casualties reported, a day after incidents involving the tankers Ophelia I and Trident 9. On 22 December the LNG carrier Al Shamal was also struck by an unidentified object in the Gulf, its owner confirmed, with no crew injured.",
+        "whyItMatters": "Iraq's southern terminals are among the Gulf's busiest loading points. Knowing which ships are waiting, loading or leaving there, and when, is now a safety question as much as a commercial one.",
+        "sourceName": "gCaptain",
+        "sourceUrl": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
       },
       {
-        "theme": "Piracy and armed robbery",
-        "region": "Somalia and Gulf of Aden",
-        "date": "21 Dec 2026",
-        "headline": "Piracy off Somalia has nearly quadrupled in a year",
-        "summary": "Danish Shipping counts 19 piracy-related incidents off Somalia from January to November 2026, against five in the whole of 2025. The threat remains below the 2009 to 2011 peak, when more than 200 attacks took place in the area each year. The tanker Asana, seized on 17 July 2026, is still held.",
-        "whyItMatters": "Pirates depend on finding the right target at the right moment. Early warning of suspicious craft near the shipping lanes is what keeps an approach from becoming a hijacking.",
-        "sourceName": "Cyprus Shipping News",
-        "sourceUrl": "https://cyprusshippingnews.com/2026/12/21/piracy-off-somalia-has-quadrupled-in-a-year"
-      },
-      {
-        "theme": "Policy and regulation",
+        "theme": "Dark fleet and sanctions",
         "region": "Global",
-        "date": "14 to 18 Dec 2026",
-        "headline": "IMO adopts standards for a backup to satellite navigation",
-        "summary": "The IMO Maritime Safety Committee, meeting in London from 14 to 18 December, adopted performance standards for a backup to satellite navigation that can help ships cope with jamming and spoofing. The Secretary-General said 15 ships were attacked in different regions during the meeting week. The committee also noted 52 reported piracy incidents in the first half of 2026, 60% fewer than a year earlier.",
-        "whyItMatters": "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.",
-        "sourceName": "All About Shipping",
-        "sourceUrl": "https://allaboutshipping.co.uk/2026/12/21/imo-addresses-maritime-threats-and-sets-next-steps-for-autonomous-shipping-rules"
+        "date": "23 Dec 2026",
+        "headline": "A fifth of the world's crude tanker capacity is now under sanctions",
+        "summary": "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.",
+        "whyItMatters": "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.",
+        "sourceName": "Splash247",
+        "sourceUrl": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
       }
     ]
   },
   "pastEditions": [
+    {
+      "number": 4,
+      "date": "22 December 2026",
+      "dayName": "Tuesday",
+      "coverage": "News published 21 December",
+      "briefTitle": "Fourteen ships struck in the Strait of Hormuz this month",
+      "briefText": "Attacks spread to the Gulf of Oman and a transfer zone off Iraq, and piracy off Somalia has nearly quadrupled this year. At the IMO, governments adopted standards for a backup to satellite navigation.",
+      "items": [
+        {
+          "theme": "Chokepoints and regions",
+          "region": "Strait of Hormuz and Gulf of Oman",
+          "date": "20 to 21 Dec 2026",
+          "headline": "Three more ships attacked as strikes in the Strait of Hormuz reach 14 this month",
+          "summary": "UKMTO reported three more attacks from Sunday: a tanker off Sohar, Oman, whose crew are all safe, a tanker in the Strait of Hormuz that caught fire before the blaze was put out, and a bulk carrier in the strait whose master reported a fire after a strike. The Joint Maritime Information Center counts 12 vessels confirmed struck in the strait since 1 December, 14 with Sunday's two incidents, and keeps the threat level at severe. None of the ships were named and no one has claimed responsibility.",
+          "whyItMatters": "At this pace, yesterday's picture of the strait is already out of date. Transit decisions need verified, current information on what is moving and where.",
+          "sourceName": "gCaptain",
+          "sourceUrl": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+        },
+        {
+          "theme": "Chokepoints and regions",
+          "region": "Off southern Iraq",
+          "date": "20 Dec 2026",
+          "headline": "Drone hits a tanker in a ship-to-ship transfer zone off Iraq",
+          "summary": "A drone struck the funnel of the tanker SHT2 on Sunday in a ship-to-ship transfer zone off southern Iraq, and debris fell on the tanker OPHELIA1 anchored nearby, according to the office of Iraq's commander-in-chief. No casualties were reported. UKMTO separately reported an attack that damaged a tanker 22.5 nautical miles south of Al Faw.",
+          "whyItMatters": "Transfer zones put cargo, ships and risk in one place. Knowing which vessels are alongside each other, and why, matters for both safety and compliance.",
+          "sourceName": "Insurance Journal",
+          "sourceUrl": "https://www.insurancejournal.com/news/international/2026/12/21/896639.htm"
+        },
+        {
+          "theme": "Piracy and armed robbery",
+          "region": "Somalia and Gulf of Aden",
+          "date": "21 Dec 2026",
+          "headline": "Piracy off Somalia has nearly quadrupled in a year",
+          "summary": "Danish Shipping counts 19 piracy-related incidents off Somalia from January to November 2026, against five in the whole of 2025. The threat remains below the 2009 to 2011 peak, when more than 200 attacks took place in the area each year. The tanker Asana, seized on 17 July 2026, is still held.",
+          "whyItMatters": "Pirates depend on finding the right target at the right moment. Early warning of suspicious craft near the shipping lanes is what keeps an approach from becoming a hijacking.",
+          "sourceName": "Cyprus Shipping News",
+          "sourceUrl": "https://cyprusshippingnews.com/2026/12/21/piracy-off-somalia-has-quadrupled-in-a-year"
+        },
+        {
+          "theme": "Policy and regulation",
+          "region": "Global",
+          "date": "14 to 18 Dec 2026",
+          "headline": "IMO adopts standards for a backup to satellite navigation",
+          "summary": "The IMO Maritime Safety Committee, meeting in London from 14 to 18 December, adopted performance standards for a backup to satellite navigation that can help ships cope with jamming and spoofing. The Secretary-General said 15 ships were attacked in different regions during the meeting week. The committee also noted 52 reported piracy incidents in the first half of 2026, 60% fewer than a year earlier.",
+          "whyItMatters": "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.",
+          "sourceName": "All About Shipping",
+          "sourceUrl": "https://allaboutshipping.co.uk/2026/12/21/imo-addresses-maritime-threats-and-sets-next-steps-for-autonomous-shipping-rules"
+        }
+      ]
+    },
     {
       "number": 3,
       "date": "21 December 2026",
@@ -255,7 +295,25 @@
       "14 to 18 Dec 2026": "14 au 18 déc. 2026",
       "IMO adopts standards for a backup to satellite navigation": "L’OMI adopte des normes pour un système de secours à la navigation par satellite",
       "The IMO Maritime Safety Committee, meeting in London from 14 to 18 December, adopted performance standards for a backup to satellite navigation that can help ships cope with jamming and spoofing. The Secretary-General said 15 ships were attacked in different regions during the meeting week. The committee also noted 52 reported piracy incidents in the first half of 2026, 60% fewer than a year earlier.": "Le Comité de la sécurité maritime de l’OMI, réuni à Londres du 14 au 18 décembre, a adopté des normes de performance pour un système de secours à la navigation par satellite, qui peut aider les navires face au brouillage et au leurrage. Le Secrétaire général a indiqué que 15 navires avaient été attaqués dans différentes régions pendant la semaine de la réunion. Le comité a aussi relevé 52 incidents de piraterie signalés au premier semestre 2026, 60 % de moins qu’un an plus tôt.",
-      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "Les régulateurs traitent désormais les interférences avec la navigation par satellite comme un risque permanent. Une position déclarée doit être vérifiée de façon indépendante, et les moyens de le faire deviennent la norme."
+      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "Les régulateurs traitent désormais les interférences avec la navigation par satellite comme un risque permanent. Une position déclarée doit être vérifiée de façon indépendante, et les moyens de le faire deviennent la norme.",
+      "24 December 2026": "24 décembre 2026",
+      "News published 22 to 23 December": "Actualités publiées du 22 au 23 décembre",
+      "Strikes reach gas carriers as sanctions cover a fifth of crude tankers": "Les frappes atteignent les méthaniers et les sanctions couvrent un cinquième des pétroliers de brut",
+      "LNG carriers were hit near Khor Fakkan and in the Gulf, and drones struck more tankers near Iraq's oil terminals. New research shows that one crude tanker in five is now under sanctions.": "Des méthaniers ont été touchés près de Khor Fakkan et dans le Golfe, et des drones ont frappé d’autres pétroliers près des terminaux pétroliers irakiens. De nouvelles recherches montrent qu’un pétrolier de brut sur cinq est désormais sous sanctions.",
+      "Off the UAE": "Au large des Émirats arabes unis",
+      "22 Dec 2026": "22 déc. 2026",
+      "LNG tanker and cargo ship struck by projectiles near Khor Fakkan": "Un méthanier et un cargo touchés par des projectiles près de Khor Fakkan",
+      "An LNG tanker and a cargo ship were each struck by an unidentified projectile near Khor Fakkan, UAE, on 22 December, according to UKMTO warnings 261-26 and 262-26. A fire on the LNG tanker was put out, and all crew on both ships are accounted for. The full extent of the damage is not yet known.": "Un méthanier et un cargo ont chacun été touchés par un projectile non identifié près de Khor Fakkan, aux Émirats arabes unis, le 22 décembre, selon les avis 261-26 et 262-26 de l’UKMTO. Un incendie à bord du méthanier a été éteint, et tous les membres d’équipage des deux navires sont sains et saufs. L’étendue exacte des dégâts n’est pas encore connue.",
+      "Strikes now reach gas carriers and the waters off the UAE coast, not only tankers in the strait. Every ship calling in the region needs a current threat picture for its own route.": "Les frappes touchent désormais les méthaniers et les eaux au large des Émirats, et plus seulement les pétroliers dans le détroit. Chaque navire faisant escale dans la région a besoin d’une image actuelle de la menace sur sa propre route.",
+      "Off Basra, Iraq": "Au large de Bassora, en Irak",
+      "22 to 23 Dec 2026": "22 au 23 déc. 2026",
+      "Drones hit more tankers near Iraq's oil export terminals": "Des drones frappent d’autres pétroliers près des terminaux d’exportation irakiens",
+      "Iraqi authorities confirmed that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra on 23 December, with no casualties reported, a day after incidents involving the tankers Ophelia I and Trident 9. On 22 December the LNG carrier Al Shamal was also struck by an unidentified object in the Gulf, its owner confirmed, with no crew injured.": "Les autorités irakiennes ont confirmé que les pétroliers Flora et Wildebeest avaient été touchés par des drones dans les eaux irakiennes au sud de Bassora le 23 décembre, sans victime signalée, au lendemain d’incidents impliquant les pétroliers Ophelia I et Trident 9. Le 22 décembre, le méthanier Al Shamal a également été touché par un objet non identifié dans le Golfe, a confirmé son propriétaire, sans blessé parmi l’équipage.",
+      "Iraq's southern terminals are among the Gulf's busiest loading points. Knowing which ships are waiting, loading or leaving there, and when, is now a safety question as much as a commercial one.": "Les terminaux du sud de l’Irak comptent parmi les points de chargement les plus actifs du Golfe. Savoir quels navires y attendent, y chargent ou en partent, et quand, relève désormais autant de la sécurité que du commerce.",
+      "23 Dec 2026": "23 déc. 2026",
+      "A fifth of the world's crude tanker capacity is now under sanctions": "Un cinquième de la capacité mondiale des pétroliers de brut est désormais sous sanctions",
+      "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "La dernière évaluation de Clarksons Research estime que 5 % du tonnage mondial de la flotte marchande fait l’objet d’inscriptions individuelles sur des listes de sanctions, et quatre fois cette part pour la capacité des pétroliers de brut. Clarksons a aussi recensé près de 500 navires attaqués et endommagés dans le monde cette année, soit environ 1 % du tonnage mondial.",
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Quand un pétrolier de brut sur cinq est sous sanctions, savoir exactement à quel navire on a affaire, et qui se tient derrière, fait partie de chaque décision d’affrètement, de cargaison et d’assurance."
     },
     "de": {
       "22 December 2026": "22. Dezember 2026",
@@ -280,7 +338,25 @@
       "14 to 18 Dec 2026": "14. bis 18. Dez. 2026",
       "IMO adopts standards for a backup to satellite navigation": "IMO verabschiedet Normen für ein Ersatzsystem zur Satellitennavigation",
       "The IMO Maritime Safety Committee, meeting in London from 14 to 18 December, adopted performance standards for a backup to satellite navigation that can help ships cope with jamming and spoofing. The Secretary-General said 15 ships were attacked in different regions during the meeting week. The committee also noted 52 reported piracy incidents in the first half of 2026, 60% fewer than a year earlier.": "Der Schiffssicherheitsausschuss der IMO, der vom 14. bis 18. Dezember in London tagte, verabschiedete Leistungsnormen für ein Ersatzsystem zur Satellitennavigation, das Schiffen bei Störsendern und Spoofing helfen kann. Der Generalsekretär sagte, in der Sitzungswoche seien in verschiedenen Regionen 15 Schiffe angegriffen worden. Der Ausschuss verzeichnete zudem 52 gemeldete Piraterievorfälle im ersten Halbjahr 2026, 60 % weniger als ein Jahr zuvor.",
-      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "Regulierer behandeln Störungen der Satellitennavigation inzwischen als Dauerrisiko. Eine gemeldete Position braucht eine unabhängige Prüfung, und die Mittel dafür werden zum Standard."
+      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "Regulierer behandeln Störungen der Satellitennavigation inzwischen als Dauerrisiko. Eine gemeldete Position braucht eine unabhängige Prüfung, und die Mittel dafür werden zum Standard.",
+      "24 December 2026": "24. Dezember 2026",
+      "News published 22 to 23 December": "Meldungen vom 22. bis 23. Dezember",
+      "Strikes reach gas carriers as sanctions cover a fifth of crude tankers": "Angriffe treffen Gastanker, und Sanktionen erfassen ein Fünftel der Rohöltanker",
+      "LNG carriers were hit near Khor Fakkan and in the Gulf, and drones struck more tankers near Iraq's oil terminals. New research shows that one crude tanker in five is now under sanctions.": "LNG-Tanker wurden nahe Khor Fakkan und im Golf getroffen, und Drohnen trafen weitere Tanker nahe den irakischen Ölterminals. Neue Untersuchungen zeigen, dass inzwischen jeder fünfte Rohöltanker unter Sanktionen steht.",
+      "Off the UAE": "Vor den VAE",
+      "22 Dec 2026": "22. Dez. 2026",
+      "LNG tanker and cargo ship struck by projectiles near Khor Fakkan": "LNG-Tanker und Frachter nahe Khor Fakkan von Geschossen getroffen",
+      "An LNG tanker and a cargo ship were each struck by an unidentified projectile near Khor Fakkan, UAE, on 22 December, according to UKMTO warnings 261-26 and 262-26. A fire on the LNG tanker was put out, and all crew on both ships are accounted for. The full extent of the damage is not yet known.": "Ein LNG-Tanker und ein Frachter wurden am 22. Dezember nahe Khor Fakkan in den VAE jeweils von einem nicht identifizierten Geschoss getroffen, so die UKMTO-Warnungen 261-26 und 262-26. Ein Brand auf dem LNG-Tanker wurde gelöscht, und die gesamte Besatzung beider Schiffe ist wohlauf. Das genaue Ausmaß der Schäden ist noch nicht bekannt.",
+      "Strikes now reach gas carriers and the waters off the UAE coast, not only tankers in the strait. Every ship calling in the region needs a current threat picture for its own route.": "Die Angriffe treffen nun auch Gastanker und die Gewässer vor der Küste der VAE, nicht nur Tanker in der Meerenge. Jedes Schiff, das die Region anläuft, braucht ein aktuelles Lagebild für seine eigene Route.",
+      "Off Basra, Iraq": "Vor Basra, Irak",
+      "22 to 23 Dec 2026": "22. bis 23. Dez. 2026",
+      "Drones hit more tankers near Iraq's oil export terminals": "Drohnen treffen weitere Tanker nahe den irakischen Ölexportterminals",
+      "Iraqi authorities confirmed that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra on 23 December, with no casualties reported, a day after incidents involving the tankers Ophelia I and Trident 9. On 22 December the LNG carrier Al Shamal was also struck by an unidentified object in the Gulf, its owner confirmed, with no crew injured.": "Die irakischen Behörden bestätigten, dass die Tanker Flora und Wildebeest am 23. Dezember in irakischen Gewässern südlich von Basra von Drohnen getroffen wurden, ohne gemeldete Opfer, einen Tag nach Vorfällen mit den Tankern Ophelia I und Trident 9. Am 22. Dezember wurde zudem der LNG-Tanker Al Shamal im Golf von einem nicht identifizierten Objekt getroffen, wie sein Eigner bestätigte; die Besatzung blieb unverletzt.",
+      "Iraq's southern terminals are among the Gulf's busiest loading points. Knowing which ships are waiting, loading or leaving there, and when, is now a safety question as much as a commercial one.": "Die südirakischen Terminals gehören zu den meistgenutzten Ladepunkten im Golf. Zu wissen, welche Schiffe dort warten, laden oder auslaufen, und wann, ist heute ebenso eine Sicherheits- wie eine Geschäftsfrage.",
+      "23 Dec 2026": "23. Dez. 2026",
+      "A fifth of the world's crude tanker capacity is now under sanctions": "Ein Fünftel der weltweiten Rohöltankerkapazität steht nun unter Sanktionen",
+      "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "Die jüngste Einschätzung von Clarksons Research sieht 5 % der weltweiten Schiffstonnage auf individuellen Sanktionslisten, bei der Rohöltankerkapazität das Vierfache dieses Anteils. Clarksons verzeichnete in diesem Jahr zudem fast 500 weltweit angegriffene und beschädigte Schiffe, etwa 1 % der weltweiten Tonnage.",
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Wenn jeder fünfte Rohöltanker unter Sanktionen steht, gehört das genaue Wissen, mit welchem Schiff man es zu tun hat und wer dahintersteht, zu jeder Charter-, Ladungs- und Versicherungsentscheidung."
     },
     "lb": {
       "22 December 2026": "22. Dezember 2026",
@@ -305,7 +381,25 @@
       "14 to 18 Dec 2026": "14. bis 18. Dez. 2026",
       "IMO adopts standards for a backup to satellite navigation": "D’IMO hëlt Normen fir e Reservesystem zur Satellittennavigatioun un",
       "The IMO Maritime Safety Committee, meeting in London from 14 to 18 December, adopted performance standards for a backup to satellite navigation that can help ships cope with jamming and spoofing. The Secretary-General said 15 ships were attacked in different regions during the meeting week. The committee also noted 52 reported piracy incidents in the first half of 2026, 60% fewer than a year earlier.": "De Comité fir maritim Sécherheet vun der IMO, deen vum 14. bis den 18. Dezember zu London getagt huet, huet Leeschtungsnormen fir e Reservesystem zur Satellittennavigatioun ugeholl, dat de Schëffer bei Stéierungen a Spoofing hëllefe kann. De Generalsekretär sot, an der Sëtzungswoch wieren a verschiddene Regiounen 15 Schëffer attackéiert ginn. De Comité huet och 52 gemellt Piraterievirfäll am éischte Semester 2026 notéiert, 60 % manner wéi e Joer virdrun.",
-      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "Reguléierer behandelen Stéierunge vun der Satellittennavigatioun elo als permanent Risiko. Eng gemellt Positioun brauch eng onofhängeg Kontroll, an d’Mëttel dofir ginn de Standard."
+      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "Reguléierer behandelen Stéierunge vun der Satellittennavigatioun elo als permanent Risiko. Eng gemellt Positioun brauch eng onofhängeg Kontroll, an d’Mëttel dofir ginn de Standard.",
+      "24 December 2026": "24. Dezember 2026",
+      "News published 22 to 23 December": "Noriichte vum 22. bis den 23. Dezember",
+      "Strikes reach gas carriers as sanctions cover a fifth of crude tankers": "D’Attacken treffe Gastanker, an d’Sanktiounen erfaassen e Fënneftel vun de Rouéileltanker",
+      "LNG carriers were hit near Khor Fakkan and in the Gulf, and drones struck more tankers near Iraq's oil terminals. New research shows that one crude tanker in five is now under sanctions.": "LNG-Tanker goufen no bei Khor Fakkan an am Golf getraff, an Dronen hunn weider Tanker no bei den irakeschen Uelegterminalen getraff. Nei Recherchen weisen, datt elo all fënneften Rouéileltanker ënner Sanktioune steet.",
+      "Off the UAE": "Virun de VAE",
+      "22 Dec 2026": "22. Dez. 2026",
+      "LNG tanker and cargo ship struck by projectiles near Khor Fakkan": "En LNG-Tanker an e Frachtschëff no bei Khor Fakkan vu Projektiler getraff",
+      "An LNG tanker and a cargo ship were each struck by an unidentified projectile near Khor Fakkan, UAE, on 22 December, according to UKMTO warnings 261-26 and 262-26. A fire on the LNG tanker was put out, and all crew on both ships are accounted for. The full extent of the damage is not yet known.": "En LNG-Tanker an e Frachtschëff goufen den 22. Dezember no bei Khor Fakkan an de VAE all vun engem net identifizéierte Projektil getraff, esou d’UKMTO-Warnungen 261-26 an 262-26. E Brand op dem LNG-Tanker gouf geläscht, an déi ganz Crew vu béide Schëffer ass a Sécherheet. De genaue Schued ass nach net bekannt.",
+      "Strikes now reach gas carriers and the waters off the UAE coast, not only tankers in the strait. Every ship calling in the region needs a current threat picture for its own route.": "D’Attacken treffen elo och Gastanker an d’Gewässer virun der Küst vun de VAE, net nëmmen Tanker an der Mieresstrooss. All Schëff, dat d’Regioun ufiert, brauch en aktuellt Bild vun der Gefor fir seng eege Route.",
+      "Off Basra, Iraq": "Virun Basra, Irak",
+      "22 to 23 Dec 2026": "22. bis 23. Dez. 2026",
+      "Drones hit more tankers near Iraq's oil export terminals": "Dronen treffen weider Tanker no bei den irakeschen Uelegexportterminalen",
+      "Iraqi authorities confirmed that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra on 23 December, with no casualties reported, a day after incidents involving the tankers Ophelia I and Trident 9. On 22 December the LNG carrier Al Shamal was also struck by an unidentified object in the Gulf, its owner confirmed, with no crew injured.": "D’irakesch Autoritéiten hu bestätegt, datt d’Tanker Flora a Wildebeest den 23. Dezember an irakesche Gewässer südlech vu Basra vun Dronen getraff goufen, ouni gemellt Affer, een Dag no Virfäll mat den Tanker Ophelia I an Trident 9. Den 22. Dezember gouf ausserdeem de LNG-Tanker Al Shamal am Golf vun engem net identifizéierten Objet getraff, wéi säi Besëtzer bestätegt huet; d’Crew blouf onverletzt.",
+      "Iraq's southern terminals are among the Gulf's busiest loading points. Knowing which ships are waiting, loading or leaving there, and when, is now a safety question as much as a commercial one.": "D’Terminalen am Süde vum Irak gehéieren zu de meescht benotzte Luedpunkten am Golf. Ze wëssen, wéi eng Schëffer do waarden, lueden oder fortfueren, a wéini, ass elo esou vill eng Fro vu Sécherheet wéi vu Geschäft.",
+      "23 Dec 2026": "23. Dez. 2026",
+      "A fifth of the world's crude tanker capacity is now under sanctions": "E Fënneftel vun der weltwäiter Rouéileltankerkapazitéit steet elo ënner Sanktiounen",
+      "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "Déi lescht Aschätzung vu Clarksons Research gesäit 5 % vun der weltwäiter Schëffstonnage op individuelle Sanktiounslëschten, bei der Rouéileltankerkapazitéit véiermol esou vill. Clarksons huet dëst Joer och bal 500 weltwäit attackéiert a beschiedegt Schëffer gezielt, ongeféier 1 % vun der weltwäiter Tonnage.",
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Wann all fënneften Rouéileltanker ënner Sanktioune steet, gehéiert d’genaut Wëssen, mat wéi engem Schëff een ze dinn huet a wien dohannert steet, zu all Charter-, Luedungs- a Versécherungsdecisioun."
     },
     "ar": {
       "22 December 2026": "22 ديسمبر 2026",
@@ -330,7 +424,25 @@
       "14 to 18 Dec 2026": "14 إلى 18 ديسمبر 2026",
       "IMO adopts standards for a backup to satellite navigation": "المنظمة البحرية الدولية تعتمد معايير لنظام احتياطي للملاحة عبر الأقمار الصناعية",
       "The IMO Maritime Safety Committee, meeting in London from 14 to 18 December, adopted performance standards for a backup to satellite navigation that can help ships cope with jamming and spoofing. The Secretary-General said 15 ships were attacked in different regions during the meeting week. The committee also noted 52 reported piracy incidents in the first half of 2026, 60% fewer than a year earlier.": "اعتمدت لجنة السلامة البحرية التابعة للمنظمة البحرية الدولية، التي اجتمعت في لندن من 14 إلى 18 ديسمبر، معايير أداء لنظام احتياطي للملاحة عبر الأقمار الصناعية يمكن أن يساعد السفن على مواجهة التشويش والانتحال. وقال الأمين العام إن 15 سفينة تعرضت لهجمات في مناطق مختلفة خلال أسبوع الاجتماع. كما رصدت اللجنة 52 حادث قرصنة مُبلَّغًا عنه في النصف الأول من 2026، أي أقل بنسبة 60% مما كان عليه قبل عام.",
-      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "باتت الجهات التنظيمية تتعامل مع التداخل في الملاحة عبر الأقمار الصناعية بوصفه خطرًا دائمًا. فالموقع المُبلَّغ عنه يحتاج إلى تحقق مستقل، ووسائل هذا التحقق أصبحت معيارًا."
+      "Regulators now treat interference with satellite navigation as a standing risk. A reported position needs an independent check, and the means to provide one are becoming standard.": "باتت الجهات التنظيمية تتعامل مع التداخل في الملاحة عبر الأقمار الصناعية بوصفه خطرًا دائمًا. فالموقع المُبلَّغ عنه يحتاج إلى تحقق مستقل، ووسائل هذا التحقق أصبحت معيارًا.",
+      "24 December 2026": "24 ديسمبر 2026",
+      "News published 22 to 23 December": "أخبار نُشرت من 22 إلى 23 ديسمبر",
+      "Strikes reach gas carriers as sanctions cover a fifth of crude tankers": "الضربات تطال ناقلات الغاز والعقوبات تشمل خُمس ناقلات النفط الخام",
+      "LNG carriers were hit near Khor Fakkan and in the Gulf, and drones struck more tankers near Iraq's oil terminals. New research shows that one crude tanker in five is now under sanctions.": "أُصيبت ناقلات للغاز الطبيعي المسال قرب خورفكان وفي الخليج، وضربت طائرات مسيّرة مزيدًا من الناقلات قرب محطات النفط العراقية. وتُظهر أبحاث جديدة أن ناقلة نفط خام من كل خمس باتت خاضعة للعقوبات.",
+      "Off the UAE": "قبالة الإمارات",
+      "22 Dec 2026": "22 ديسمبر 2026",
+      "LNG tanker and cargo ship struck by projectiles near Khor Fakkan": "إصابة ناقلة غاز طبيعي مسال وسفينة شحن بمقذوفات قرب خورفكان",
+      "An LNG tanker and a cargo ship were each struck by an unidentified projectile near Khor Fakkan, UAE, on 22 December, according to UKMTO warnings 261-26 and 262-26. A fire on the LNG tanker was put out, and all crew on both ships are accounted for. The full extent of the damage is not yet known.": "أُصيبت ناقلة غاز طبيعي مسال وسفينة شحن، كلٌّ منهما بمقذوف مجهول، قرب خورفكان في الإمارات في 22 ديسمبر، بحسب تحذيرَي UKMTO رقم 261-26 و262-26. وأُخمد حريق على متن ناقلة الغاز، وجميع أفراد طاقمَي السفينتين بأمان. ولم يُعرف بعد الحجم الكامل للأضرار.",
+      "Strikes now reach gas carriers and the waters off the UAE coast, not only tankers in the strait. Every ship calling in the region needs a current threat picture for its own route.": "باتت الضربات تطال ناقلات الغاز والمياه قبالة سواحل الإمارات، لا الناقلات في المضيق فحسب. وكل سفينة تتوجه إلى المنطقة تحتاج إلى صورة حديثة للتهديد على مسارها هي.",
+      "Off Basra, Iraq": "قبالة البصرة، العراق",
+      "22 to 23 Dec 2026": "22 إلى 23 ديسمبر 2026",
+      "Drones hit more tankers near Iraq's oil export terminals": "طائرات مسيّرة تصيب مزيدًا من الناقلات قرب محطات تصدير النفط العراقية",
+      "Iraqi authorities confirmed that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra on 23 December, with no casualties reported, a day after incidents involving the tankers Ophelia I and Trident 9. On 22 December the LNG carrier Al Shamal was also struck by an unidentified object in the Gulf, its owner confirmed, with no crew injured.": "أكدت السلطات العراقية أن الناقلتين Flora وWildebeest أُصيبتا بطائرات مسيّرة في المياه العراقية جنوب البصرة في 23 ديسمبر، من دون الإبلاغ عن إصابات، وذلك بعد يوم من حوادث شملت الناقلتين Ophelia I وTrident 9. وفي 22 ديسمبر أُصيبت أيضًا ناقلة الغاز الطبيعي المسال Al Shamal بجسم مجهول في الخليج، بحسب ما أكده مالكها، من دون إصابات بين أفراد الطاقم.",
+      "Iraq's southern terminals are among the Gulf's busiest loading points. Knowing which ships are waiting, loading or leaving there, and when, is now a safety question as much as a commercial one.": "تُعد محطات جنوب العراق من أكثر نقاط التحميل نشاطًا في الخليج. ومعرفة السفن التي تنتظر هناك أو تُحمَّل أو تغادر، ومتى، أصبحت مسألة سلامة بقدر ما هي مسألة تجارية.",
+      "23 Dec 2026": "23 ديسمبر 2026",
+      "A fifth of the world's crude tanker capacity is now under sanctions": "خُمس السعة العالمية لناقلات النفط الخام بات خاضعًا للعقوبات",
+      "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "يقدّر أحدث تقييم لـ Clarksons Research أن 5% من الحمولة العالمية للسفن مدرجة بشكل فردي على قوائم العقوبات، وأن النسبة تبلغ أربعة أضعاف ذلك في سعة ناقلات النفط الخام. كما سجّلت Clarksons نحو 500 سفينة تعرضت لهجمات وأضرار حول العالم هذا العام، أي نحو 1% من الحمولة العالمية.",
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "حين تكون ناقلة نفط خام من كل خمس خاضعة للعقوبات، تصبح معرفة السفينة التي تتعامل معها بدقة، ومن يقف وراءها، جزءًا من كل قرار استئجار وشحن وتأمين."
     }
   }
 }
