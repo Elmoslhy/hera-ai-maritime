@@ -1,45 +1,85 @@
 {
   "currentEdition": {
-    "number": 5,
-    "date": "24 December 2026",
-    "dayName": "Thursday",
-    "coverage": "News published 22 to 23 December",
-    "briefTitle": "Strikes reach gas carriers as sanctions cover a fifth of crude tankers",
-    "briefText": "LNG carriers were hit near Khor Fakkan and in the Gulf, and drones struck more tankers near Iraq's oil terminals. New research shows that one crude tanker in five is now under sanctions.",
+    "number": 6,
+    "date": "25 December 2026",
+    "dayName": "Friday",
+    "coverage": "News published 18 to 24 December",
+    "briefTitle": "Attacks reach the anchorages off Oman as Europe moves from detentions to trials",
+    "briefText": "Tankers waiting at anchor off Sohar and Shinas were hit, with casualties reported. In London, the master of the tanker Smyrtos faces trial for breaking sanctions, and Germany plans to make sailing without a valid flag a crime.",
     "items": [
       {
         "theme": "Chokepoints and regions",
-        "region": "Off the UAE",
-        "date": "22 Dec 2026",
-        "headline": "LNG tanker and cargo ship struck by projectiles near Khor Fakkan",
-        "summary": "An LNG tanker and a cargo ship were each struck by an unidentified projectile near Khor Fakkan, UAE, on 22 December, according to UKMTO warnings 261-26 and 262-26. A fire on the LNG tanker was put out, and all crew on both ships are accounted for. The full extent of the damage is not yet known.",
-        "whyItMatters": "Strikes now reach gas carriers and the waters off the UAE coast, not only tankers in the strait. Every ship calling in the region needs a current threat picture for its own route.",
-        "sourceName": "SAFETY4SEA",
-        "sourceUrl": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan/"
-      },
-      {
-        "theme": "Chokepoints and regions",
-        "region": "Off Basra, Iraq",
-        "date": "22 to 23 Dec 2026",
-        "headline": "Drones hit more tankers near Iraq's oil export terminals",
-        "summary": "Iraqi authorities confirmed that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra on 23 December, with no casualties reported, a day after incidents involving the tankers Ophelia I and Trident 9. On 22 December the LNG carrier Al Shamal was also struck by an unidentified object in the Gulf, its owner confirmed, with no crew injured.",
-        "whyItMatters": "Iraq's southern terminals are among the Gulf's busiest loading points. Knowing which ships are waiting, loading or leaving there, and when, is now a safety question as much as a commercial one.",
-        "sourceName": "gCaptain",
-        "sourceUrl": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
+        "region": "Gulf of Oman",
+        "date": "24 Dec 2026",
+        "headline": "Tankers at anchor off Oman hit by projectiles, with casualties reported",
+        "summary": "UKMTO reported that a tanker at anchor 22 nautical miles north of Sohar, Oman, was struck by an unidentified projectile on 24 December, with casualties whose number has not been disclosed (warning 268-26). Earlier the same day a projectile near Shinas hit a tug attached to a tanker, and all crew were reported safe (warning 267-26). Later, a tanker about 19 nautical miles northeast of Khasab reported an attack, with its crew safe.",
+        "whyItMatters": "Ships waiting at anchor are now targets too. Where to anchor and how long to wait have become part of the security plan for any call in the region.",
+        "sourceName": "Gulf News",
+        "sourceUrl": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
       },
       {
         "theme": "Dark fleet and sanctions",
-        "region": "Global",
-        "date": "23 Dec 2026",
-        "headline": "A fifth of the world's crude tanker capacity is now under sanctions",
-        "summary": "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.",
-        "whyItMatters": "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.",
+        "region": "United Kingdom",
+        "date": "24 Dec 2026",
+        "headline": "Master of the detained tanker Smyrtos to stand trial in London",
+        "summary": "The master of the sanctioned tanker Smyrtos is due to stand trial in London early next year for violating sanctions on Russia, and faces a possible 10-year prison sentence. British forces seized the ship in the English Channel on 14 June, and the UK Ministry of Defence said it was falsely flying the Cameroon flag. It had left the Russian port of Ust-Luga nine days earlier with 100,000 tons of crude oil.",
+        "whyItMatters": "A criminal trial tests evidence harder than a sanctions listing does. Voyage history, flag status and cargo have to be documented well enough to stand up in court.",
+        "sourceName": "RFE/RL",
+        "sourceUrl": "https://rferl.org/a/russia-shadow-fleet-smyrtos-captain-court-trial-sanctions/33923407.html"
+      },
+      {
+        "theme": "Policy and regulation",
+        "region": "Germany",
+        "date": "18 Dec 2026",
+        "headline": "Germany plans to make sailing without a valid flag a criminal offence",
+        "summary": "Germany's interior minister said boardings could become part of a tougher approach to vessels that refuse to cooperate with European authorities. Germany has already turned ships away over doubtful flag status, documents and insurance, and plans to tighten its maritime law, including making sailing without a valid flag a criminal offence. European countries have seized more than a dozen suspected shadow fleet tankers since the start of the year.",
+        "whyItMatters": "If sailing without a valid flag becomes a crime, proving a ship's real flag status quickly becomes the first step of every intervention.",
         "sourceName": "Splash247",
-        "sourceUrl": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
+        "sourceUrl": "https://splash247.com/germany-threatens-shadow-fleet-boardings/"
       }
     ]
   },
   "pastEditions": [
+    {
+      "number": 5,
+      "date": "24 December 2026",
+      "dayName": "Thursday",
+      "coverage": "News published 22 to 23 December",
+      "briefTitle": "Strikes reach gas carriers as sanctions cover a fifth of crude tankers",
+      "briefText": "LNG carriers were hit near Khor Fakkan and in the Gulf, and drones struck more tankers near Iraq's oil terminals. New research shows that one crude tanker in five is now under sanctions.",
+      "items": [
+        {
+          "theme": "Chokepoints and regions",
+          "region": "Off the UAE",
+          "date": "22 Dec 2026",
+          "headline": "LNG tanker and cargo ship struck by projectiles near Khor Fakkan",
+          "summary": "An LNG tanker and a cargo ship were each struck by an unidentified projectile near Khor Fakkan, UAE, on 22 December, according to UKMTO warnings 261-26 and 262-26. A fire on the LNG tanker was put out, and all crew on both ships are accounted for. The full extent of the damage is not yet known.",
+          "whyItMatters": "Strikes now reach gas carriers and the waters off the UAE coast, not only tankers in the strait. Every ship calling in the region needs a current threat picture for its own route.",
+          "sourceName": "SAFETY4SEA",
+          "sourceUrl": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan/"
+        },
+        {
+          "theme": "Chokepoints and regions",
+          "region": "Off Basra, Iraq",
+          "date": "22 to 23 Dec 2026",
+          "headline": "Drones hit more tankers near Iraq's oil export terminals",
+          "summary": "Iraqi authorities confirmed that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra on 23 December, with no casualties reported, a day after incidents involving the tankers Ophelia I and Trident 9. On 22 December the LNG carrier Al Shamal was also struck by an unidentified object in the Gulf, its owner confirmed, with no crew injured.",
+          "whyItMatters": "Iraq's southern terminals are among the Gulf's busiest loading points. Knowing which ships are waiting, loading or leaving there, and when, is now a safety question as much as a commercial one.",
+          "sourceName": "gCaptain",
+          "sourceUrl": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
+        },
+        {
+          "theme": "Dark fleet and sanctions",
+          "region": "Global",
+          "date": "23 Dec 2026",
+          "headline": "A fifth of the world's crude tanker capacity is now under sanctions",
+          "summary": "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.",
+          "whyItMatters": "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.",
+          "sourceName": "Splash247",
+          "sourceUrl": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
+        }
+      ]
+    },
     {
       "number": 4,
       "date": "22 December 2026",
@@ -313,7 +353,25 @@
       "23 Dec 2026": "23 déc. 2026",
       "A fifth of the world's crude tanker capacity is now under sanctions": "Un cinquième de la capacité mondiale des pétroliers de brut est désormais sous sanctions",
       "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "La dernière évaluation de Clarksons Research estime que 5 % du tonnage mondial de la flotte marchande fait l’objet d’inscriptions individuelles sur des listes de sanctions, et quatre fois cette part pour la capacité des pétroliers de brut. Clarksons a aussi recensé près de 500 navires attaqués et endommagés dans le monde cette année, soit environ 1 % du tonnage mondial.",
-      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Quand un pétrolier de brut sur cinq est sous sanctions, savoir exactement à quel navire on a affaire, et qui se tient derrière, fait partie de chaque décision d’affrètement, de cargaison et d’assurance."
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Quand un pétrolier de brut sur cinq est sous sanctions, savoir exactement à quel navire on a affaire, et qui se tient derrière, fait partie de chaque décision d’affrètement, de cargaison et d’assurance.",
+      "25 December 2026": "25 décembre 2026",
+      "News published 18 to 24 December": "Actualités publiées du 18 au 24 décembre",
+      "Attacks reach the anchorages off Oman as Europe moves from detentions to trials": "Les attaques atteignent les mouillages au large d’Oman, et l’Europe passe des immobilisations aux procès",
+      "Tankers waiting at anchor off Sohar and Shinas were hit, with casualties reported. In London, the master of the tanker Smyrtos faces trial for breaking sanctions, and Germany plans to make sailing without a valid flag a crime.": "Des pétroliers au mouillage au large de Sohar et de Shinas ont été touchés, et des victimes sont signalées. À Londres, le capitaine du pétrolier Smyrtos doit être jugé pour violation des sanctions, et l’Allemagne prévoit de faire de la navigation sans pavillon valide un délit.",
+      "Gulf of Oman": "Golfe d’Oman",
+      "24 Dec 2026": "24 déc. 2026",
+      "Tankers at anchor off Oman hit by projectiles, with casualties reported": "Des pétroliers au mouillage au large d’Oman touchés par des projectiles, des victimes signalées",
+      "UKMTO reported that a tanker at anchor 22 nautical miles north of Sohar, Oman, was struck by an unidentified projectile on 24 December, with casualties whose number has not been disclosed (warning 268-26). Earlier the same day a projectile near Shinas hit a tug attached to a tanker, and all crew were reported safe (warning 267-26). Later, a tanker about 19 nautical miles northeast of Khasab reported an attack, with its crew safe.": "L’UKMTO a signalé qu’un pétrolier au mouillage à 22 milles nautiques au nord de Sohar, à Oman, avait été touché par un projectile non identifié le 24 décembre, avec des victimes dont le nombre n’a pas été communiqué (avis 268-26). Plus tôt le même jour, un projectile près de Shinas a touché un remorqueur amarré à un pétrolier, et tout l’équipage a été déclaré sain et sauf (avis 267-26). Plus tard, un pétrolier à environ 19 milles nautiques au nord-est de Khasab a signalé une attaque, son équipage étant sain et sauf.",
+      "Ships waiting at anchor are now targets too. Where to anchor and how long to wait have become part of the security plan for any call in the region.": "Les navires en attente au mouillage sont désormais eux aussi des cibles. Le choix du mouillage et la durée d’attente font maintenant partie du plan de sûreté de toute escale dans la région.",
+      "United Kingdom": "Royaume-Uni",
+      "Master of the detained tanker Smyrtos to stand trial in London": "Le capitaine du pétrolier immobilisé Smyrtos sera jugé à Londres",
+      "The master of the sanctioned tanker Smyrtos is due to stand trial in London early next year for violating sanctions on Russia, and faces a possible 10-year prison sentence. British forces seized the ship in the English Channel on 14 June, and the UK Ministry of Defence said it was falsely flying the Cameroon flag. It had left the Russian port of Ust-Luga nine days earlier with 100,000 tons of crude oil.": "Le capitaine du pétrolier sanctionné Smyrtos doit être jugé à Londres au début de l’année prochaine pour violation des sanctions contre la Russie, et encourt une peine de 10 ans de prison. Les forces britanniques ont saisi le navire dans la Manche le 14 juin, et le ministère britannique de la Défense a indiqué qu’il arborait faussement le pavillon camerounais. Il avait quitté le port russe d’Oust-Louga neuf jours plus tôt avec 100 000 tonnes de pétrole brut.",
+      "A criminal trial tests evidence harder than a sanctions listing does. Voyage history, flag status and cargo have to be documented well enough to stand up in court.": "Un procès pénal met les preuves à l’épreuve bien plus qu’une inscription sur une liste de sanctions. Historique de voyage, statut du pavillon et cargaison doivent être documentés assez solidement pour tenir devant un tribunal.",
+      "Germany": "Allemagne",
+      "18 Dec 2026": "18 déc. 2026",
+      "Germany plans to make sailing without a valid flag a criminal offence": "L’Allemagne prévoit de faire de la navigation sans pavillon valide un délit",
+      "Germany's interior minister said boardings could become part of a tougher approach to vessels that refuse to cooperate with European authorities. Germany has already turned ships away over doubtful flag status, documents and insurance, and plans to tighten its maritime law, including making sailing without a valid flag a criminal offence. European countries have seized more than a dozen suspected shadow fleet tankers since the start of the year.": "Le ministre allemand de l’Intérieur a déclaré que des arraisonnements pourraient faire partie d’une approche plus ferme envers les navires qui refusent de coopérer avec les autorités européennes. L’Allemagne a déjà refoulé des navires en raison d’un statut de pavillon, de documents et d’assurances douteux, et prévoit de durcir son droit maritime, notamment en faisant de la navigation sans pavillon valide un délit. Les pays européens ont saisi plus d’une douzaine de pétroliers suspectés d’appartenir à la flotte fantôme depuis le début de l’année.",
+      "If sailing without a valid flag becomes a crime, proving a ship's real flag status quickly becomes the first step of every intervention.": "Si naviguer sans pavillon valide devient un délit, prouver rapidement le véritable statut du pavillon d’un navire devient la première étape de toute intervention."
     },
     "de": {
       "22 December 2026": "22. Dezember 2026",
@@ -356,7 +414,25 @@
       "23 Dec 2026": "23. Dez. 2026",
       "A fifth of the world's crude tanker capacity is now under sanctions": "Ein Fünftel der weltweiten Rohöltankerkapazität steht nun unter Sanktionen",
       "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "Die jüngste Einschätzung von Clarksons Research sieht 5 % der weltweiten Schiffstonnage auf individuellen Sanktionslisten, bei der Rohöltankerkapazität das Vierfache dieses Anteils. Clarksons verzeichnete in diesem Jahr zudem fast 500 weltweit angegriffene und beschädigte Schiffe, etwa 1 % der weltweiten Tonnage.",
-      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Wenn jeder fünfte Rohöltanker unter Sanktionen steht, gehört das genaue Wissen, mit welchem Schiff man es zu tun hat und wer dahintersteht, zu jeder Charter-, Ladungs- und Versicherungsentscheidung."
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Wenn jeder fünfte Rohöltanker unter Sanktionen steht, gehört das genaue Wissen, mit welchem Schiff man es zu tun hat und wer dahintersteht, zu jeder Charter-, Ladungs- und Versicherungsentscheidung.",
+      "25 December 2026": "25. Dezember 2026",
+      "News published 18 to 24 December": "Meldungen vom 18. bis 24. Dezember",
+      "Attacks reach the anchorages off Oman as Europe moves from detentions to trials": "Angriffe erreichen die Ankerplätze vor Oman, und Europa geht von Festsetzungen zu Prozessen über",
+      "Tankers waiting at anchor off Sohar and Shinas were hit, with casualties reported. In London, the master of the tanker Smyrtos faces trial for breaking sanctions, and Germany plans to make sailing without a valid flag a crime.": "Tanker, die vor Sohar und Shinas vor Anker lagen, wurden getroffen, es werden Opfer gemeldet. In London muss sich der Kapitän des Tankers Smyrtos wegen Sanktionsverstößen vor Gericht verantworten, und Deutschland will das Fahren ohne gültige Flagge unter Strafe stellen.",
+      "Gulf of Oman": "Golf von Oman",
+      "24 Dec 2026": "24. Dez. 2026",
+      "Tankers at anchor off Oman hit by projectiles, with casualties reported": "Vor Oman ankernde Tanker von Geschossen getroffen, Opfer gemeldet",
+      "UKMTO reported that a tanker at anchor 22 nautical miles north of Sohar, Oman, was struck by an unidentified projectile on 24 December, with casualties whose number has not been disclosed (warning 268-26). Earlier the same day a projectile near Shinas hit a tug attached to a tanker, and all crew were reported safe (warning 267-26). Later, a tanker about 19 nautical miles northeast of Khasab reported an attack, with its crew safe.": "Die UKMTO meldete, dass ein 22 Seemeilen nördlich von Sohar im Oman ankernder Tanker am 24. Dezember von einem nicht identifizierten Geschoss getroffen wurde, mit Opfern, deren Zahl nicht bekannt gegeben wurde (Warnung 268-26). Früher am selben Tag traf ein Geschoss nahe Shinas einen an einem Tanker festgemachten Schlepper, die gesamte Besatzung wurde als wohlauf gemeldet (Warnung 267-26). Später meldete ein Tanker etwa 19 Seemeilen nordöstlich von Khasab einen Angriff, seine Besatzung ist wohlauf.",
+      "Ships waiting at anchor are now targets too. Where to anchor and how long to wait have become part of the security plan for any call in the region.": "Auch vor Anker wartende Schiffe sind jetzt Ziele. Wo man ankert und wie lange man wartet, gehört inzwischen zum Sicherheitsplan jedes Anlaufs in der Region.",
+      "United Kingdom": "Vereinigtes Königreich",
+      "Master of the detained tanker Smyrtos to stand trial in London": "Kapitän des festgesetzten Tankers Smyrtos kommt in London vor Gericht",
+      "The master of the sanctioned tanker Smyrtos is due to stand trial in London early next year for violating sanctions on Russia, and faces a possible 10-year prison sentence. British forces seized the ship in the English Channel on 14 June, and the UK Ministry of Defence said it was falsely flying the Cameroon flag. It had left the Russian port of Ust-Luga nine days earlier with 100,000 tons of crude oil.": "Der Kapitän des sanktionierten Tankers Smyrtos soll Anfang nächsten Jahres in London wegen Verstoßes gegen die Russland-Sanktionen vor Gericht stehen, ihm drohen bis zu 10 Jahre Haft. Britische Streitkräfte brachten das Schiff am 14. Juni im Ärmelkanal auf, und das britische Verteidigungsministerium erklärte, es habe zu Unrecht die Flagge Kameruns geführt. Es hatte den russischen Hafen Ust-Luga neun Tage zuvor mit 100.000 Tonnen Rohöl verlassen.",
+      "A criminal trial tests evidence harder than a sanctions listing does. Voyage history, flag status and cargo have to be documented well enough to stand up in court.": "Ein Strafprozess prüft Beweise härter als ein Sanktionseintrag. Reisehistorie, Flaggenstatus und Ladung müssen so dokumentiert sein, dass sie vor Gericht bestehen.",
+      "Germany": "Deutschland",
+      "18 Dec 2026": "18. Dez. 2026",
+      "Germany plans to make sailing without a valid flag a criminal offence": "Deutschland will das Fahren ohne gültige Flagge unter Strafe stellen",
+      "Germany's interior minister said boardings could become part of a tougher approach to vessels that refuse to cooperate with European authorities. Germany has already turned ships away over doubtful flag status, documents and insurance, and plans to tighten its maritime law, including making sailing without a valid flag a criminal offence. European countries have seized more than a dozen suspected shadow fleet tankers since the start of the year.": "Der deutsche Innenminister sagte, Boardings könnten Teil eines härteren Vorgehens gegen Schiffe werden, die die Zusammenarbeit mit europäischen Behörden verweigern. Deutschland hat bereits Schiffe wegen zweifelhaften Flaggenstatus, fragwürdiger Dokumente und Versicherungen abgewiesen und will sein Seerecht verschärfen, unter anderem indem das Fahren ohne gültige Flagge strafbar wird. Europäische Staaten haben seit Jahresbeginn mehr als ein Dutzend mutmaßliche Tanker der Schattenflotte festgesetzt.",
+      "If sailing without a valid flag becomes a crime, proving a ship's real flag status quickly becomes the first step of every intervention.": "Wird das Fahren ohne gültige Flagge zur Straftat, ist der schnelle Nachweis des tatsächlichen Flaggenstatus eines Schiffes der erste Schritt jedes Einsatzes."
     },
     "lb": {
       "22 December 2026": "22. Dezember 2026",
@@ -399,7 +475,25 @@
       "23 Dec 2026": "23. Dez. 2026",
       "A fifth of the world's crude tanker capacity is now under sanctions": "E Fënneftel vun der weltwäiter Rouéileltankerkapazitéit steet elo ënner Sanktiounen",
       "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "Déi lescht Aschätzung vu Clarksons Research gesäit 5 % vun der weltwäiter Schëffstonnage op individuelle Sanktiounslëschten, bei der Rouéileltankerkapazitéit véiermol esou vill. Clarksons huet dëst Joer och bal 500 weltwäit attackéiert a beschiedegt Schëffer gezielt, ongeféier 1 % vun der weltwäiter Tonnage.",
-      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Wann all fënneften Rouéileltanker ënner Sanktioune steet, gehéiert d’genaut Wëssen, mat wéi engem Schëff een ze dinn huet a wien dohannert steet, zu all Charter-, Luedungs- a Versécherungsdecisioun."
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "Wann all fënneften Rouéileltanker ënner Sanktioune steet, gehéiert d’genaut Wëssen, mat wéi engem Schëff een ze dinn huet a wien dohannert steet, zu all Charter-, Luedungs- a Versécherungsdecisioun.",
+      "25 December 2026": "25. Dezember 2026",
+      "News published 18 to 24 December": "Noriichte vum 18. bis den 24. Dezember",
+      "Attacks reach the anchorages off Oman as Europe moves from detentions to trials": "D’Attacken erreechen d’Ankerplazen virun Oman, an Europa geet vu Festhalunge op Prozesser iwwer",
+      "Tankers waiting at anchor off Sohar and Shinas were hit, with casualties reported. In London, the master of the tanker Smyrtos faces trial for breaking sanctions, and Germany plans to make sailing without a valid flag a crime.": "Tanker, déi virun Sohar a Shinas viru Anker loungen, goufe getraff, an et gi Affer gemellt. Zu London muss de Kapitän vum Tanker Smyrtos sech wéinst Sanktiounsverstéiss viru Geriicht veräntweren, an Däitschland wëll d’Fueren ouni gëlteg Fändel strofbar maachen.",
+      "Gulf of Oman": "Golf vun Oman",
+      "24 Dec 2026": "24. Dez. 2026",
+      "Tankers at anchor off Oman hit by projectiles, with casualties reported": "Virun Oman ankerend Tanker vu Projektiler getraff, Affer gemellt",
+      "UKMTO reported that a tanker at anchor 22 nautical miles north of Sohar, Oman, was struck by an unidentified projectile on 24 December, with casualties whose number has not been disclosed (warning 268-26). Earlier the same day a projectile near Shinas hit a tug attached to a tanker, and all crew were reported safe (warning 267-26). Later, a tanker about 19 nautical miles northeast of Khasab reported an attack, with its crew safe.": "D’UKMTO huet gemellt, datt en Tanker, deen 22 Séimeilen nërdlech vu Sohar am Oman viru Anker louch, den 24. Dezember vun engem net identifizéierte Projektil getraff gouf, mat Affer, där hir Zuel net matgedeelt gouf (Warnung 268-26). Méi fréi deeselwechten Dag huet e Projektil no bei Shinas e Schlepper getraff, deen un engem Tanker festgemaach war, an déi ganz Crew gouf als a Sécherheet gemellt (Warnung 267-26). Méi spéit huet en Tanker ongeféier 19 Séimeilen nordëstlech vu Khasab eng Attack gemellt, seng Crew ass a Sécherheet.",
+      "Ships waiting at anchor are now targets too. Where to anchor and how long to wait have become part of the security plan for any call in the region.": "Och Schëffer, déi viru Anker waarden, sinn elo Ziler. Wou ee viru Anker geet a wéi laang ee waart, gehéiert elo zum Sécherheetsplang vun all Uleef an der Regioun.",
+      "United Kingdom": "Vereenegt Kinnekräich",
+      "Master of the detained tanker Smyrtos to stand trial in London": "De Kapitän vum festgehalenen Tanker Smyrtos kënnt zu London viru Geriicht",
+      "The master of the sanctioned tanker Smyrtos is due to stand trial in London early next year for violating sanctions on Russia, and faces a possible 10-year prison sentence. British forces seized the ship in the English Channel on 14 June, and the UK Ministry of Defence said it was falsely flying the Cameroon flag. It had left the Russian port of Ust-Luga nine days earlier with 100,000 tons of crude oil.": "De Kapitän vum sanktionéierten Tanker Smyrtos soll Ufank nächst Joer zu London wéinst Verstouss géint d’Russland-Sanktioune viru Geriicht stoen, him dreeën bis zu 10 Joer Prisong. Britesch Kräften hunn d’Schëff de 14. Juni am Ärmelkanal opbruecht, an d’britesch Verdeedegungsministère sot, et hätt zu Onrecht de Fändel vu Kamerun gefouert. Et hat de russeschen Hafen Ust-Luga néng Deeg virdrun mat 100.000 Tonne Rouéilel verlooss.",
+      "A criminal trial tests evidence harder than a sanctions listing does. Voyage history, flag status and cargo have to be documented well enough to stand up in court.": "E Strofprozess préift Beweiser méi streng wéi eng Androung op eng Sanktiounslëscht. Reesgeschicht, Fändelstatus a Ladung mussen esou dokumentéiert sinn, datt se viru Geriicht bestoen.",
+      "Germany": "Däitschland",
+      "18 Dec 2026": "18. Dez. 2026",
+      "Germany plans to make sailing without a valid flag a criminal offence": "Däitschland wëll d’Fueren ouni gëlteg Fändel strofbar maachen",
+      "Germany's interior minister said boardings could become part of a tougher approach to vessels that refuse to cooperate with European authorities. Germany has already turned ships away over doubtful flag status, documents and insurance, and plans to tighten its maritime law, including making sailing without a valid flag a criminal offence. European countries have seized more than a dozen suspected shadow fleet tankers since the start of the year.": "Den däitschen Inneminister sot, Boardinge kéinte Deel vun enger méi strenger Haltung géint Schëffer ginn, déi refuséieren, mat den europäeschen Autoritéiten zesummenzeschaffen. Däitschland huet scho Schëffer wéinst zweifelhaftem Fändelstatus, Dokumenter a Versécherungen ofgewisen a wëll säi Mierrecht verschäerfen, ënner anerem andeems d’Fueren ouni gëlteg Fändel strofbar gëtt. Europäesch Länner hunn zënter Ufank vum Joer méi wéi eng Dosen verdächteg Tanker vun der Schiedeflott festgesat.",
+      "If sailing without a valid flag becomes a crime, proving a ship's real flag status quickly becomes the first step of every intervention.": "Wann d’Fueren ouni gëlteg Fändel eng Strofdot gëtt, ass de séieren Nowäis vum richtege Fändelstatus vun engem Schëff den éischte Schrëtt vun all Asaz."
     },
     "ar": {
       "22 December 2026": "22 ديسمبر 2026",
@@ -442,7 +536,25 @@
       "23 Dec 2026": "23 ديسمبر 2026",
       "A fifth of the world's crude tanker capacity is now under sanctions": "خُمس السعة العالمية لناقلات النفط الخام بات خاضعًا للعقوبات",
       "The latest assessment by Clarksons Research puts 5% of global shipping tonnage under individual sanctions listings, and four times that share of crude tanker capacity. Clarksons also recorded nearly 500 vessels attacked and damaged worldwide this year, about 1% of global shipping tonnage.": "يقدّر أحدث تقييم لـ Clarksons Research أن 5% من الحمولة العالمية للسفن مدرجة بشكل فردي على قوائم العقوبات، وأن النسبة تبلغ أربعة أضعاف ذلك في سعة ناقلات النفط الخام. كما سجّلت Clarksons نحو 500 سفينة تعرضت لهجمات وأضرار حول العالم هذا العام، أي نحو 1% من الحمولة العالمية.",
-      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "حين تكون ناقلة نفط خام من كل خمس خاضعة للعقوبات، تصبح معرفة السفينة التي تتعامل معها بدقة، ومن يقف وراءها، جزءًا من كل قرار استئجار وشحن وتأمين."
+      "With one crude tanker in five under sanctions, knowing exactly which ship you are dealing with, and who stands behind it, is part of every charter, cargo and insurance decision.": "حين تكون ناقلة نفط خام من كل خمس خاضعة للعقوبات، تصبح معرفة السفينة التي تتعامل معها بدقة، ومن يقف وراءها، جزءًا من كل قرار استئجار وشحن وتأمين.",
+      "25 December 2026": "25 ديسمبر 2026",
+      "News published 18 to 24 December": "أخبار نُشرت من 18 إلى 24 ديسمبر",
+      "Attacks reach the anchorages off Oman as Europe moves from detentions to trials": "الهجمات تطال المراسي قبالة عُمان وأوروبا تنتقل من الاحتجاز إلى المحاكمات",
+      "Tankers waiting at anchor off Sohar and Shinas were hit, with casualties reported. In London, the master of the tanker Smyrtos faces trial for breaking sanctions, and Germany plans to make sailing without a valid flag a crime.": "أُصيبت ناقلات راسية قبالة صحار وشناص، مع الإبلاغ عن إصابات. وفي لندن، يواجه ربان الناقلة Smyrtos المحاكمة بتهمة خرق العقوبات، وتعتزم ألمانيا تجريم الإبحار من دون علم صالح.",
+      "Gulf of Oman": "خليج عُمان",
+      "24 Dec 2026": "24 ديسمبر 2026",
+      "Tankers at anchor off Oman hit by projectiles, with casualties reported": "إصابة ناقلات راسية قبالة عُمان بمقذوفات والإبلاغ عن إصابات",
+      "UKMTO reported that a tanker at anchor 22 nautical miles north of Sohar, Oman, was struck by an unidentified projectile on 24 December, with casualties whose number has not been disclosed (warning 268-26). Earlier the same day a projectile near Shinas hit a tug attached to a tanker, and all crew were reported safe (warning 267-26). Later, a tanker about 19 nautical miles northeast of Khasab reported an attack, with its crew safe.": "أبلغت UKMTO أن ناقلة راسية على بعد 22 ميلًا بحريًا شمال صحار في عُمان أُصيبت بمقذوف مجهول في 24 ديسمبر، مع وقوع إصابات لم يُكشف عن عددها (التحذير 268-26). وفي وقت سابق من اليوم نفسه، أصاب مقذوف قرب شناص قاطرة مربوطة بناقلة، وأُفيد بأن جميع أفراد الطاقم بأمان (التحذير 267-26). وفي وقت لاحق، أبلغت ناقلة على بعد نحو 19 ميلًا بحريًا شمال شرق خصب عن تعرضها لهجوم، وطاقمها بأمان.",
+      "Ships waiting at anchor are now targets too. Where to anchor and how long to wait have become part of the security plan for any call in the region.": "باتت السفن المنتظرة في المراسي أهدافًا هي الأخرى. وأصبح اختيار مكان الرسو ومدة الانتظار جزءًا من خطة الأمن لأي توقف في المنطقة.",
+      "United Kingdom": "المملكة المتحدة",
+      "Master of the detained tanker Smyrtos to stand trial in London": "ربان الناقلة المحتجزة Smyrtos يمثل أمام المحكمة في لندن",
+      "The master of the sanctioned tanker Smyrtos is due to stand trial in London early next year for violating sanctions on Russia, and faces a possible 10-year prison sentence. British forces seized the ship in the English Channel on 14 June, and the UK Ministry of Defence said it was falsely flying the Cameroon flag. It had left the Russian port of Ust-Luga nine days earlier with 100,000 tons of crude oil.": "من المقرر أن يمثل ربان الناقلة الخاضعة للعقوبات Smyrtos أمام المحكمة في لندن مطلع العام المقبل بتهمة انتهاك العقوبات المفروضة على روسيا، ويواجه عقوبة سجن قد تصل إلى 10 سنوات. وقد استولت القوات البريطانية على السفينة في القنال الإنجليزي في 14 يونيو، وقالت وزارة الدفاع البريطانية إنها كانت ترفع علم الكاميرون زورًا. وكانت قد غادرت ميناء أوست لوغا الروسي قبل ذلك بتسعة أيام وعلى متنها 100,000 طن من النفط الخام.",
+      "A criminal trial tests evidence harder than a sanctions listing does. Voyage history, flag status and cargo have to be documented well enough to stand up in court.": "تختبر المحاكمة الجنائية الأدلة بصرامة أكبر من الإدراج على قوائم العقوبات. فيجب توثيق سجل الرحلات ووضع العلم والشحنة توثيقًا يصمد أمام المحكمة.",
+      "Germany": "ألمانيا",
+      "18 Dec 2026": "18 ديسمبر 2026",
+      "Germany plans to make sailing without a valid flag a criminal offence": "ألمانيا تعتزم تجريم الإبحار من دون علم صالح",
+      "Germany's interior minister said boardings could become part of a tougher approach to vessels that refuse to cooperate with European authorities. Germany has already turned ships away over doubtful flag status, documents and insurance, and plans to tighten its maritime law, including making sailing without a valid flag a criminal offence. European countries have seized more than a dozen suspected shadow fleet tankers since the start of the year.": "قال وزير الداخلية الألماني إن عمليات الصعود إلى السفن قد تصبح جزءًا من نهج أكثر صرامة تجاه السفن التي ترفض التعاون مع السلطات الأوروبية. وقد سبق لألمانيا أن ردّت سفنًا بسبب وضع علم مشكوك فيه ووثائق وتأمين موضع شك، وتعتزم تشديد قانونها البحري، بما في ذلك تجريم الإبحار من دون علم صالح. وقد احتجزت دول أوروبية أكثر من اثنتي عشرة ناقلة يُشتبه في انتمائها إلى أسطول الظل منذ بداية العام.",
+      "If sailing without a valid flag becomes a crime, proving a ship's real flag status quickly becomes the first step of every intervention.": "إذا أصبح الإبحار من دون علم صالح جريمة، فإن الإثبات السريع لوضع العلم الحقيقي للسفينة يصبح الخطوة الأولى في أي تدخل."
     }
   }
 }
